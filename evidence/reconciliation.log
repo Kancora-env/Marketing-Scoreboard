@@ -1,0 +1,14 @@
+AD SPEND
+  Total cost in the Google Ads and Meta exports                     87,808.00
+  Less: duplicate rows                                                -576.56
+  Less: rows set aside for fixing                                      -61.29
+  Ad spend loaded                                                   87,170.15
+  ties out: True
+
+LEADS
+  Rows in the CRM export                                                3,161
+  Less: duplicate rows                                                    -10
+  Less: rows set aside for fixing                                          -7
+  Less: repeat submissions by the same person within 30 days              -25
+  Unique leads loaded                                                   3,119
+  ties out: True

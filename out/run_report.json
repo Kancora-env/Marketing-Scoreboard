@@ -1,0 +1,185 @@
+{
+  "as_of": "2026-12-28",
+  "loaded": true,
+  "counts": {
+    "google_ads": {
+      "raw_rows": 1270,
+      "duplicates": 8,
+      "quarantined": 3,
+      "loaded": 1259
+    },
+    "meta_ads": {
+      "raw_rows": 1000,
+      "duplicates": 6,
+      "quarantined": 2,
+      "loaded": 992
+    },
+    "ga4": {
+      "raw_rows": 3394,
+      "duplicates": 4,
+      "quarantined": 3,
+      "loaded": 3387
+    },
+    "leads": {
+      "raw_rows": 3161,
+      "duplicates": 10,
+      "quarantined": 7,
+      "loaded": 3144
+    }
+  },
+  "checks": [
+    {
+      "name": "google_ads: has data",
+      "status": "pass",
+      "detail": "1259 rows loaded"
+    },
+    {
+      "name": "google_ads: reject rate under 10%",
+      "status": "pass",
+      "detail": "3 of 1262 rows set aside (0.2%)"
+    },
+    {
+      "name": "google_ads: row counts reconcile",
+      "status": "pass",
+      "detail": "1270 in = 1259 loaded + 8 duplicates + 3 set aside"
+    },
+    {
+      "name": "meta_ads: has data",
+      "status": "pass",
+      "detail": "992 rows loaded"
+    },
+    {
+      "name": "meta_ads: reject rate under 10%",
+      "status": "pass",
+      "detail": "2 of 994 rows set aside (0.2%)"
+    },
+    {
+      "name": "meta_ads: row counts reconcile",
+      "status": "pass",
+      "detail": "1000 in = 992 loaded + 6 duplicates + 2 set aside"
+    },
+    {
+      "name": "ga4: has data",
+      "status": "pass",
+      "detail": "3387 rows loaded"
+    },
+    {
+      "name": "ga4: reject rate under 10%",
+      "status": "pass",
+      "detail": "3 of 3390 rows set aside (0.1%)"
+    },
+    {
+      "name": "ga4: row counts reconcile",
+      "status": "pass",
+      "detail": "3394 in = 3387 loaded + 4 duplicates + 3 set aside"
+    },
+    {
+      "name": "leads: has data",
+      "status": "pass",
+      "detail": "3144 rows loaded"
+    },
+    {
+      "name": "leads: reject rate under 10%",
+      "status": "pass",
+      "detail": "7 of 3151 rows set aside (0.2%)"
+    },
+    {
+      "name": "leads: row counts reconcile",
+      "status": "pass",
+      "detail": "3161 in = 3144 loaded + 10 duplicates + 7 set aside"
+    },
+    {
+      "name": "ad spend ties back to the exports",
+      "status": "pass",
+      "detail": "$87,170.15 loaded; $61.29 set aside awaiting a fix"
+    },
+    {
+      "name": "leads reconcile to unique people",
+      "status": "pass",
+      "detail": "3119 unique leads"
+    },
+    {
+      "name": "lead ids are unique",
+      "status": "pass",
+      "detail": "no repeated lead ids"
+    },
+    {
+      "name": "unattributed leads under 15%",
+      "status": "pass",
+      "detail": "0.2% of leads have a source we could not map"
+    },
+    {
+      "name": "paid leads matched to an ad campaign (95%+)",
+      "status": "pass",
+      "detail": "0.2% of paid leads carry a campaign we cannot match"
+    },
+    {
+      "name": "ad data is fresh (within 7 days)",
+      "status": "pass",
+      "detail": "newest ad row is 1 days old"
+    }
+  ],
+  "spend_bridge": {
+    "steps": [
+      {
+        "label": "Total cost in the Google Ads and Meta exports",
+        "amount": 87808.0
+      },
+      {
+        "label": "Less: duplicate rows",
+        "amount": -576.56
+      },
+      {
+        "label": "Less: rows set aside for fixing",
+        "amount": -61.29
+      }
+    ],
+    "loaded": 87170.15,
+    "ties_out": true,
+    "set_aside": 61.29
+  },
+  "lead_bridge": {
+    "steps": [
+      {
+        "label": "Rows in the CRM export",
+        "amount": 3161
+      },
+      {
+        "label": "Less: duplicate rows",
+        "amount": -10
+      },
+      {
+        "label": "Less: rows set aside for fixing",
+        "amount": -7
+      },
+      {
+        "label": "Less: repeat submissions by the same person within 30 days",
+        "amount": -25
+      }
+    ],
+    "unique_leads": 3119,
+    "ties_out": true
+  },
+  "sources": {
+    "google_ads.csv": "0400ef53a2724f8d4fe8226c2201711830415cf8e91889ca7cf1858969554dec",
+    "meta_ads.csv": "ba24b5a8c3159b2ac196e75999467b138a3a0ccc6c8f400a37330c3fccb4cd4e",
+    "ga4_sessions.csv": "1fd765b1061d28dce0b676574c101b2f845e9cd574353b7fbfa1b36a0ff552b2",
+    "crm_leads.csv": "385917b5257d6d4f7cca4250eb013b844868221fdac545367db1722af40c964d"
+  },
+  "kpis": {
+    "spend": 87170.15,
+    "leads": 3119,
+    "paid_leads": 1749,
+    "paid_cpl": 49.84,
+    "paid_revenue": 157563.24,
+    "paid_won": 124,
+    "platform_conv": 2423.7
+  },
+  "timings_ms": {
+    "extract": 19,
+    "clean": 607,
+    "validate": 6,
+    "load": 45,
+    "total": 677
+  }
+}

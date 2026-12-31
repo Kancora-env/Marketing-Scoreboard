@@ -1,0 +1,37 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
+rootdir: /home/claude/marketing-scoreboard
+plugins: platformdirs-4.13.0
+collecting ... collected 29 items
+
+tests/test_pipeline.py::test_parse_amount[1,234.56-1234.56] PASSED       [  3%]
+tests/test_pipeline.py::test_parse_amount[$99-99.0] PASSED               [  6%]
+tests/test_pipeline.py::test_parse_amount[12-12.0] PASSED                [ 10%]
+tests/test_pipeline.py::test_parse_amount[---None] PASSED                [ 13%]
+tests/test_pipeline.py::test_parse_amount[-None] PASSED                  [ 17%]
+tests/test_pipeline.py::test_parse_amount[None-None] PASSED              [ 20%]
+tests/test_pipeline.py::test_parse_date[Dec 1, 2026-exp0] PASSED         [ 24%]
+tests/test_pipeline.py::test_parse_date[20261201-exp1] PASSED            [ 27%]
+tests/test_pipeline.py::test_parse_date[20261201-exp2] PASSED            [ 31%]
+tests/test_pipeline.py::test_parse_date[2026-12-01-exp3] PASSED          [ 34%]
+tests/test_pipeline.py::test_parse_date[12/01/2026-exp4] PASSED          [ 37%]
+tests/test_pipeline.py::test_parse_date[(not set)-None] PASSED           [ 41%]
+tests/test_pipeline.py::test_parse_date[TBD-None] PASSED                 [ 44%]
+tests/test_pipeline.py::test_campaign_name_variants_share_one_key PASSED [ 48%]
+tests/test_pipeline.py::test_every_source_spelling_maps_to_a_channel PASSED [ 51%]
+tests/test_pipeline.py::test_ga4_medium_beats_source_so_google_organic_is_not_google_ads PASSED [ 55%]
+tests/test_pipeline.py::test_pipeline_catches_exactly_what_was_injected PASSED [ 58%]
+tests/test_pipeline.py::test_every_row_is_accounted_for PASSED           [ 62%]
+tests/test_pipeline.py::test_repeat_submissions_are_flagged_exactly PASSED [ 65%]
+tests/test_pipeline.py::test_unattributed_alias_and_unmapped_campaigns PASSED [ 68%]
+tests/test_pipeline.py::test_bad_rows_are_set_aside_with_reasons PASSED  [ 72%]
+tests/test_pipeline.py::test_spend_bridge_ties_out_and_lead_bridge_ties_out PASSED [ 75%]
+tests/test_pipeline.py::test_channel_cost_per_lead_matches_independent_pandas_calculation PASSED [ 79%]
+tests/test_pipeline.py::test_campaign_return_matches_independent_calculation PASSED [ 82%]
+tests/test_pipeline.py::test_rerun_is_idempotent PASSED                  [ 86%]
+tests/test_pipeline.py::test_garbage_export_is_rejected_and_old_database_survives PASSED [ 89%]
+tests/test_pipeline.py::test_renamed_ga4_column_is_a_source_error PASSED [ 93%]
+tests/test_pipeline.py::test_missing_google_header_is_a_source_error PASSED [ 96%]
+tests/test_pipeline.py::test_dashboard_builds_from_the_warehouse PASSED  [100%]
+
+============================== 29 passed in 4.95s ==============================

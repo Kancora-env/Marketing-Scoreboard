@@ -1,0 +1,24 @@
+source,channel
+google,google_ads
+google ads,google_ads
+google / cpc,google_ads
+adwords,google_ads
+facebook,meta_ads
+facebook ads,meta_ads
+fb,meta_ads
+meta,meta_ads
+instagram,meta_ads
+m.facebook.com,meta_ads
+google organic,organic_search
+organic search,organic_search
+seo,organic_search
+bing organic,organic_search
+newsletter,email
+email,email
+email campaign,email
+referral,referral
+partner referral,referral
+partner-site.com,referral
+direct,direct
+website,direct
+(direct),direct

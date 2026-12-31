@@ -1,0 +1,15 @@
+what was injected                   injected   found  match
+google_ads duplicate rows                  8       8  yes
+google_ads bad rows                        3       3  yes
+meta_ads duplicate rows                    6       6  yes
+meta_ads bad rows                          2       2  yes
+ga4 duplicate rows                         4       4  yes
+ga4 bad rows                               3       3  yes
+leads duplicate rows                      10      10  yes
+leads bad rows                             7       7  yes
+leads repeat form submissions             25      25  yes
+leads leads with an unknown source         6       6  yes
+leads leads with an unknown campaign         4       4  yes
+leads using a misspelt campaign (raw)        15      15  yes
+  of those, left unresolved                0       0  yes
+all injected problems found exactly: True

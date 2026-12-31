@@ -1,0 +1,8 @@
+lead_id,created_date,source,campaign,status,deal_value,closed_date,email_hash,source_row,reason
+L-100191,2026-01-30,facebook,Lead-Form-Prospecting,won,,2026-02-09,b0d4ffa666,192,won without deal value
+L-101484,TBD,instagram,Lead-Form-Prospecting,mql,,,880c46d8be,1489,unparseable created date
+L-101699,2026-07-22,Meta,Webinar-Signup,won,,2026-08-01,a74b2cdc4e,1704,won without deal value
+L-102195,2026-09-14,Meta,WEBINAR_SIGNUP,Won,500.0,2026-09-11,5eb1d94480,2203,closed before created
+L-102475,2026-10-15,adwords,autumn_offer_search,won,$500.00,2026-10-12,7b1343d7f9,2483,closed before created
+L-102802,TBD,facebook,lead_form_prospecting,Lost,,,e849a69acc,2811,unparseable created date
+L-102928,TBD,google organic,,lost,,,0e0a14a9f1,2939,unparseable created date

@@ -1,0 +1,3395 @@
+date,sessionSource,sessionMedium,sessionCampaign,sessions,engagedSessions,keyEvents
+20260101,google,cpc,BRAND_SEARCH,22,11,1
+20260101,Google,cpc,competitor_search,11,6,1
+20260101,facebook,paid_social,lead-form-prospecting,40,23,1
+20260101,google,organic,(organic),69,41,2
+20260101,(direct),(none),(not set),43,25,1
+20260101,partner-site.com,referral,(not set),7,4,0
+20260102,google,cpc,brand-search,20,11,0
+20260102,google,cpc,competitor_search,12,7,0
+20260118,m.facebook.com,paid_social,lead-form-prospecting,17,10,2
+20260102,facebook,paid_social,lead_form_prospecting,29,19,1
+20260102,google,organic,(organic),82,49,1
+20260102,(direct),(none),(not set),42,25,2
+20260102,partner-site.com,referral,(not set),13,7,1
+20260103,google,cpc,BRAND_SEARCH,18,9,0
+20260103,google,cpc,COMPETITOR_SEARCH,6,3,0
+20260103,facebook,paid_social,Lead-Form-Prospecting,25,14,3
+20260103,google,organic,(organic),53,31,2
+20260103,(direct),(none),(not set),45,27,2
+20260103,partner-site.com,referral,(not set),8,4,0
+20260104,google,cpc,brand-search,14,9,1
+20260104,google,cpc,competitor-search,8,5,0
+20260104,meta,paid_social,LEAD_FORM_PROSPECTING,25,17,0
+20260104,google,organic,(organic),55,33,0
+20260104,(direct),(none),(not set),37,22,0
+20260104,partner-site.com,referral,(not set),9,5,0
+20260105,google,cpc,brand_search,24,12,2
+20260105,google,cpc,COMPETITOR_SEARCH,11,6,0
+20260105,facebook,paid_social,lead-form-prospecting,27,13,0
+20260105,google,organic,(organic),47,28,3
+20260105,(direct),(none),(not set),20,12,1
+20260105,partner-site.com,referral,(not set),6,3,1
+20260106,google,cpc,brand_search,25,14,3
+20260106,Google,cpc,competitor_search,12,6,1
+20260106,meta,paid_social,lead_form_prospecting,29,14,1
+20260106,google,organic,(organic),79,47,2
+20260106,(direct),(none),(not set),28,16,2
+20260106,newsletter,email,monthly-newsletter,27,16,0
+20260106,partner-site.com,referral,(not set),9,5,1
+20260107,Google,cpc,BRAND_SEARCH,21,11,1
+20260107,Google,cpc,competitor_search,9,6,0
+20260107,meta,paid_social,lead-form-prospecting,35,22,1
+20260107,google,organic,(organic),52,31,2
+20260107,(direct),(none),(not set),29,17,2
+20260107,partner-site.com,referral,(not set),9,5,1
+20260108,Google,cpc,brand_search,21,13,1
+20260108,google,cpc,competitor-search,14,9,0
+20260108,facebook,paid_social,Lead-Form-Prospecting,24,13,1
+20260108,google,organic,(organic),69,41,3
+20260108,(direct),(none),(not set),59,35,2
+20260108,partner-site.com,referral,(not set),11,6,0
+20260109,Google,cpc,brand_search,30,19,0
+20260109,google,cpc,competitor_search,15,7,1
+20260109,meta,paid_social,LEAD_FORM_PROSPECTING,31,19,0
+20260109,google,organic,(organic),57,34,1
+20260109,(direct),(none),(not set),53,31,1
+20260109,partner-site.com,referral,(not set),13,7,1
+20260110,google,cpc,Brand-Search,17,9,1
+20260110,Google,cpc,COMPETITOR_SEARCH,10,6,1
+20260110,m.facebook.com,paid_social,lead-form-prospecting,20,11,2
+20260110,google,organic,(organic),36,21,2
+20260110,(direct),(none),(not set),29,17,0
+20260110,partner-site.com,referral,(not set),10,6,0
+20260111,google,cpc,Brand-Search,18,9,0
+20260111,google,cpc,COMPETITOR_SEARCH,5,2,0
+20260111,m.facebook.com,paid_social,lead_form_prospecting,18,9,1
+20260111,google,organic,(organic),54,32,1
+20260111,(direct),(none),(not set),30,18,1
+20260111,partner-site.com,referral,(not set),5,3,0
+20260112,Google,cpc,brand_search,28,18,0
+20260112,Google,cpc,COMPETITOR_SEARCH,10,5,0
+20260112,Facebook,paid_social,LEAD_FORM_PROSPECTING,26,16,0
+20260112,google,organic,(organic),60,36,3
+20260112,(direct),(none),(not set),50,30,0
+20260112,partner-site.com,referral,(not set),15,9,0
+20260113,Google,cpc,brand_search,19,11,0
+20260113,google,cpc,competitor-search,11,7,0
+20260113,Facebook,paid_social,lead-form-prospecting,30,16,0
+20260113,google,organic,(organic),58,34,0
+20260113,(direct),(none),(not set),34,20,1
+20260113,newsletter,email,monthly-newsletter,30,18,0
+20260113,partner-site.com,referral,(not set),12,7,0
+20260114,google,cpc,brand_search,21,12,4
+20260114,google,cpc,competitor_search,13,9,1
+20260114,Facebook,paid_social,lead-form-prospecting,24,15,2
+20260114,google,organic,(organic),63,37,1
+20260114,(direct),(none),(not set),37,22,0
+20260114,partner-site.com,referral,(not set),11,6,0
+20260115,Google,cpc,brand_search,20,11,0
+20260115,Google,cpc,COMPETITOR_SEARCH,12,7,0
+20260115,facebook,paid_social,LEAD_FORM_PROSPECTING,31,20,3
+20260115,google,organic,(organic),70,42,3
+20260115,(direct),(none),(not set),39,23,0
+20260115,partner-site.com,referral,(not set),14,8,1
+20260116,google,cpc,BRAND_SEARCH,25,15,0
+20260116,Google,cpc,Competitor-Search,11,7,0
+20260116,m.facebook.com,paid_social,Lead-Form-Prospecting,23,14,2
+20260116,google,organic,(organic),58,34,3
+20260116,(direct),(none),(not set),52,31,1
+20260116,partner-site.com,referral,(not set),11,6,1
+20260117,google,cpc,Brand-Search,14,9,2
+20260117,google,cpc,competitor_search,9,4,0
+20260117,meta,paid_social,LEAD_FORM_PROSPECTING,22,12,1
+20260117,google,organic,(organic),81,48,0
+20260117,(direct),(none),(not set),35,21,0
+20260117,partner-site.com,referral,(not set),11,6,1
+20260118,Google,cpc,brand-search,15,8,1
+20260118,google,cpc,COMPETITOR_SEARCH,8,4,0
+20260118,m.facebook.com,paid_social,lead-form-prospecting,17,10,2
+20260118,google,organic,(organic),40,24,2
+20260118,(direct),(none),(not set),52,31,1
+20260118,partner-site.com,referral,(not set),11,6,0
+20260119,google,cpc,brand_search,22,13,1
+20260119,Google,cpc,competitor-search,12,7,0
+20260119,m.facebook.com,paid_social,lead-form-prospecting,25,14,0
+20260119,google,organic,(organic),41,24,2
+20260119,(direct),(none),(not set),33,19,1
+20260119,partner-site.com,referral,(not set),13,7,0
+20260120,Google,cpc,BRAND_SEARCH,24,12,1
+20260120,Google,cpc,competitor-search,11,5,0
+20260120,m.facebook.com,paid_social,lead_form_prospecting,29,17,3
+20260120,google,organic,(organic),76,45,4
+20260120,(direct),(none),(not set),30,18,1
+20260120,newsletter,email,monthly-newsletter,23,13,2
+20260120,partner-site.com,referral,(not set),8,4,0
+20260121,Google,cpc,BRAND_SEARCH,27,18,1
+20260121,Google,cpc,COMPETITOR_SEARCH,12,8,1
+20260121,meta,paid_social,Lead-Form-Prospecting,28,18,0
+20260121,google,organic,(organic),61,36,0
+20260121,(direct),(none),(not set),44,26,0
+20260121,partner-site.com,referral,(not set),4,2,1
+20260122,Google,cpc,Brand-Search,23,14,2
+20260122,google,cpc,competitor-search,11,6,0
+20260122,fb,paid_social,Lead-Form-Prospecting,37,21,3
+20260327,Google,cpc,REMARKETING_DISPLAY,33,21,0
+20260122,google,organic,(organic),51,30,0
+20260122,(direct),(none),(not set),34,20,1
+20260122,partner-site.com,referral,(not set),14,8,0
+20260123,google,cpc,brand-search,19,11,2
+20260123,Google,cpc,COMPETITOR_SEARCH,12,6,0
+20260123,facebook,paid_social,LEAD_FORM_PROSPECTING,26,17,3
+20260123,google,organic,(organic),45,27,2
+20260123,(direct),(none),(not set),47,28,1
+20260123,partner-site.com,referral,(not set),15,9,0
+20260124,Google,cpc,Brand-Search,13,8,1
+20260124,Google,cpc,COMPETITOR_SEARCH,7,4,0
+20260124,Facebook,paid_social,LEAD_FORM_PROSPECTING,28,19,1
+20260124,google,organic,(organic),73,43,0
+20260124,(direct),(none),(not set),41,24,2
+20260124,partner-site.com,referral,(not set),15,9,0
+20260125,Google,cpc,brand_search,13,8,0
+20260125,Google,cpc,competitor-search,8,4,0
+20260125,m.facebook.com,paid_social,lead_form_prospecting,19,12,1
+20260125,google,organic,(organic),38,22,2
+20260125,(direct),(none),(not set),33,19,1
+20260125,partner-site.com,referral,(not set),15,9,1
+20260126,Google,cpc,brand-search,18,11,0
+20260126,google,cpc,competitor_search,10,6,0
+20260126,Facebook,paid_social,Lead-Form-Prospecting,32,21,2
+20260126,google,organic,(organic),49,29,2
+20260126,(direct),(none),(not set),39,23,1
+20260126,partner-site.com,referral,(not set),9,5,1
+20260127,Google,cpc,BRAND_SEARCH,24,15,2
+20260127,Google,cpc,competitor_search,16,8,1
+20260127,facebook,paid_social,lead-form-prospecting,34,22,3
+20260127,google,organic,(organic),33,19,2
+20260127,(direct),(none),(not set),49,29,1
+20260127,newsletter,email,monthly-newsletter,26,15,0
+20260127,partner-site.com,referral,(not set),13,7,0
+20260128,google,cpc,Brand-Search,20,12,3
+20260128,Google,cpc,Competitor-Search,14,7,1
+20260128,meta,paid_social,lead-form-prospecting,29,18,3
+20260128,google,organic,(organic),57,34,3
+20260128,(direct),(none),(not set),36,21,0
+20260128,partner-site.com,referral,(not set),11,6,0
+20260129,google,cpc,Brand-Search,28,15,0
+20260129,google,cpc,competitor-search,13,7,0
+20260129,meta,paid_social,LEAD_FORM_PROSPECTING,29,17,1
+20260129,google,organic,(organic),59,35,1
+20260129,(direct),(none),(not set),56,33,1
+20260129,partner-site.com,referral,(not set),9,5,1
+20260130,Google,cpc,brand-search,23,13,0
+20260130,Google,cpc,COMPETITOR_SEARCH,10,6,0
+20260130,facebook,paid_social,LEAD_FORM_PROSPECTING,24,16,1
+20260130,google,organic,(organic),40,24,0
+20260130,(direct),(none),(not set),33,19,0
+20260130,partner-site.com,referral,(not set),13,7,0
+20260131,google,cpc,brand_search,14,7,1
+20260131,Google,cpc,COMPETITOR_SEARCH,5,3,0
+20260131,fb,paid_social,lead_form_prospecting,24,14,0
+20260131,google,organic,(organic),38,22,0
+20260131,(direct),(none),(not set),32,19,0
+20260131,partner-site.com,referral,(not set),13,7,1
+20260201,google,cpc,BRAND_SEARCH,14,9,1
+20260201,Google,cpc,spring-promo-search,16,10,0
+20260201,google,cpc,Competitor-Search,8,4,1
+20260201,facebook,paid_social,Lead-Form-Prospecting,20,10,1
+20260201,fb,paid_social,Spring-Promo-Lookalike,17,11,2
+20260201,m.facebook.com,paid_social,Retargeting-Website-Visitors,15,9,0
+20260201,google,organic,(organic),35,21,3
+20260201,(direct),(none),(not set),44,26,0
+20260201,partner-site.com,referral,(not set),15,9,1
+20260202,google,cpc,Brand-Search,17,11,1
+20260202,Google,cpc,spring-promo-search,24,13,0
+20260202,Google,cpc,competitor_search,10,6,0
+20260202,m.facebook.com,paid_social,Lead-Form-Prospecting,36,23,0
+20260202,m.facebook.com,paid_social,Spring-Promo-Lookalike,21,12,2
+20260202,m.facebook.com,paid_social,retargeting-website-visitors,27,18,1
+20260202,google,organic,(organic),53,31,1
+20260202,(direct),(none),(not set),32,19,1
+20260202,partner-site.com,referral,(not set),12,7,0
+20260203,google,cpc,BRAND_SEARCH,30,17,2
+20260203,Google,cpc,spring-promo-search,18,11,0
+20260203,Google,cpc,competitor-search,9,5,0
+20260203,Facebook,paid_social,lead-form-prospecting,32,19,1
+20260203,m.facebook.com,paid_social,Spring-Promo-Lookalike,30,16,1
+20260203,fb,paid_social,retargeting_website_visitors,25,12,1
+20260203,google,organic,(organic),47,28,2
+20260203,(direct),(none),(not set),26,15,0
+20260203,newsletter,email,monthly-newsletter,22,13,1
+20260203,partner-site.com,referral,(not set),12,7,0
+20260204,google,cpc,Brand-Search,16,9,2
+20260204,Google,cpc,SPRING_PROMO_SEARCH,25,16,0
+20260204,google,cpc,COMPETITOR_SEARCH,14,8,1
+20260204,meta,paid_social,LEAD_FORM_PROSPECTING,29,15,1
+20260204,facebook,paid_social,spring-promo-lookalike,28,17,0
+20260204,meta,paid_social,RETARGETING_WEBSITE_VISITORS,24,12,0
+20260204,google,organic,(organic),42,25,2
+20260204,(direct),(none),(not set),30,18,0
+20260204,partner-site.com,referral,(not set),8,4,0
+20260205,Google,cpc,BRAND_SEARCH,23,15,1
+20260205,google,cpc,spring-promo-search,30,15,0
+20260205,Google,cpc,Competitor-Search,11,7,0
+20260205,Facebook,paid_social,lead-form-prospecting,26,18,1
+20260205,m.facebook.com,paid_social,spring_promo_lookalike,24,14,0
+20260205,facebook,paid_social,retargeting_website_visitors,25,17,0
+20260205,google,organic,(organic),49,29,1
+20260205,(direct),(none),(not set),52,31,0
+20260205,partner-site.com,referral,(not set),10,6,0
+20260206,google,cpc,Brand-Search,26,17,2
+20260206,Google,cpc,spring-promo-search,19,11,1
+20260206,google,cpc,competitor-search,13,6,0
+20260206,meta,paid_social,lead-form-prospecting,32,19,0
+20260206,m.facebook.com,paid_social,SPRING_PROMO_LOOKALIKE,26,15,2
+20260206,fb,paid_social,RETARGETING_WEBSITE_VISITORS,23,12,0
+20260206,google,organic,(organic),50,30,1
+20260206,(direct),(none),(not set),47,28,1
+20260206,partner-site.com,referral,(not set),12,7,1
+20260207,Google,cpc,BRAND_SEARCH,12,8,2
+20260207,Google,cpc,Spring-Promo-Search,13,7,1
+20260207,Google,cpc,competitor-search,8,4,1
+20260207,facebook,paid_social,lead_form_prospecting,19,13,1
+20260207,Facebook,paid_social,SPRING_PROMO_LOOKALIKE,20,12,0
+20260207,fb,paid_social,Retargeting-Website-Visitors,12,6,0
+20260207,google,organic,(organic),41,24,2
+20260207,(direct),(none),(not set),34,20,2
+20260207,partner-site.com,referral,(not set),11,6,1
+20260208,google,cpc,brand-search,19,11,0
+20260208,google,cpc,spring-promo-search,19,10,1
+20260208,google,cpc,competitor_search,7,4,0
+20260208,meta,paid_social,Lead-Form-Prospecting,26,15,1
+20260208,fb,paid_social,spring_promo_lookalike,22,15,1
+20260208,meta,paid_social,Retargeting-Website-Visitors,18,10,1
+20260208,google,organic,(organic),47,28,0
+20260208,(direct),(none),(not set),45,27,0
+20260208,partner-site.com,referral,(not set),13,7,0
+20260209,Google,cpc,Brand-Search,30,15,1
+20260209,Google,cpc,Spring-Promo-Search,21,13,0
+20260209,Google,cpc,COMPETITOR_SEARCH,11,6,0
+20260209,facebook,paid_social,lead_form_prospecting,36,21,2
+20260209,fb,paid_social,spring-promo-lookalike,26,13,1
+20260209,meta,paid_social,RETARGETING_WEBSITE_VISITORS,23,12,1
+20260209,google,organic,(organic),52,31,1
+20260209,(direct),(none),(not set),39,23,0
+20260209,partner-site.com,referral,(not set),16,9,0
+20260210,Google,cpc,brand-search,20,10,0
+20260210,Google,cpc,Spring-Promo-Search,21,12,1
+20260210,Google,cpc,competitor-search,9,5,0
+20260210,m.facebook.com,paid_social,Lead-Form-Prospecting,27,15,0
+20260210,facebook,paid_social,SPRING_PROMO_LOOKALIKE,28,16,1
+20260210,meta,paid_social,retargeting_website_visitors,22,11,1
+20260210,google,organic,(organic),62,37,0
+20260210,(direct),(none),(not set),28,16,1
+20260210,newsletter,email,monthly-newsletter,25,15,0
+20260210,partner-site.com,referral,(not set),14,8,1
+20260211,Google,cpc,Brand-Search,23,14,2
+20260211,google,cpc,spring_promo_search,21,13,1
+20260211,Google,cpc,competitor-search,12,7,0
+20260211,Facebook,paid_social,lead-form-prospecting,34,22,3
+20260211,Facebook,paid_social,Spring-Promo-Lookalike,27,14,0
+20260211,facebook,paid_social,retargeting_website_visitors,23,12,1
+20260211,google,organic,(organic),58,34,3
+20260211,(direct),(none),(not set),44,26,0
+20260211,partner-site.com,referral,(not set),13,7,2
+20260212,Google,cpc,brand_search,21,14,0
+20260212,Google,cpc,SPRING_PROMO_SEARCH,21,10,0
+20260212,Google,cpc,competitor_search,12,6,0
+20260212,m.facebook.com,paid_social,lead_form_prospecting,29,16,2
+20260212,meta,paid_social,spring_promo_lookalike,21,10,0
+20260212,Facebook,paid_social,Retargeting-Website-Visitors,19,10,1
+20260212,google,organic,(organic),57,34,0
+20260212,(direct),(none),(not set),39,23,1
+20260212,partner-site.com,referral,(not set),9,5,1
+20260213,Google,cpc,BRAND_SEARCH,19,11,1
+20260213,google,cpc,spring_promo_search,27,13,2
+20260213,google,cpc,COMPETITOR_SEARCH,12,7,0
+20260213,fb,paid_social,lead_form_prospecting,31,16,2
+20260213,facebook,paid_social,spring-promo-lookalike,27,15,2
+20260213,fb,paid_social,retargeting-website-visitors,22,13,0
+20260213,google,organic,(organic),44,26,1
+20260213,(direct),(none),(not set),40,24,2
+20260213,partner-site.com,referral,(not set),9,5,2
+20260214,google,cpc,Brand-Search,15,9,0
+20260214,google,cpc,spring-promo-search,14,7,0
+20260214,Google,cpc,COMPETITOR_SEARCH,6,3,0
+20260214,fb,paid_social,lead-form-prospecting,29,19,2
+20260214,fb,paid_social,spring-promo-lookalike,16,11,0
+20260214,m.facebook.com,paid_social,Retargeting-Website-Visitors,19,10,1
+20260214,google,organic,(organic),75,45,2
+20260214,(direct),(none),(not set),45,27,1
+20260214,partner-site.com,referral,(not set),9,5,0
+20260215,google,cpc,Brand-Search,19,11,0
+20260215,Google,cpc,spring_promo_search,15,9,0
+20260215,google,cpc,Competitor-Search,7,4,0
+20260215,meta,paid_social,LEAD_FORM_PROSPECTING,16,8,0
+20260215,meta,paid_social,spring_promo_lookalike,20,12,1
+20260215,facebook,paid_social,retargeting_website_visitors,13,7,0
+20260215,google,organic,(organic),55,33,1
+20260215,(direct),(none),(not set),54,32,1
+20260215,partner-site.com,referral,(not set),9,5,1
+20260216,Google,cpc,brand_search,23,13,3
+20260216,Google,cpc,SPRING_PROMO_SEARCH,22,12,0
+20260216,google,cpc,competitor-search,13,8,0
+20260216,m.facebook.com,paid_social,lead_form_prospecting,32,20,1
+20260216,meta,paid_social,SPRING_PROMO_LOOKALIKE,29,17,0
+20260216,facebook,paid_social,retargeting_website_visitors,32,20,3
+20260216,google,organic,(organic),75,45,2
+20260216,(direct),(none),(not set),40,24,1
+20260216,partner-site.com,referral,(not set),12,7,0
+20260217,Google,cpc,BRAND_SEARCH,21,13,0
+20260217,Google,cpc,spring-promo-search,21,10,0
+20260217,Google,cpc,COMPETITOR_SEARCH,9,5,0
+20260217,Facebook,paid_social,lead_form_prospecting,33,20,3
+20260217,m.facebook.com,paid_social,spring-promo-lookalike,25,16,0
+20260217,fb,paid_social,retargeting-website-visitors,21,12,0
+20260217,google,organic,(organic),51,30,0
+20260217,(direct),(none),(not set),44,26,1
+20260217,newsletter,email,monthly-newsletter,26,15,0
+20260217,partner-site.com,referral,(not set),14,8,0
+20260218,Google,cpc,brand-search,19,12,0
+20260218,google,cpc,SPRING_PROMO_SEARCH,19,11,1
+20260218,google,cpc,Competitor-Search,13,8,0
+20260218,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,41,26,2
+20260218,m.facebook.com,paid_social,SPRING_PROMO_LOOKALIKE,29,17,3
+20260218,facebook,paid_social,RETARGETING_WEBSITE_VISITORS,22,13,1
+20260218,google,organic,(organic),70,42,4
+20260218,(direct),(none),(not set),54,32,0
+20260218,partner-site.com,referral,(not set),12,7,1
+20260219,google,cpc,brand-search,22,13,3
+20260219,google,cpc,spring_promo_search,24,16,0
+20260219,google,cpc,competitor_search,16,10,1
+20260219,facebook,paid_social,LEAD_FORM_PROSPECTING,36,21,1
+20260219,facebook,paid_social,SPRING_PROMO_LOOKALIKE,28,17,1
+20260219,meta,paid_social,retargeting_website_visitors,28,17,2
+20260219,google,organic,(organic),53,31,1
+20260219,(direct),(none),(not set),42,25,1
+20260219,partner-site.com,referral,(not set),16,9,1
+20260220,Google,cpc,brand-search,20,12,1
+20260220,Google,cpc,spring_promo_search,26,15,0
+20260220,google,cpc,Competitor-Search,9,5,0
+20260220,facebook,paid_social,lead-form-prospecting,26,14,0
+20260220,m.facebook.com,paid_social,Spring-Promo-Lookalike,25,16,3
+20260220,facebook,paid_social,RETARGETING_WEBSITE_VISITORS,18,10,2
+20260220,google,organic,(organic),44,26,2
+20260220,(direct),(none),(not set),30,18,0
+20260220,partner-site.com,referral,(not set),13,7,2
+20260221,google,cpc,BRAND_SEARCH,15,8,0
+20260221,Google,cpc,Spring-Promo-Search,15,9,1
+20260221,google,cpc,Competitor-Search,9,4,0
+20260221,meta,paid_social,lead_form_prospecting,25,13,1
+20260221,m.facebook.com,paid_social,spring-promo-lookalike,17,9,0
+20260221,Facebook,paid_social,retargeting-website-visitors,16,8,1
+20260221,google,organic,(organic),42,25,1
+20260221,(direct),(none),(not set),43,25,1
+20260221,partner-site.com,referral,(not set),15,9,0
+20260222,google,cpc,BRAND_SEARCH,19,11,2
+20260222,google,cpc,spring-promo-search,16,8,0
+20260222,google,cpc,COMPETITOR_SEARCH,7,3,0
+20260222,facebook,paid_social,lead_form_prospecting,22,11,1
+20260222,m.facebook.com,paid_social,spring-promo-lookalike,13,7,1
+20260222,m.facebook.com,paid_social,retargeting_website_visitors,19,12,0
+20260222,google,organic,(organic),47,28,2
+20260222,(direct),(none),(not set),36,21,0
+20260222,partner-site.com,referral,(not set),12,7,0
+20260223,Google,cpc,BRAND_SEARCH,25,17,0
+20260223,Google,cpc,spring-promo-search,20,12,1
+20260223,google,cpc,competitor_search,12,6,1
+20260223,Facebook,paid_social,lead-form-prospecting,37,19,1
+20260223,fb,paid_social,spring-promo-lookalike,24,12,2
+20260223,fb,paid_social,RETARGETING_WEBSITE_VISITORS,23,13,1
+20260223,google,organic,(organic),33,19,4
+20260223,(direct),(none),(not set),22,13,1
+20260223,partner-site.com,referral,(not set),12,7,2
+20260224,google,cpc,brand-search,24,16,0
+20260224,Google,cpc,spring-promo-search,29,14,0
+20260224,google,cpc,Competitor-Search,10,5,0
+20260224,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,31,15,2
+20260224,facebook,paid_social,SPRING_PROMO_LOOKALIKE,22,14,0
+20260224,m.facebook.com,paid_social,Retargeting-Website-Visitors,23,12,0
+20260224,google,organic,(organic),83,49,2
+20260224,(direct),(none),(not set),39,23,2
+20260224,newsletter,email,monthly-newsletter,24,14,1
+20260224,partner-site.com,referral,(not set),17,10,0
+20260225,google,cpc,brand_search,24,13,2
+20260225,google,cpc,SPRING_PROMO_SEARCH,24,14,3
+20260225,google,cpc,Competitor-Search,8,5,1
+20260225,meta,paid_social,Lead-Form-Prospecting,35,24,2
+20260225,m.facebook.com,paid_social,Spring-Promo-Lookalike,32,17,1
+20260225,Facebook,paid_social,RETARGETING_WEBSITE_VISITORS,28,15,1
+20260225,google,organic,(organic),70,42,3
+20260225,(direct),(none),(not set),39,23,3
+20260225,partner-site.com,referral,(not set),13,7,0
+20260226,google,cpc,Brand-Search,24,14,1
+20260226,google,cpc,SPRING_PROMO_SEARCH,19,11,1
+20260226,google,cpc,competitor_search,10,5,0
+20260226,facebook,paid_social,Lead-Form-Prospecting,20,12,2
+20260226,Facebook,paid_social,spring-promo-lookalike,24,12,1
+20260226,Facebook,paid_social,retargeting-website-visitors,20,10,0
+20260226,google,organic,(organic),62,37,1
+20260226,(direct),(none),(not set),35,21,1
+20260226,partner-site.com,referral,(not set),12,7,1
+20260227,google,cpc,BRAND_SEARCH,21,11,0
+20260227,Google,cpc,spring-promo-search,22,11,1
+20260227,google,cpc,COMPETITOR_SEARCH,9,5,0
+20260227,facebook,paid_social,lead_form_prospecting,37,19,3
+20260227,m.facebook.com,paid_social,spring_promo_lookalike,27,18,1
+20260227,facebook,paid_social,retargeting-website-visitors,25,14,0
+20260227,google,organic,(organic),64,38,1
+20260227,(direct),(none),(not set),27,16,2
+20260227,partner-site.com,referral,(not set),7,4,1
+20260228,Google,cpc,Brand-Search,20,13,0
+20260228,Google,cpc,spring-promo-search,19,11,1
+20260228,Google,cpc,competitor-search,7,3,0
+20260228,fb,paid_social,LEAD_FORM_PROSPECTING,21,13,0
+20260228,m.facebook.com,paid_social,SPRING_PROMO_LOOKALIKE,21,13,0
+20260228,meta,paid_social,retargeting-website-visitors,17,9,0
+20260228,google,organic,(organic),67,40,3
+20260228,(direct),(none),(not set),32,19,1
+20260228,partner-site.com,referral,(not set),9,5,1
+20260301,Google,cpc,brand-search,15,8,0
+20260301,google,cpc,Spring-Promo-Search,15,9,1
+20260301,google,cpc,competitor_search,10,5,0
+20260301,Google,cpc,Remarketing-Display,26,15,0
+20260301,fb,paid_social,Lead-Form-Prospecting,21,11,1
+20260301,fb,paid_social,spring_promo_lookalike,17,9,1
+20260301,facebook,paid_social,RETARGETING_WEBSITE_VISITORS,20,13,0
+20260301,google,organic,(organic),52,31,1
+20260301,(direct),(none),(not set),34,20,1
+20260301,partner-site.com,referral,(not set),9,5,0
+20260302,google,cpc,Brand-Search,26,13,1
+20260302,Google,cpc,spring-promo-search,22,11,0
+20260302,google,cpc,COMPETITOR_SEARCH,13,6,0
+20260302,Google,cpc,Remarketing-Display,36,20,1
+20260302,fb,paid_social,lead_form_prospecting,29,16,4
+20260302,facebook,paid_social,spring_promo_lookalike,22,13,1
+20260302,fb,paid_social,retargeting_website_visitors,24,12,1
+20260302,google,organic,(organic),63,37,2
+20260302,(direct),(none),(not set),49,29,0
+20260302,partner-site.com,referral,(not set),12,7,1
+20260303,Google,cpc,Brand-Search,21,13,0
+20260303,google,cpc,spring_promo_search,30,15,2
+20260303,google,cpc,competitor-search,12,7,0
+20260303,Google,cpc,remarketing_display,37,20,0
+20260303,m.facebook.com,paid_social,lead-form-prospecting,25,15,0
+20260303,meta,paid_social,spring_promo_lookalike,27,15,1
+20260303,facebook,paid_social,retargeting-website-visitors,19,12,0
+20260303,google,organic,(organic),51,30,0
+20260303,(direct),(none),(not set),50,30,0
+20260303,newsletter,email,monthly-newsletter,28,16,1
+20260303,partner-site.com,referral,(not set),14,8,1
+20260304,Google,cpc,BRAND_SEARCH,19,12,1
+20260304,Google,cpc,Spring-Promo-Search,22,14,0
+20260304,Google,cpc,COMPETITOR_SEARCH,12,7,0
+20260304,google,cpc,REMARKETING_DISPLAY,40,27,1
+20260304,Facebook,paid_social,LEAD_FORM_PROSPECTING,32,21,3
+20260304,meta,paid_social,spring_promo_lookalike,22,15,0
+20260304,fb,paid_social,RETARGETING_WEBSITE_VISITORS,21,11,2
+20260304,google,organic,(organic),43,25,3
+20260304,(direct),(none),(not set),42,25,0
+20260304,partner-site.com,referral,(not set),8,4,2
+20260305,google,cpc,BRAND_SEARCH,24,14,1
+20260305,google,cpc,Spring-Promo-Search,24,16,0
+20260305,Google,cpc,Competitor-Search,13,7,1
+20260305,Google,cpc,Remarketing-Display,36,23,1
+20260305,Facebook,paid_social,lead-form-prospecting,24,16,2
+20260305,m.facebook.com,paid_social,SPRING_PROMO_LOOKALIKE,29,18,2
+20260305,meta,paid_social,RETARGETING_WEBSITE_VISITORS,20,13,1
+20260305,google,organic,(organic),43,25,3
+20260305,(direct),(none),(not set),28,16,0
+20260305,partner-site.com,referral,(not set),11,6,2
+20260306,google,cpc,BRAND_SEARCH,22,13,0
+20260306,google,cpc,spring_promo_search,27,14,0
+20260306,google,cpc,Competitor-Search,15,9,1
+20260306,Google,cpc,REMARKETING_DISPLAY,40,26,0
+20260306,Facebook,paid_social,Lead-Form-Prospecting,22,14,0
+20260306,meta,paid_social,spring_promo_lookalike,23,14,0
+20260306,facebook,paid_social,RETARGETING_WEBSITE_VISITORS,21,12,0
+20260306,google,organic,(organic),53,31,3
+20260306,(direct),(none),(not set),28,16,0
+20260306,partner-site.com,referral,(not set),8,4,0
+20260307,Google,cpc,BRAND_SEARCH,17,9,0
+20260307,google,cpc,spring_promo_search,13,8,0
+20260307,Google,cpc,competitor-search,8,5,0
+20260307,google,cpc,remarketing_display,27,16,0
+20260307,fb,paid_social,Lead-Form-Prospecting,19,10,1
+20260307,meta,paid_social,spring_promo_lookalike,20,13,2
+20260307,meta,paid_social,Retargeting-Website-Visitors,16,8,0
+20260307,google,organic,(organic),38,22,2
+20260307,(direct),(none),(not set),53,31,0
+20260307,partner-site.com,referral,(not set),12,7,1
+20260308,Google,cpc,brand-search,14,7,0
+20260308,Google,cpc,spring-promo-search,20,10,1
+20260308,Google,cpc,COMPETITOR_SEARCH,9,5,0
+20260308,google,cpc,remarketing-display,20,11,0
+20260308,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,22,14,1
+20260308,fb,paid_social,Spring-Promo-Lookalike,14,9,1
+20260308,m.facebook.com,paid_social,retargeting-website-visitors,16,8,0
+20260308,google,organic,(organic),47,28,3
+20260308,(direct),(none),(not set),45,27,1
+20260308,partner-site.com,referral,(not set),16,9,1
+20260309,google,cpc,Brand-Search,26,13,0
+20260309,Google,cpc,SPRING_PROMO_SEARCH,24,14,1
+20260309,Google,cpc,COMPETITOR_SEARCH,10,5,0
+20260309,Google,cpc,REMARKETING_DISPLAY,43,25,0
+20260309,Facebook,paid_social,lead_form_prospecting,31,17,2
+20260309,m.facebook.com,paid_social,spring_promo_lookalike,19,12,0
+20260309,Facebook,paid_social,Retargeting-Website-Visitors,26,13,1
+20260309,google,organic,(organic),62,37,3
+20260309,(direct),(none),(not set),38,22,2
+20260309,partner-site.com,referral,(not set),14,8,1
+20260310,Google,cpc,BRAND_SEARCH,24,14,3
+20260310,Google,cpc,spring_promo_search,23,13,0
+20260310,google,cpc,COMPETITOR_SEARCH,13,7,0
+20260310,google,cpc,Remarketing-Display,34,18,0
+20260310,facebook,paid_social,LEAD_FORM_PROSPECTING,32,20,1
+20260310,meta,paid_social,spring-promo-lookalike,27,18,1
+20260310,facebook,paid_social,Retargeting-Website-Visitors,24,16,1
+20260310,google,organic,(organic),45,27,0
+20260310,(direct),(none),(not set),40,24,0
+20260310,newsletter,email,monthly-newsletter,26,15,0
+20260310,partner-site.com,referral,(not set),9,5,0
+20260311,google,cpc,brand_search,24,13,0
+20260311,google,cpc,spring-promo-search,19,10,0
+20260311,google,cpc,COMPETITOR_SEARCH,13,7,0
+20260311,Google,cpc,Remarketing-Display,30,18,0
+20260311,meta,paid_social,LEAD_FORM_PROSPECTING,35,19,2
+20260311,fb,paid_social,SPRING_PROMO_LOOKALIKE,24,13,2
+20260311,m.facebook.com,paid_social,retargeting_website_visitors,22,12,0
+20260311,google,organic,(organic),45,27,2
+20260311,(direct),(none),(not set),31,18,1
+20260311,partner-site.com,referral,(not set),7,4,0
+20260312,google,cpc,brand_search,24,13,2
+20260312,Google,cpc,spring-promo-search,28,17,2
+20260312,google,cpc,COMPETITOR_SEARCH,12,7,0
+20260312,google,cpc,remarketing_display,41,26,2
+20260312,Facebook,paid_social,lead-form-prospecting,37,23,1
+20260312,fb,paid_social,spring_promo_lookalike,22,13,2
+20260312,fb,paid_social,Retargeting-Website-Visitors,26,17,0
+20260312,google,organic,(organic),61,36,2
+20260312,(direct),(none),(not set),31,18,0
+20260312,partner-site.com,referral,(not set),10,6,0
+20260313,google,cpc,Brand-Search,27,13,0
+20260313,google,cpc,Spring-Promo-Search,32,17,1
+20260313,Google,cpc,competitor_search,14,9,1
+20260313,Google,cpc,remarketing_display,42,22,0
+20260313,meta,paid_social,lead-form-prospecting,32,21,2
+20260313,Facebook,paid_social,Spring-Promo-Lookalike,27,15,1
+20260313,Facebook,paid_social,RETARGETING_WEBSITE_VISITORS,20,13,1
+20260313,google,organic,(organic),54,32,1
+20260313,(direct),(none),(not set),32,19,1
+20260313,partner-site.com,referral,(not set),10,6,0
+20260314,google,cpc,BRAND_SEARCH,15,9,0
+20260314,google,cpc,spring-promo-search,17,10,0
+20260314,google,cpc,competitor_search,9,5,0
+20260314,Google,cpc,Remarketing-Display,29,15,0
+20260314,fb,paid_social,Lead-Form-Prospecting,14,8,1
+20260314,meta,paid_social,spring_promo_lookalike,21,12,1
+20260314,m.facebook.com,paid_social,retargeting-website-visitors,19,10,0
+20260314,google,organic,(organic),59,35,3
+20260314,(direct),(none),(not set),31,18,0
+20260314,partner-site.com,referral,(not set),11,6,1
+20260315,Google,cpc,BRAND_SEARCH,13,7,1
+20260315,google,cpc,spring_promo_search,14,7,1
+20260315,Google,cpc,competitor_search,7,3,1
+20260315,google,cpc,remarketing_display,21,12,0
+20260315,meta,paid_social,LEAD_FORM_PROSPECTING,17,8,1
+20260315,meta,paid_social,SPRING_PROMO_LOOKALIKE,20,12,0
+20260315,fb,paid_social,retargeting-website-visitors,14,7,1
+20260315,google,organic,(organic),62,37,0
+20260315,(direct),(none),(not set),38,22,0
+20260315,partner-site.com,referral,(not set),10,6,1
+20260316,google,cpc,BRAND_SEARCH,20,13,2
+20260316,Google,cpc,Spring-Promo-Search,21,13,1
+20260316,Google,cpc,Competitor-Search,9,5,0
+20260316,google,cpc,Remarketing-Display,28,15,0
+20260316,m.facebook.com,paid_social,Lead-Form-Prospecting,30,17,0
+20260316,facebook,paid_social,SPRING_PROMO_LOOKALIKE,28,15,1
+20260316,facebook,paid_social,retargeting_website_visitors,19,11,2
+20260316,google,organic,(organic),70,42,1
+20260316,(direct),(none),(not set),36,21,1
+20260316,partner-site.com,referral,(not set),13,7,2
+20260317,google,cpc,Brand-Search,21,12,2
+20260317,google,cpc,Spring-Promo-Search,25,16,0
+20260317,google,cpc,competitor-search,12,6,1
+20260317,Google,cpc,remarketing_display,48,24,0
+20260317,meta,paid_social,lead_form_prospecting,31,18,1
+20260317,Facebook,paid_social,spring-promo-lookalike,31,18,0
+20260317,meta,paid_social,Retargeting-Website-Visitors,27,17,1
+20260317,google,organic,(organic),51,30,0
+20260317,(direct),(none),(not set),30,18,0
+20260317,newsletter,email,monthly-newsletter,17,10,0
+20260317,partner-site.com,referral,(not set),8,4,0
+20260318,google,cpc,brand_search,20,13,1
+20260318,Google,cpc,spring-promo-search,21,12,1
+20260318,google,cpc,COMPETITOR_SEARCH,11,7,0
+20260318,Google,cpc,remarketing-display,43,27,0
+20260318,Facebook,paid_social,lead_form_prospecting,23,14,2
+20260318,m.facebook.com,paid_social,spring-promo-lookalike,28,14,1
+20260318,m.facebook.com,paid_social,Retargeting-Website-Visitors,22,14,0
+20260318,google,organic,(organic),54,32,4
+20260318,(direct),(none),(not set),52,31,1
+20260318,partner-site.com,referral,(not set),9,5,0
+20260319,Google,cpc,brand-search,21,11,2
+20260319,google,cpc,spring-promo-search,23,11,1
+20260319,Google,cpc,competitor-search,9,5,0
+20260319,google,cpc,Remarketing-Display,29,14,0
+20260319,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,33,22,1
+20260319,meta,paid_social,spring_promo_lookalike,31,17,3
+20260319,meta,paid_social,retargeting-website-visitors,22,11,0
+20260319,google,organic,(organic),59,35,1
+20260319,(direct),(none),(not set),38,22,1
+20260319,partner-site.com,referral,(not set),8,4,1
+20260320,google,cpc,Brand-Search,21,13,1
+20260320,google,cpc,Spring-Promo-Search,24,12,0
+20260320,google,cpc,competitor_search,14,8,0
+20260320,Google,cpc,remarketing-display,32,18,0
+20260320,meta,paid_social,LEAD_FORM_PROSPECTING,29,18,3
+20260320,meta,paid_social,Spring-Promo-Lookalike,29,14,2
+20260320,fb,paid_social,retargeting-website-visitors,18,9,0
+20260320,google,organic,(organic),46,27,1
+20260320,(direct),(none),(not set),39,23,1
+20260320,partner-site.com,referral,(not set),8,4,0
+20260321,Google,cpc,brand_search,15,7,1
+20260321,Google,cpc,spring-promo-search,14,9,1
+20260321,Google,cpc,competitor_search,6,3,0
+20260321,google,cpc,remarketing_display,23,12,0
+20260321,meta,paid_social,lead_form_prospecting,18,10,1
+20260321,m.facebook.com,paid_social,Spring-Promo-Lookalike,19,11,2
+20260321,facebook,paid_social,retargeting_website_visitors,21,11,0
+20260321,google,organic,(organic),47,28,1
+20260321,(direct),(none),(not set),47,28,1
+20260321,partner-site.com,referral,(not set),7,4,1
+20260322,google,cpc,brand_search,16,8,1
+20260322,google,cpc,spring_promo_search,13,8,0
+20260322,google,cpc,COMPETITOR_SEARCH,9,5,0
+20260322,google,cpc,remarketing-display,26,15,0
+20260322,facebook,paid_social,LEAD_FORM_PROSPECTING,20,12,0
+20260322,m.facebook.com,paid_social,Spring-Promo-Lookalike,14,8,0
+20260322,facebook,paid_social,retargeting_website_visitors,14,9,1
+20260322,google,organic,(organic),48,28,1
+20260322,(direct),(none),(not set),41,24,0
+20260322,partner-site.com,referral,(not set),12,7,0
+20260323,google,cpc,BRAND_SEARCH,21,13,2
+20260323,google,cpc,spring_promo_search,28,19,0
+20260323,google,cpc,COMPETITOR_SEARCH,10,5,0
+20260323,google,cpc,REMARKETING_DISPLAY,41,24,1
+20260323,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,35,20,0
+20260323,facebook,paid_social,spring_promo_lookalike,26,13,0
+20260323,fb,paid_social,Retargeting-Website-Visitors,22,15,0
+20260323,google,organic,(organic),59,35,1
+20260323,(direct),(none),(not set),30,18,0
+20260323,partner-site.com,referral,(not set),13,7,0
+20260324,Google,cpc,brand-search,25,13,3
+20260324,google,cpc,spring-promo-search,24,14,0
+20260324,Google,cpc,Competitor-Search,16,9,0
+20260324,google,cpc,remarketing_display,29,18,0
+20260324,meta,paid_social,LEAD_FORM_PROSPECTING,22,12,1
+20260324,meta,paid_social,Spring-Promo-Lookalike,28,18,1
+20260324,Facebook,paid_social,Retargeting-Website-Visitors,22,14,1
+20260324,google,organic,(organic),57,34,0
+20260324,(direct),(none),(not set),41,24,1
+20260324,newsletter,email,monthly-newsletter,28,16,0
+20260324,partner-site.com,referral,(not set),9,5,1
+20260325,google,cpc,brand_search,23,14,0
+20260325,google,cpc,Spring-Promo-Search,30,20,0
+20260325,Google,cpc,competitor-search,14,7,0
+20260325,Google,cpc,remarketing_display,39,20,0
+20260325,meta,paid_social,Lead-Form-Prospecting,40,26,3
+20260325,facebook,paid_social,SPRING_PROMO_LOOKALIKE,32,18,1
+20260325,facebook,paid_social,Retargeting-Website-Visitors,19,9,1
+20260325,google,organic,(organic),48,28,0
+20260325,(direct),(none),(not set),42,25,0
+20260325,partner-site.com,referral,(not set),7,4,1
+20260326,Google,cpc,brand_search,17,11,1
+20260326,google,cpc,spring_promo_search,23,11,1
+20260326,Google,cpc,Competitor-Search,9,5,0
+20260326,Google,cpc,remarketing_display,42,21,1
+20260326,Facebook,paid_social,lead_form_prospecting,29,19,0
+20260326,fb,paid_social,SPRING_PROMO_LOOKALIKE,31,18,0
+20260326,meta,paid_social,retargeting-website-visitors,19,11,0
+20260326,google,organic,(organic),50,30,3
+20260326,(direct),(none),(not set),40,24,2
+20260326,partner-site.com,referral,(not set),12,7,1
+20260327,google,cpc,BRAND_SEARCH,24,12,0
+20260327,Google,cpc,Spring-Promo-Search,19,11,2
+20260327,google,cpc,COMPETITOR_SEARCH,10,6,1
+20260327,Google,cpc,REMARKETING_DISPLAY,33,21,0
+20260327,facebook,paid_social,Lead-Form-Prospecting,39,26,0
+20260327,facebook,paid_social,spring_promo_lookalike,21,12,1
+20260327,Facebook,paid_social,retargeting_website_visitors,25,15,0
+20260327,google,organic,(organic),48,28,2
+20260327,(direct),(none),(not set),52,31,3
+20260327,partner-site.com,referral,(not set),13,7,1
+20260328,Google,cpc,Brand-Search,21,11,2
+20260328,Google,cpc,SPRING_PROMO_SEARCH,13,8,0
+20260328,google,cpc,competitor_search,6,3,0
+20260328,google,cpc,remarketing_display,30,17,1
+20260328,facebook,paid_social,LEAD_FORM_PROSPECTING,22,12,1
+20260328,fb,paid_social,Spring-Promo-Lookalike,18,9,0
+20260328,meta,paid_social,retargeting-website-visitors,16,10,0
+20260328,google,organic,(organic),58,34,3
+20260328,(direct),(none),(not set),39,23,1
+20260328,partner-site.com,referral,(not set),7,4,0
+20260329,google,cpc,brand-search,19,10,1
+20260329,Google,cpc,spring_promo_search,17,10,1
+20260329,google,cpc,competitor_search,7,4,0
+20260329,Google,cpc,REMARKETING_DISPLAY,27,14,0
+20260329,facebook,paid_social,lead-form-prospecting,19,12,0
+20260329,fb,paid_social,spring-promo-lookalike,21,11,1
+20260329,Facebook,paid_social,Retargeting-Website-Visitors,17,10,0
+20260329,google,organic,(organic),56,33,0
+20260329,(direct),(none),(not set),48,28,1
+20260329,partner-site.com,referral,(not set),13,7,0
+20260330,google,cpc,brand-search,17,8,0
+20260330,google,cpc,spring-promo-search,25,15,0
+20260330,Google,cpc,Competitor-Search,14,7,1
+20260330,Google,cpc,remarketing_display,36,21,0
+20260330,facebook,paid_social,LEAD_FORM_PROSPECTING,36,23,1
+20260330,Facebook,paid_social,spring-promo-lookalike,24,16,1
+20260330,m.facebook.com,paid_social,RETARGETING_WEBSITE_VISITORS,23,13,0
+20260330,google,organic,(organic),58,34,1
+20260330,(direct),(none),(not set),64,38,0
+20260330,partner-site.com,referral,(not set),12,7,0
+20260331,google,cpc,Brand-Search,27,16,0
+20260331,google,cpc,SPRING_PROMO_SEARCH,18,11,1
+20260331,google,cpc,competitor_search,10,5,0
+20260331,Google,cpc,REMARKETING_DISPLAY,41,24,0
+20260331,m.facebook.com,paid_social,lead_form_prospecting,36,23,3
+20260331,meta,paid_social,spring-promo-lookalike,24,13,1
+20260331,facebook,paid_social,retargeting-website-visitors,20,10,1
+20260331,google,organic,(organic),63,37,1
+20260331,(direct),(none),(not set),48,28,1
+20260331,newsletter,email,monthly-newsletter,22,13,0
+20260331,partner-site.com,referral,(not set),9,5,1
+20260401,Google,cpc,brand_search,24,15,1
+20260401,Google,cpc,spring_promo_search,21,10,0
+20260401,Google,cpc,COMPETITOR_SEARCH,8,5,0
+20260401,google,cpc,remarketing-display,30,18,0
+20260401,Facebook,paid_social,lead-form-prospecting,29,20,2
+20260401,Facebook,paid_social,Spring-Promo-Lookalike,31,15,0
+20260401,Facebook,paid_social,retargeting-website-visitors,22,11,0
+20260401,google,organic,(organic),65,39,2
+20260401,(direct),(none),(not set),41,24,0
+20260401,partner-site.com,referral,(not set),13,7,1
+20260402,google,cpc,Brand-Search,22,12,2
+20260402,Google,cpc,spring_promo_search,20,11,2
+20260402,google,cpc,Competitor-Search,13,6,1
+20260402,google,cpc,remarketing_display,31,16,1
+20260402,fb,paid_social,lead-form-prospecting,37,23,0
+20260402,facebook,paid_social,spring-promo-lookalike,21,14,2
+20260402,facebook,paid_social,RETARGETING_WEBSITE_VISITORS,23,13,0
+20260402,google,organic,(organic),33,19,2
+20260402,(direct),(none),(not set),45,27,0
+20260402,partner-site.com,referral,(not set),13,7,0
+20260403,google,cpc,Brand-Search,25,15,2
+20260403,Google,cpc,spring_promo_search,19,12,0
+20260403,Google,cpc,competitor-search,15,7,0
+20260403,google,cpc,remarketing_display,37,25,0
+20260403,Facebook,paid_social,lead_form_prospecting,27,15,1
+20260403,facebook,paid_social,SPRING_PROMO_LOOKALIKE,26,16,0
+20260403,facebook,paid_social,retargeting_website_visitors,23,15,1
+20260403,google,organic,(organic),69,41,4
+20260403,(direct),(none),(not set),28,16,0
+20260403,partner-site.com,referral,(not set),9,5,0
+20260404,google,cpc,Brand-Search,13,7,3
+20260404,Google,cpc,spring_promo_search,16,10,0
+20260404,google,cpc,competitor_search,8,4,0
+20260404,google,cpc,remarketing_display,25,13,0
+20260404,fb,paid_social,lead_form_prospecting,17,9,3
+20260404,m.facebook.com,paid_social,Spring-Promo-Lookalike,14,7,0
+20260404,meta,paid_social,retargeting_website_visitors,16,10,1
+20260404,google,organic,(organic),49,29,3
+20260404,(direct),(none),(not set),35,21,1
+20260404,partner-site.com,referral,(not set),10,6,0
+20260405,google,cpc,brand-search,15,7,1
+20260405,google,cpc,Spring-Promo-Search,20,11,0
+20260405,Google,cpc,COMPETITOR_SEARCH,7,4,0
+20260405,Google,cpc,REMARKETING_DISPLAY,28,14,0
+20260405,fb,paid_social,lead-form-prospecting,16,10,0
+20260405,meta,paid_social,spring_promo_lookalike,15,8,0
+20260405,m.facebook.com,paid_social,RETARGETING_WEBSITE_VISITORS,14,7,1
+20260405,google,organic,(organic),64,38,2
+20260405,(direct),(none),(not set),50,30,2
+20260405,partner-site.com,referral,(not set),4,2,0
+20260406,Google,cpc,brand-search,22,12,1
+20260406,google,cpc,Spring-Promo-Search,17,9,1
+20260406,google,cpc,competitor_search,11,7,1
+20260406,Google,cpc,remarketing-display,30,18,1
+20260406,m.facebook.com,paid_social,Lead-Form-Prospecting,24,16,0
+20260406,meta,paid_social,spring-promo-lookalike,25,14,1
+20260406,fb,paid_social,retargeting_website_visitors,16,10,0
+20260406,google,organic,(organic),41,24,0
+20260406,(direct),(none),(not set),53,31,0
+20260406,partner-site.com,referral,(not set),12,7,1
+20260407,Google,cpc,BRAND_SEARCH,16,8,1
+20260407,google,cpc,spring-promo-search,27,18,1
+20260407,Google,cpc,Competitor-Search,12,6,0
+20260407,google,cpc,Remarketing-Display,41,21,1
+20260407,meta,paid_social,lead_form_prospecting,27,15,2
+20260407,facebook,paid_social,SPRING_PROMO_LOOKALIKE,23,12,1
+20260407,facebook,paid_social,RETARGETING_WEBSITE_VISITORS,26,14,1
+20260407,google,organic,(organic),89,53,0
+20260407,(direct),(none),(not set),44,26,0
+20260407,newsletter,email,monthly-newsletter,36,21,0
+20260407,partner-site.com,referral,(not set),13,7,1
+20260408,google,cpc,BRAND_SEARCH,22,12,3
+20260408,Google,cpc,spring_promo_search,24,14,1
+20260408,Google,cpc,COMPETITOR_SEARCH,11,6,0
+20260408,google,cpc,Remarketing-Display,48,28,1
+20260408,fb,paid_social,lead_form_prospecting,31,17,2
+20260408,m.facebook.com,paid_social,spring_promo_lookalike,31,17,0
+20260408,m.facebook.com,paid_social,retargeting-website-visitors,24,13,0
+20260408,google,organic,(organic),72,43,2
+20260408,(direct),(none),(not set),34,20,1
+20260408,partner-site.com,referral,(not set),8,4,0
+20260409,google,cpc,BRAND_SEARCH,21,11,1
+20260409,google,cpc,spring-promo-search,24,14,0
+20260409,Google,cpc,Competitor-Search,11,7,0
+20260409,google,cpc,remarketing-display,26,17,0
+20260409,facebook,paid_social,LEAD_FORM_PROSPECTING,26,16,1
+20260409,facebook,paid_social,spring_promo_lookalike,25,14,0
+20260409,facebook,paid_social,retargeting_website_visitors,24,13,0
+20260409,google,organic,(organic),54,32,3
+20260409,(direct),(none),(not set),42,25,0
+20260409,partner-site.com,referral,(not set),12,7,0
+20260410,Google,cpc,brand_search,25,14,2
+20260410,google,cpc,SPRING_PROMO_SEARCH,26,14,0
+20260410,Google,cpc,competitor-search,13,7,0
+20260410,Google,cpc,REMARKETING_DISPLAY,26,14,0
+20260410,facebook,paid_social,lead_form_prospecting,23,12,2
+20260410,facebook,paid_social,spring_promo_lookalike,29,15,0
+20260410,facebook,paid_social,retargeting-website-visitors,22,14,1
+20260410,google,organic,(organic),41,24,4
+20260410,(direct),(none),(not set),39,23,2
+20260410,partner-site.com,referral,(not set),15,9,1
+20260411,Google,cpc,Brand-Search,17,11,2
+20260411,google,cpc,spring_promo_search,19,10,0
+20260411,Google,cpc,COMPETITOR_SEARCH,8,5,0
+20260411,Google,cpc,remarketing-display,33,20,0
+20260411,fb,paid_social,lead-form-prospecting,19,11,3
+20260411,fb,paid_social,spring-promo-lookalike,16,10,1
+20260411,m.facebook.com,paid_social,retargeting-website-visitors,16,8,0
+20260411,google,organic,(organic),52,31,2
+20260411,(direct),(none),(not set),34,20,0
+20260411,partner-site.com,referral,(not set),13,7,1
+20260412,google,cpc,brand_search,13,8,0
+20260412,google,cpc,spring-promo-search,13,6,0
+20260412,Google,cpc,competitor_search,10,5,1
+20260412,google,cpc,REMARKETING_DISPLAY,30,20,0
+20260412,Facebook,paid_social,Lead-Form-Prospecting,24,15,2
+20260412,fb,paid_social,spring_promo_lookalike,16,11,0
+20260412,Facebook,paid_social,retargeting_website_visitors,16,11,0
+20260412,google,organic,(organic),44,26,2
+20260412,(direct),(none),(not set),44,26,1
+20260412,partner-site.com,referral,(not set),16,9,1
+20260413,Google,cpc,brand_search,24,16,1
+20260413,google,cpc,spring-promo-search,20,11,2
+20260413,Google,cpc,COMPETITOR_SEARCH,15,8,1
+20260413,Google,cpc,remarketing_display,39,23,0
+20260413,Facebook,paid_social,LEAD_FORM_PROSPECTING,30,20,1
+20260413,fb,paid_social,Spring-Promo-Lookalike,33,19,1
+20260413,m.facebook.com,paid_social,retargeting-website-visitors,25,13,0
+20260413,google,organic,(organic),46,27,1
+20260413,(direct),(none),(not set),55,33,1
+20260413,partner-site.com,referral,(not set),11,6,1
+20260414,Google,cpc,brand_search,22,13,1
+20260414,google,cpc,Spring-Promo-Search,26,13,1
+20260414,Google,cpc,COMPETITOR_SEARCH,12,7,1
+20260414,Google,cpc,Remarketing-Display,37,25,0
+20260414,meta,paid_social,LEAD_FORM_PROSPECTING,40,20,3
+20260414,Facebook,paid_social,spring_promo_lookalike,24,13,0
+20260414,fb,paid_social,retargeting_website_visitors,28,16,0
+20260414,google,organic,(organic),52,31,4
+20260414,(direct),(none),(not set),35,21,2
+20260414,newsletter,email,monthly-newsletter,31,18,1
+20260414,partner-site.com,referral,(not set),10,6,1
+20260415,google,cpc,Brand-Search,29,17,0
+20260415,google,cpc,spring-promo-search,25,17,1
+20260415,Google,cpc,Competitor-Search,12,6,0
+20260415,google,cpc,REMARKETING_DISPLAY,31,20,0
+20260415,Facebook,paid_social,lead_form_prospecting,34,18,2
+20260415,m.facebook.com,paid_social,SPRING_PROMO_LOOKALIKE,30,19,1
+20260415,fb,paid_social,RETARGETING_WEBSITE_VISITORS,29,19,1
+20260415,google,organic,(organic),61,36,2
+20260415,(direct),(none),(not set),42,25,1
+20260415,partner-site.com,referral,(not set),10,6,1
+20260416,Google,cpc,BRAND_SEARCH,24,14,1
+20260416,Google,cpc,SPRING_PROMO_SEARCH,23,15,1
+20260416,Google,cpc,COMPETITOR_SEARCH,12,6,0
+20260416,google,cpc,REMARKETING_DISPLAY,31,19,0
+20260416,meta,paid_social,Lead-Form-Prospecting,30,20,3
+20260416,fb,paid_social,SPRING_PROMO_LOOKALIKE,30,19,1
+20260416,Facebook,paid_social,retargeting_website_visitors,23,12,0
+20260416,google,organic,(organic),63,37,3
+20260416,(direct),(none),(not set),40,24,1
+20260416,partner-site.com,referral,(not set),12,7,1
+20260417,Google,cpc,Brand-Search,18,11,1
+20260417,Google,cpc,SPRING_PROMO_SEARCH,25,17,2
+20260417,google,cpc,competitor-search,15,9,0
+20260417,Google,cpc,remarketing-display,28,14,0
+20260417,facebook,paid_social,lead_form_prospecting,33,22,0
+20260417,meta,paid_social,SPRING_PROMO_LOOKALIKE,21,13,1
+20260417,meta,paid_social,Retargeting-Website-Visitors,26,17,0
+20260417,google,organic,(organic),33,19,2
+20260417,(direct),(none),(not set),48,28,0
+20260417,partner-site.com,referral,(not set),18,10,0
+20260418,Google,cpc,BRAND_SEARCH,14,8,1
+20260418,google,cpc,SPRING_PROMO_SEARCH,16,9,1
+20260418,Google,cpc,competitor_search,9,6,0
+20260418,Google,cpc,Remarketing-Display,23,14,1
+20260418,fb,paid_social,LEAD_FORM_PROSPECTING,18,12,0
+20260418,facebook,paid_social,SPRING_PROMO_LOOKALIKE,14,7,0
+20260418,meta,paid_social,retargeting_website_visitors,17,9,1
+20260418,google,organic,(organic),33,19,2
+20260418,(direct),(none),(not set),39,23,0
+20260418,partner-site.com,referral,(not set),11,6,1
+20260419,Google,cpc,brand_search,20,11,1
+20260419,Google,cpc,SPRING_PROMO_SEARCH,17,10,0
+20260419,Google,cpc,COMPETITOR_SEARCH,8,4,0
+20260419,Google,cpc,remarketing-display,26,16,0
+20260419,fb,paid_social,Lead-Form-Prospecting,18,10,1
+20260419,m.facebook.com,paid_social,spring-promo-lookalike,16,8,1
+20260419,fb,paid_social,RETARGETING_WEBSITE_VISITORS,17,10,0
+20260419,google,organic,(organic),40,24,0
+20260419,(direct),(none),(not set),39,23,0
+20260419,partner-site.com,referral,(not set),9,5,1
+20260420,Google,cpc,brand-search,24,16,3
+20260420,google,cpc,spring-promo-search,27,18,0
+20260420,google,cpc,competitor-search,12,6,0
+20260420,Google,cpc,remarketing-display,45,25,1
+20260420,fb,paid_social,lead_form_prospecting,25,13,2
+20260420,Facebook,paid_social,SPRING_PROMO_LOOKALIKE,25,16,3
+20260420,meta,paid_social,RETARGETING_WEBSITE_VISITORS,29,20,2
+20260420,google,organic,(organic),70,42,1
+20260420,(direct),(none),(not set),42,25,2
+20260420,partner-site.com,referral,(not set),16,9,0
+20260421,google,cpc,Brand-Search,22,13,2
+20260421,Google,cpc,spring_promo_search,25,12,1
+20260421,Google,cpc,competitor_search,11,6,0
+20260421,google,cpc,Remarketing-Display,30,20,0
+20260421,fb,paid_social,lead_form_prospecting,34,21,3
+20260421,facebook,paid_social,spring-promo-lookalike,27,17,1
+20260421,facebook,paid_social,retargeting-website-visitors,29,19,0
+20260421,google,organic,(organic),57,34,1
+20260421,(direct),(none),(not set),49,29,0
+20260421,newsletter,email,monthly-newsletter,32,19,0
+20260421,partner-site.com,referral,(not set),4,2,1
+20260422,google,cpc,brand-search,20,13,1
+20260422,google,cpc,Spring-Promo-Search,26,15,0
+20260422,Google,cpc,competitor_search,9,5,0
+20260422,google,cpc,remarketing-display,37,19,0
+20260422,meta,paid_social,Lead-Form-Prospecting,42,26,1
+20260422,m.facebook.com,paid_social,Spring-Promo-Lookalike,20,10,2
+20260422,meta,paid_social,RETARGETING_WEBSITE_VISITORS,24,13,0
+20260422,google,organic,(organic),73,43,1
+20260422,(direct),(none),(not set),47,28,0
+20260422,partner-site.com,referral,(not set),10,6,2
+20260423,Google,cpc,brand_search,20,10,1
+20260423,Google,cpc,spring-promo-search,20,12,1
+20260423,google,cpc,competitor-search,8,5,0
+20260423,Google,cpc,REMARKETING_DISPLAY,34,19,1
+20260423,m.facebook.com,paid_social,lead-form-prospecting,33,18,0
+20260423,facebook,paid_social,spring-promo-lookalike,28,17,0
+20260423,meta,paid_social,RETARGETING_WEBSITE_VISITORS,23,12,0
+20260423,google,organic,(organic),67,40,1
+20260423,(direct),(none),(not set),31,18,2
+20260423,partner-site.com,referral,(not set),12,7,0
+20260424,google,cpc,BRAND_SEARCH,25,14,1
+20260424,Google,cpc,SPRING_PROMO_SEARCH,22,13,0
+20260424,google,cpc,COMPETITOR_SEARCH,14,7,0
+20260424,Google,cpc,REMARKETING_DISPLAY,28,15,0
+20260424,fb,paid_social,lead-form-prospecting,36,25,2
+20260424,Facebook,paid_social,spring_promo_lookalike,23,12,1
+20260424,Facebook,paid_social,Retargeting-Website-Visitors,18,10,1
+20260424,google,organic,(organic),60,36,3
+20260424,(direct),(none),(not set),25,15,0
+20260424,partner-site.com,referral,(not set),10,6,1
+20260425,google,cpc,Brand-Search,17,11,0
+20260425,Google,cpc,spring_promo_search,16,10,1
+20260425,Google,cpc,COMPETITOR_SEARCH,9,5,0
+20260425,Google,cpc,remarketing-display,27,14,1
+20260425,fb,paid_social,Lead-Form-Prospecting,18,10,0
+20260425,meta,paid_social,Spring-Promo-Lookalike,15,8,1
+20260425,facebook,paid_social,Retargeting-Website-Visitors,16,10,0
+20260425,google,organic,(organic),64,38,2
+20260425,(direct),(none),(not set),46,27,1
+20260425,partner-site.com,referral,(not set),15,9,0
+20260426,Google,cpc,brand-search,14,9,1
+20260426,google,cpc,SPRING_PROMO_SEARCH,19,11,0
+20260426,Google,cpc,COMPETITOR_SEARCH,10,5,0
+20260426,Google,cpc,REMARKETING_DISPLAY,27,18,0
+20260426,Facebook,paid_social,LEAD_FORM_PROSPECTING,20,11,1
+20260426,meta,paid_social,spring-promo-lookalike,22,15,0
+20260426,m.facebook.com,paid_social,retargeting_website_visitors,18,12,0
+20260426,google,organic,(organic),42,25,1
+20260426,(direct),(none),(not set),34,20,1
+20260426,partner-site.com,referral,(not set),15,9,1
+20260427,google,cpc,BRAND_SEARCH,26,13,2
+20260427,google,cpc,SPRING_PROMO_SEARCH,23,15,3
+20260427,Google,cpc,competitor_search,9,5,0
+20260427,Google,cpc,remarketing_display,26,15,0
+20260427,fb,paid_social,LEAD_FORM_PROSPECTING,35,21,1
+20260427,m.facebook.com,paid_social,SPRING_PROMO_LOOKALIKE,21,14,0
+20260427,fb,paid_social,retargeting-website-visitors,23,14,1
+20260427,google,organic,(organic),60,36,4
+20260427,(direct),(none),(not set),40,24,1
+20260427,partner-site.com,referral,(not set),12,7,0
+20260428,google,cpc,BRAND_SEARCH,23,11,1
+20260428,Google,cpc,spring-promo-search,23,11,0
+20260428,google,cpc,competitor_search,13,7,0
+20260428,google,cpc,REMARKETING_DISPLAY,30,17,0
+20260428,facebook,paid_social,LEAD_FORM_PROSPECTING,28,17,0
+20260428,Facebook,paid_social,Spring-Promo-Lookalike,22,14,0
+20260428,facebook,paid_social,retargeting_website_visitors,17,10,1
+20260428,google,organic,(organic),29,17,0
+20260428,(direct),(none),(not set),30,18,1
+20260428,newsletter,email,monthly-newsletter,30,18,0
+20260428,partner-site.com,referral,(not set),10,6,0
+20260429,google,cpc,BRAND_SEARCH,17,9,1
+20260429,google,cpc,spring_promo_search,22,12,1
+20260429,google,cpc,Competitor-Search,11,5,0
+20260429,Google,cpc,REMARKETING_DISPLAY,46,27,0
+20260429,facebook,paid_social,Lead-Form-Prospecting,34,18,1
+20260429,facebook,paid_social,spring_promo_lookalike,20,13,0
+20260429,facebook,paid_social,RETARGETING_WEBSITE_VISITORS,30,18,1
+20260429,google,organic,(organic),58,34,4
+20260429,(direct),(none),(not set),33,19,0
+20260429,partner-site.com,referral,(not set),9,5,0
+20260430,google,cpc,brand_search,22,11,0
+20260430,google,cpc,SPRING_PROMO_SEARCH,24,15,0
+20260430,Google,cpc,COMPETITOR_SEARCH,11,7,0
+20260430,Google,cpc,REMARKETING_DISPLAY,40,26,0
+20260430,meta,paid_social,lead_form_prospecting,31,18,2
+20260430,m.facebook.com,paid_social,spring_promo_lookalike,23,12,0
+20260430,m.facebook.com,paid_social,RETARGETING_WEBSITE_VISITORS,18,12,0
+20260430,google,organic,(organic),56,33,0
+20260430,(direct),(none),(not set),34,20,0
+20260430,partner-site.com,referral,(not set),11,6,1
+20260501,google,cpc,BRAND_SEARCH,26,13,4
+20260501,google,cpc,Spring-Promo-Search,27,14,0
+20260501,Google,cpc,COMPETITOR_SEARCH,10,6,0
+20260501,Google,cpc,Remarketing-Display,34,21,1
+20260501,Facebook,paid_social,LEAD_FORM_PROSPECTING,39,24,3
+20260501,m.facebook.com,paid_social,spring_promo_lookalike,22,11,1
+20260501,meta,paid_social,retargeting_website_visitors,18,9,0
+20260501,google,organic,(organic),76,45,2
+20260501,(direct),(none),(not set),47,28,0
+20260501,partner-site.com,referral,(not set),13,7,0
+20260502,google,cpc,brand-search,14,7,1
+20260502,Google,cpc,SPRING_PROMO_SEARCH,13,7,1
+20260502,google,cpc,Competitor-Search,8,5,0
+20260502,google,cpc,remarketing-display,20,12,0
+20260502,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,21,13,1
+20260502,fb,paid_social,SPRING_PROMO_LOOKALIKE,23,12,0
+20260502,m.facebook.com,paid_social,retargeting-website-visitors,20,12,0
+20260502,google,organic,(organic),62,37,2
+20260502,(direct),(none),(not set),30,18,1
+20260502,partner-site.com,referral,(not set),6,3,0
+20260503,google,cpc,brand_search,13,7,0
+20260503,Google,cpc,Spring-Promo-Search,16,8,0
+20260503,Google,cpc,competitor-search,8,5,0
+20260503,Google,cpc,REMARKETING_DISPLAY,23,15,1
+20260503,facebook,paid_social,Lead-Form-Prospecting,16,8,1
+20260503,m.facebook.com,paid_social,Spring-Promo-Lookalike,18,11,0
+20260503,facebook,paid_social,RETARGETING_WEBSITE_VISITORS,17,8,0
+20260503,google,organic,(organic),78,46,1
+20260503,(direct),(none),(not set),54,32,1
+20260503,partner-site.com,referral,(not set),14,8,2
+20260504,google,cpc,BRAND_SEARCH,25,13,2
+20260504,google,cpc,spring-promo-search,23,15,0
+20260504,google,cpc,competitor-search,14,8,0
+20260504,google,cpc,REMARKETING_DISPLAY,43,22,0
+20260504,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,39,21,3
+20260504,Facebook,paid_social,SPRING_PROMO_LOOKALIKE,26,17,2
+20260504,facebook,paid_social,retargeting-website-visitors,28,19,1
+20260504,google,organic,(organic),34,20,0
+20260504,(direct),(none),(not set),32,19,0
+20260504,partner-site.com,referral,(not set),16,9,1
+20260505,Google,cpc,Brand-Search,23,14,1
+20260505,Google,cpc,Spring-Promo-Search,16,10,0
+20260505,Google,cpc,competitor_search,12,6,0
+20260505,Google,cpc,remarketing-display,46,27,0
+20260505,facebook,paid_social,lead_form_prospecting,39,26,1
+20260505,facebook,paid_social,spring-promo-lookalike,20,13,2
+20260505,fb,paid_social,retargeting-website-visitors,20,13,1
+20260505,google,organic,(organic),35,21,2
+20260505,(direct),(none),(not set),28,16,0
+20260505,newsletter,email,monthly-newsletter,24,14,1
+20260505,partner-site.com,referral,(not set),13,7,1
+20260506,google,cpc,BRAND_SEARCH,18,9,2
+20260506,Google,cpc,SPRING_PROMO_SEARCH,25,17,0
+20260506,google,cpc,COMPETITOR_SEARCH,11,7,0
+20260506,Google,cpc,remarketing-display,37,22,0
+20260506,Facebook,paid_social,LEAD_FORM_PROSPECTING,27,18,3
+20260506,m.facebook.com,paid_social,spring-promo-lookalike,23,13,0
+20260506,fb,paid_social,RETARGETING_WEBSITE_VISITORS,26,15,1
+20260506,google,organic,(organic),47,28,1
+20260506,(direct),(none),(not set),28,16,1
+20260506,partner-site.com,referral,(not set),11,6,2
+20260507,google,cpc,Brand-Search,24,15,2
+20260507,google,cpc,spring_promo_search,25,17,0
+20260507,Google,cpc,competitor_search,10,5,0
+20260507,google,cpc,remarketing-display,47,30,0
+20260507,Facebook,paid_social,lead_form_prospecting,32,17,3
+20260507,Facebook,paid_social,Spring-Promo-Lookalike,22,15,0
+20260507,facebook,paid_social,RETARGETING_WEBSITE_VISITORS,26,14,1
+20260507,google,organic,(organic),38,22,1
+20260507,(direct),(none),(not set),50,30,0
+20260507,partner-site.com,referral,(not set),12,7,0
+20260508,google,cpc,BRAND_SEARCH,21,11,4
+20260508,Google,cpc,spring_promo_search,21,12,1
+20260508,google,cpc,competitor-search,15,8,1
+20260508,Google,cpc,Remarketing-Display,36,18,1
+20260508,m.facebook.com,paid_social,lead_form_prospecting,34,17,1
+20260508,Facebook,paid_social,spring-promo-lookalike,20,12,0
+20260508,Facebook,paid_social,retargeting_website_visitors,30,19,0
+20260508,google,organic,(organic),48,28,3
+(not set),(direct),(none),(not set),29,17,0
+20260508,partner-site.com,referral,(not set),14,8,1
+20260509,google,cpc,brand_search,14,8,1
+20260509,google,cpc,spring_promo_search,12,6,1
+20260509,Google,cpc,competitor_search,8,4,0
+20260509,Google,cpc,Remarketing-Display,17,11,0
+20260509,Facebook,paid_social,Lead-Form-Prospecting,22,12,1
+20260509,meta,paid_social,SPRING_PROMO_LOOKALIKE,20,10,1
+20260509,facebook,paid_social,retargeting-website-visitors,17,11,2
+20260509,google,organic,(organic),32,19,1
+20260509,(direct),(none),(not set),42,25,1
+20260509,partner-site.com,referral,(not set),5,3,0
+20260510,google,cpc,BRAND_SEARCH,19,9,0
+20260510,google,cpc,Spring-Promo-Search,20,10,1
+20260510,google,cpc,competitor_search,9,5,0
+20260510,google,cpc,remarketing-display,23,15,1
+20260510,Facebook,paid_social,lead_form_prospecting,23,11,1
+20260510,facebook,paid_social,spring_promo_lookalike,13,9,1
+20260510,fb,paid_social,retargeting_website_visitors,15,8,1
+20260510,google,organic,(organic),78,46,1
+20260510,(direct),(none),(not set),44,26,1
+20260510,partner-site.com,referral,(not set),11,6,2
+20260511,Google,cpc,brand_search,23,14,2
+20260511,Google,cpc,spring_promo_search,24,16,0
+20260511,Google,cpc,competitor-search,9,5,0
+20260511,Google,cpc,REMARKETING_DISPLAY,42,21,1
+20260511,facebook,paid_social,lead_form_prospecting,38,20,1
+20260511,facebook,paid_social,Spring-Promo-Lookalike,25,16,1
+20260511,meta,paid_social,Retargeting-Website-Visitors,20,12,1
+20260511,google,organic,(organic),64,38,1
+20260511,(direct),(none),(not set),42,25,1
+20260511,partner-site.com,referral,(not set),11,6,1
+20260512,google,cpc,brand-search,19,10,2
+20260512,google,cpc,spring-promo-search,19,11,0
+20260512,Google,cpc,competitor-search,13,7,1
+20260512,google,cpc,remarketing_display,32,18,1
+20260512,Facebook,paid_social,LEAD_FORM_PROSPECTING,39,22,3
+20260512,Facebook,paid_social,SPRING_PROMO_LOOKALIKE,32,18,2
+20260512,meta,paid_social,retargeting_website_visitors,23,14,0
+20260512,google,organic,(organic),22,13,3
+20260512,(direct),(none),(not set),43,25,0
+20260512,newsletter,email,monthly-newsletter,32,19,1
+20260512,partner-site.com,referral,(not set),13,7,0
+20260513,google,cpc,brand_search,23,15,0
+20260513,google,cpc,spring-promo-search,23,13,1
+20260513,google,cpc,COMPETITOR_SEARCH,9,4,0
+20260513,google,cpc,Remarketing-Display,41,21,0
+20260513,m.facebook.com,paid_social,Lead-Form-Prospecting,35,23,3
+20260513,meta,paid_social,spring-promo-lookalike,27,14,2
+20260513,m.facebook.com,paid_social,RETARGETING_WEBSITE_VISITORS,27,15,0
+20260513,google,organic,(organic),47,28,2
+20260513,(direct),(none),(not set),44,26,1
+20260513,partner-site.com,referral,(not set),14,8,0
+20260514,google,cpc,brand-search,19,10,1
+20260514,Google,cpc,spring-promo-search,20,13,0
+20260514,Google,cpc,competitor_search,14,8,0
+20260514,Google,cpc,REMARKETING_DISPLAY,37,22,0
+20260514,Facebook,paid_social,lead_form_prospecting,24,15,1
+20260514,fb,paid_social,SPRING_PROMO_LOOKALIKE,26,17,0
+20260514,m.facebook.com,paid_social,retargeting_website_visitors,25,13,0
+20260514,google,organic,(organic),58,34,2
+20260514,(direct),(none),(not set),34,20,1
+20260514,partner-site.com,referral,(not set),12,7,0
+20260515,Google,cpc,Brand-Search,17,8,1
+20260515,google,cpc,SPRING_PROMO_SEARCH,23,11,1
+20260515,Google,cpc,Competitor-Search,12,6,1
+20260515,google,cpc,remarketing_display,40,26,2
+20260515,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,25,15,2
+20260515,meta,paid_social,SPRING_PROMO_LOOKALIKE,22,11,3
+20260515,Facebook,paid_social,retargeting_website_visitors,20,11,0
+20260515,google,organic,(organic),47,28,1
+20260515,(direct),(none),(not set),48,28,0
+20260515,partner-site.com,referral,(not set),16,9,1
+20260516,Google,cpc,brand-search,14,7,0
+20260516,Google,cpc,Spring-Promo-Search,20,10,1
+20260516,Google,cpc,COMPETITOR_SEARCH,7,4,1
+20260516,Google,cpc,remarketing-display,26,13,0
+20260516,meta,paid_social,lead-form-prospecting,21,14,1
+20260516,meta,paid_social,spring_promo_lookalike,21,13,1
+20260516,fb,paid_social,Retargeting-Website-Visitors,13,6,0
+20260516,google,organic,(organic),54,32,0
+20260516,(direct),(none),(not set),26,15,0
+20260516,partner-site.com,referral,(not set),8,4,1
+20260517,google,cpc,BRAND_SEARCH,15,8,1
+20260517,google,cpc,spring-promo-search,18,9,0
+20260517,google,cpc,COMPETITOR_SEARCH,8,4,0
+20260517,Google,cpc,remarketing-display,28,15,0
+20260517,m.facebook.com,paid_social,lead-form-prospecting,25,17,0
+20260517,Facebook,paid_social,spring-promo-lookalike,17,11,0
+20260517,meta,paid_social,Retargeting-Website-Visitors,12,6,1
+20260517,google,organic,(organic),54,32,3
+20260517,(direct),(none),(not set),24,14,2
+20260517,partner-site.com,referral,(not set),14,8,0
+20260518,Google,cpc,brand_search,23,15,3
+20260518,google,cpc,SPRING_PROMO_SEARCH,20,10,0
+20260518,google,cpc,Competitor-Search,13,7,0
+20260518,google,cpc,remarketing-display,41,25,0
+20260518,Facebook,paid_social,lead-form-prospecting,25,12,1
+20260518,Facebook,paid_social,SPRING_PROMO_LOOKALIKE,29,16,1
+20260518,Facebook,paid_social,retargeting-website-visitors,28,14,0
+20260518,google,organic,(organic),91,54,0
+20260518,(direct),(none),(not set),39,23,1
+20260518,partner-site.com,referral,(not set),6,3,1
+20260519,google,cpc,brand_search,18,9,1
+20260519,Google,cpc,spring_promo_search,27,14,0
+20260519,Google,cpc,competitor_search,14,9,1
+20260519,Google,cpc,REMARKETING_DISPLAY,40,21,0
+20260519,meta,paid_social,Lead-Form-Prospecting,41,25,0
+20260519,Facebook,paid_social,Spring-Promo-Lookalike,30,16,1
+20260519,fb,paid_social,retargeting_website_visitors,19,11,1
+20260519,google,organic,(organic),44,26,3
+20260519,(direct),(none),(not set),44,26,1
+20260519,newsletter,email,monthly-newsletter,16,9,2
+20260519,partner-site.com,referral,(not set),14,8,0
+20260520,google,cpc,BRAND_SEARCH,20,10,1
+20260520,google,cpc,SPRING_PROMO_SEARCH,24,13,0
+20260520,Google,cpc,Competitor-Search,12,6,1
+20260520,Google,cpc,Remarketing-Display,35,22,0
+20260520,facebook,paid_social,lead-form-prospecting,38,20,0
+20260520,meta,paid_social,spring-promo-lookalike,34,23,2
+20260520,m.facebook.com,paid_social,Retargeting-Website-Visitors,23,14,1
+20260520,google,organic,(organic),63,37,1
+20260520,(direct),(none),(not set),23,13,1
+20260520,partner-site.com,referral,(not set),9,5,1
+20260521,Google,cpc,brand_search,21,10,0
+20260521,google,cpc,spring-promo-search,25,12,1
+20260521,Google,cpc,Competitor-Search,10,6,0
+20260521,Google,cpc,remarketing_display,36,23,1
+20260521,Facebook,paid_social,lead-form-prospecting,26,17,2
+20260521,meta,paid_social,spring-promo-lookalike,22,12,0
+20260521,m.facebook.com,paid_social,RETARGETING_WEBSITE_VISITORS,20,10,0
+20260521,google,organic,(organic),42,25,2
+20260521,(direct),(none),(not set),42,25,0
+20260521,partner-site.com,referral,(not set),12,7,1
+20260522,Google,cpc,brand-search,21,11,1
+20260522,google,cpc,spring-promo-search,25,13,3
+20260522,google,cpc,competitor_search,13,7,0
+20260522,Google,cpc,remarketing-display,42,22,0
+20260522,fb,paid_social,lead_form_prospecting,24,14,3
+20260522,fb,paid_social,Spring-Promo-Lookalike,20,12,1
+20260522,meta,paid_social,RETARGETING_WEBSITE_VISITORS,25,13,0
+20260522,google,organic,(organic),67,40,3
+20260522,(direct),(none),(not set),47,28,0
+20260522,partner-site.com,referral,(not set),3,1,0
+20260523,Google,cpc,brand_search,16,8,2
+20260523,Google,cpc,spring_promo_search,19,9,0
+20260523,Google,cpc,competitor-search,7,4,0
+20260523,google,cpc,Remarketing-Display,26,15,1
+20260523,fb,paid_social,lead-form-prospecting,18,9,1
+20260523,meta,paid_social,spring_promo_lookalike,25,17,0
+20260523,Facebook,paid_social,RETARGETING_WEBSITE_VISITORS,15,8,1
+20260523,google,organic,(organic),54,32,1
+20260523,(direct),(none),(not set),36,21,2
+20260523,partner-site.com,referral,(not set),9,5,0
+20260524,google,cpc,BRAND_SEARCH,12,7,1
+20260524,Google,cpc,SPRING_PROMO_SEARCH,14,7,1
+20260524,Google,cpc,competitor_search,8,4,1
+20260524,Google,cpc,remarketing_display,28,16,0
+20260524,fb,paid_social,lead-form-prospecting,27,17,1
+20260524,facebook,paid_social,spring_promo_lookalike,22,13,1
+20260524,facebook,paid_social,RETARGETING_WEBSITE_VISITORS,17,10,0
+20260524,google,organic,(organic),71,42,1
+20260524,(direct),(none),(not set),41,24,2
+20260524,partner-site.com,referral,(not set),16,9,0
+20260525,Google,cpc,brand-search,21,12,1
+20260525,Google,cpc,SPRING_PROMO_SEARCH,23,12,2
+20260525,Google,cpc,COMPETITOR_SEARCH,13,6,0
+20260525,Google,cpc,remarketing-display,30,20,1
+20260525,meta,paid_social,LEAD_FORM_PROSPECTING,28,16,2
+20260525,Facebook,paid_social,Spring-Promo-Lookalike,24,15,1
+20260525,Facebook,paid_social,Retargeting-Website-Visitors,24,12,0
+20260525,google,organic,(organic),44,26,2
+20260525,(direct),(none),(not set),58,34,0
+20260525,partner-site.com,referral,(not set),12,7,1
+20260526,Google,cpc,BRAND_SEARCH,23,15,2
+20260526,Google,cpc,spring-promo-search,18,12,0
+20260526,Google,cpc,Competitor-Search,12,6,0
+20260526,google,cpc,remarketing-display,33,17,0
+20260526,meta,paid_social,LEAD_FORM_PROSPECTING,35,18,1
+20260526,facebook,paid_social,SPRING_PROMO_LOOKALIKE,31,18,1
+20260526,meta,paid_social,Retargeting-Website-Visitors,16,8,0
+20260526,google,organic,(organic),45,27,2
+20260526,(direct),(none),(not set),44,26,1
+20260526,newsletter,email,monthly-newsletter,25,15,1
+20260526,partner-site.com,referral,(not set),10,6,1
+20260527,Google,cpc,Brand-Search,24,12,3
+20260527,google,cpc,spring_promo_search,18,10,0
+20260527,google,cpc,COMPETITOR_SEARCH,12,7,1
+20260527,google,cpc,Remarketing-Display,28,16,0
+20260527,meta,paid_social,LEAD_FORM_PROSPECTING,42,26,2
+20260527,m.facebook.com,paid_social,spring-promo-lookalike,22,14,1
+20260527,Facebook,paid_social,retargeting-website-visitors,18,11,0
+20260527,google,organic,(organic),26,15,2
+20260527,(direct),(none),(not set),39,23,1
+20260527,partner-site.com,referral,(not set),12,7,0
+20260528,google,cpc,brand-search,22,11,2
+20260528,Google,cpc,spring_promo_search,22,13,2
+20260528,Google,cpc,Competitor-Search,13,6,0
+20260528,google,cpc,remarketing-display,42,29,0
+20260528,fb,paid_social,LEAD_FORM_PROSPECTING,31,17,1
+20260528,m.facebook.com,paid_social,spring-promo-lookalike,24,15,2
+20260528,fb,paid_social,retargeting_website_visitors,28,18,1
+20260528,google,organic,(organic),42,25,2
+20260528,(direct),(none),(not set),36,21,1
+20260528,partner-site.com,referral,(not set),16,9,1
+20260529,google,cpc,BRAND_SEARCH,23,13,0
+20260529,Google,cpc,Spring-Promo-Search,25,15,1
+20260529,google,cpc,competitor-search,10,5,0
+20260529,Google,cpc,REMARKETING_DISPLAY,42,26,0
+20260529,facebook,paid_social,LEAD_FORM_PROSPECTING,30,16,1
+20260529,facebook,paid_social,spring-promo-lookalike,25,13,1
+20260529,fb,paid_social,Retargeting-Website-Visitors,20,10,0
+20260529,google,organic,(organic),41,24,3
+20260529,(direct),(none),(not set),39,23,0
+20260529,partner-site.com,referral,(not set),11,6,1
+20260530,Google,cpc,Brand-Search,14,9,0
+20260530,google,cpc,spring-promo-search,17,10,1
+20260530,Google,cpc,competitor_search,9,5,0
+20260530,google,cpc,REMARKETING_DISPLAY,25,15,0
+20260530,meta,paid_social,LEAD_FORM_PROSPECTING,27,15,0
+20260530,Facebook,paid_social,SPRING_PROMO_LOOKALIKE,23,14,2
+20260530,m.facebook.com,paid_social,retargeting_website_visitors,15,8,0
+20260530,google,organic,(organic),44,26,0
+20260530,(direct),(none),(not set),48,28,2
+20260530,partner-site.com,referral,(not set),11,6,0
+20260531,google,cpc,brand_search,12,8,1
+20260531,Google,cpc,spring-promo-search,12,7,1
+20260531,Google,cpc,competitor_search,8,4,0
+20260531,google,cpc,remarketing-display,25,16,1
+20260531,fb,paid_social,LEAD_FORM_PROSPECTING,22,14,0
+20260531,meta,paid_social,Spring-Promo-Lookalike,20,12,0
+20260531,facebook,paid_social,retargeting_website_visitors,13,7,0
+20260531,google,organic,(organic),43,25,0
+20260531,(direct),(none),(not set),30,18,0
+20260531,partner-site.com,referral,(not set),12,7,1
+20260601,Google,cpc,brand-search,28,15,2
+20260601,google,cpc,competitor_search,11,6,1
+20260601,google,cpc,remarketing-display,36,21,1
+20260601,m.facebook.com,paid_social,Lead-Form-Prospecting,26,17,0
+20260601,Facebook,paid_social,Retargeting-Website-Visitors,22,14,1
+20260601,meta,paid_social,webinar-signup,21,13,1
+20260601,google,organic,(organic),68,40,0
+20260601,(direct),(none),(not set),56,33,0
+20260601,partner-site.com,referral,(not set),17,10,0
+20260602,google,cpc,brand_search,26,14,1
+20260602,google,cpc,competitor_search,13,6,0
+20260602,google,cpc,Remarketing-Display,33,19,0
+20260602,m.facebook.com,paid_social,Lead-Form-Prospecting,25,15,1
+20260602,m.facebook.com,paid_social,retargeting-website-visitors,23,12,1
+20260602,m.facebook.com,paid_social,WEBINAR_SIGNUP,26,16,0
+20260602,google,organic,(organic),56,33,3
+20260602,(direct),(none),(not set),36,21,0
+20260602,newsletter,email,monthly-newsletter,19,11,0
+20260602,partner-site.com,referral,(not set),9,5,1
+20260603,google,cpc,brand_search,18,11,1
+20260603,google,cpc,COMPETITOR_SEARCH,14,7,0
+20260603,google,cpc,remarketing_display,44,29,0
+20260603,m.facebook.com,paid_social,lead_form_prospecting,31,18,0
+20260603,facebook,paid_social,retargeting_website_visitors,21,11,0
+20260603,m.facebook.com,paid_social,WEBINAR_SIGNUP,30,15,1
+20260603,google,organic,(organic),60,36,2
+20260603,(direct),(none),(not set),29,17,1
+20260603,partner-site.com,referral,(not set),11,6,0
+20260604,google,cpc,Brand-Search,20,11,0
+20260604,Google,cpc,COMPETITOR_SEARCH,11,6,0
+20260604,Google,cpc,remarketing-display,35,20,0
+20260604,facebook,paid_social,lead-form-prospecting,26,15,1
+20260604,meta,paid_social,retargeting_website_visitors,29,14,1
+20260604,meta,paid_social,WEBINAR_SIGNUP,26,15,3
+20260604,google,organic,(organic),50,30,2
+20260604,(direct),(none),(not set),59,35,0
+20260604,partner-site.com,referral,(not set),12,7,1
+20260605,google,cpc,BRAND_SEARCH,25,14,1
+20260605,google,cpc,Competitor-Search,10,5,0
+20260605,google,cpc,remarketing_display,43,23,0
+20260605,Facebook,paid_social,lead_form_prospecting,41,24,4
+20260605,meta,paid_social,RETARGETING_WEBSITE_VISITORS,18,10,2
+20260605,fb,paid_social,Webinar-Signup,24,15,3
+20260605,google,organic,(organic),49,29,1
+20260605,(direct),(none),(not set),44,26,0
+20260605,partner-site.com,referral,(not set),13,7,0
+20260606,Google,cpc,Brand-Search,16,9,1
+20260606,google,cpc,competitor_search,9,6,0
+20260606,Google,cpc,remarketing-display,26,17,0
+20260606,meta,paid_social,LEAD_FORM_PROSPECTING,20,11,0
+20260606,Facebook,paid_social,retargeting_website_visitors,15,10,1
+20260606,meta,paid_social,WEBINAR_SIGNUP,22,13,0
+20260606,google,organic,(organic),56,33,2
+20260606,(direct),(none),(not set),27,16,0
+20260606,partner-site.com,referral,(not set),11,6,1
+20260607,Google,cpc,Brand-Search,21,12,1
+20260607,Google,cpc,Competitor-Search,7,4,0
+20260607,google,cpc,remarketing-display,31,17,1
+20260607,facebook,paid_social,lead-form-prospecting,24,14,1
+20260607,fb,paid_social,retargeting_website_visitors,15,10,1
+20260607,facebook,paid_social,webinar-signup,21,11,0
+20260607,google,organic,(organic),63,37,2
+20260607,(direct),(none),(not set),30,18,0
+20260607,partner-site.com,referral,(not set),14,8,1
+20260608,Google,cpc,brand-search,20,10,1
+20260608,Google,cpc,COMPETITOR_SEARCH,11,5,1
+20260608,google,cpc,remarketing_display,37,20,0
+20260608,Facebook,paid_social,lead_form_prospecting,26,18,0
+20260608,meta,paid_social,RETARGETING_WEBSITE_VISITORS,20,13,1
+20260608,fb,paid_social,webinar_signup,26,14,2
+20260608,google,organic,(organic),45,27,3
+20260608,(direct),(none),(not set),38,22,1
+20260608,partner-site.com,referral,(not set),12,7,0
+20260609,google,cpc,BRAND_SEARCH,25,14,1
+20260609,google,cpc,competitor-search,12,7,0
+20260609,Google,cpc,REMARKETING_DISPLAY,40,25,0
+20260609,fb,paid_social,LEAD_FORM_PROSPECTING,41,25,2
+20260609,meta,paid_social,retargeting_website_visitors,19,9,0
+20260609,fb,paid_social,WEBINAR_SIGNUP,36,20,0
+20260609,google,organic,(organic),47,28,1
+20260609,(direct),(none),(not set),45,27,1
+20260609,newsletter,email,monthly-newsletter,28,16,0
+20260609,partner-site.com,referral,(not set),15,9,1
+20260610,Google,cpc,BRAND_SEARCH,16,10,0
+20260610,google,cpc,COMPETITOR_SEARCH,12,7,0
+20260610,google,cpc,remarketing_display,43,29,0
+20260610,m.facebook.com,paid_social,lead-form-prospecting,27,16,1
+20260610,fb,paid_social,Retargeting-Website-Visitors,18,10,0
+20260610,facebook,paid_social,Webinar-Signup,24,15,3
+20260610,google,organic,(organic),36,21,3
+20260610,(direct),(none),(not set),47,28,0
+20260610,partner-site.com,referral,(not set),12,7,1
+20260611,Google,cpc,Brand-Search,22,14,0
+20260611,google,cpc,competitor_search,15,7,1
+20260611,Google,cpc,remarketing-display,38,22,1
+20260611,facebook,paid_social,Lead-Form-Prospecting,36,19,1
+20260611,fb,paid_social,retargeting-website-visitors,18,10,0
+20260611,meta,paid_social,webinar_signup,22,15,2
+20260611,google,organic,(organic),66,39,3
+20260611,(direct),(none),(not set),27,16,1
+20260611,partner-site.com,referral,(not set),10,6,1
+20260612,google,cpc,BRAND_SEARCH,24,16,1
+20260612,google,cpc,Competitor-Search,14,8,1
+20260612,google,cpc,Remarketing-Display,38,21,1
+20260612,fb,paid_social,lead-form-prospecting,26,14,2
+20260612,meta,paid_social,Retargeting-Website-Visitors,18,10,0
+20260612,Facebook,paid_social,WEBINAR_SIGNUP,27,18,0
+20260612,google,organic,(organic),53,31,1
+20260612,(direct),(none),(not set),48,28,0
+20260612,partner-site.com,referral,(not set),3,1,0
+20260613,Google,cpc,BRAND_SEARCH,14,7,1
+20260613,Google,cpc,competitor_search,7,4,0
+20260613,google,cpc,remarketing-display,26,15,0
+20260613,m.facebook.com,paid_social,Lead-Form-Prospecting,21,11,0
+20260613,meta,paid_social,RETARGETING_WEBSITE_VISITORS,14,7,1
+20260613,m.facebook.com,paid_social,webinar_signup,19,12,2
+20260613,google,organic,(organic),64,38,4
+20260613,(direct),(none),(not set),35,21,1
+20260613,partner-site.com,referral,(not set),12,7,0
+20260614,Google,cpc,brand_search,14,9,0
+20260614,google,cpc,Competitor-Search,8,4,0
+20260614,google,cpc,REMARKETING_DISPLAY,19,11,0
+20260614,m.facebook.com,paid_social,lead-form-prospecting,20,10,0
+20260614,meta,paid_social,retargeting-website-visitors,18,11,1
+20260614,m.facebook.com,paid_social,webinar-signup,22,12,1
+20260614,google,organic,(organic),53,31,0
+20260614,(direct),(none),(not set),42,25,0
+20260614,partner-site.com,referral,(not set),13,7,1
+20260615,google,cpc,BRAND_SEARCH,20,13,2
+20260615,Google,cpc,competitor-search,10,6,0
+20260615,Google,cpc,Remarketing-Display,29,19,0
+20260615,fb,paid_social,LEAD_FORM_PROSPECTING,31,17,1
+20260615,meta,paid_social,RETARGETING_WEBSITE_VISITORS,27,16,2
+20260615,m.facebook.com,paid_social,webinar_signup,32,21,0
+20260615,google,organic,(organic),52,31,2
+20260615,(direct),(none),(not set),41,24,1
+20260615,partner-site.com,referral,(not set),10,6,0
+20260616,google,cpc,brand_search,21,12,1
+20260616,google,cpc,competitor-search,14,8,0
+20260616,google,cpc,remarketing-display,35,24,1
+20260616,Facebook,paid_social,Lead-Form-Prospecting,32,16,0
+20260616,facebook,paid_social,retargeting_website_visitors,24,14,0
+20260616,facebook,paid_social,WEBINAR_SIGNUP,22,14,1
+20260616,google,organic,(organic),39,23,3
+20260616,(direct),(none),(not set),40,24,1
+20260616,newsletter,email,monthly-newsletter,20,12,0
+20260616,partner-site.com,referral,(not set),15,9,1
+20260617,Google,cpc,brand-search,24,16,1
+20260617,google,cpc,COMPETITOR_SEARCH,10,6,1
+20260617,google,cpc,remarketing_display,37,20,0
+20260617,Facebook,paid_social,Lead-Form-Prospecting,33,17,1
+20260617,fb,paid_social,retargeting_website_visitors,29,19,2
+20260617,m.facebook.com,paid_social,WEBINAR_SIGNUP,28,14,4
+20260617,google,organic,(organic),59,35,3
+20260617,(direct),(none),(not set),58,34,1
+20260617,partner-site.com,referral,(not set),12,7,0
+20260618,Google,cpc,Brand-Search,22,11,1
+20260618,Google,cpc,COMPETITOR_SEARCH,10,5,0
+20260618,Google,cpc,REMARKETING_DISPLAY,31,21,0
+20260618,fb,paid_social,lead_form_prospecting,27,16,1
+20260618,fb,paid_social,retargeting-website-visitors,22,11,0
+20260618,Facebook,paid_social,WEBINAR_SIGNUP,31,17,3
+20260618,google,organic,(organic),53,31,1
+20260618,(direct),(none),(not set),33,19,2
+20260618,partner-site.com,referral,(not set),6,3,1
+20260619,Google,cpc,BRAND_SEARCH,23,12,0
+20260619,google,cpc,competitor_search,8,5,0
+20260619,Google,cpc,REMARKETING_DISPLAY,33,19,1
+20260619,meta,paid_social,LEAD_FORM_PROSPECTING,35,23,1
+20260619,meta,paid_social,Retargeting-Website-Visitors,23,13,1
+20260619,Facebook,paid_social,webinar_signup,25,13,2
+20260619,google,organic,(organic),58,34,3
+20260619,(direct),(none),(not set),37,22,2
+20260619,partner-site.com,referral,(not set),13,7,1
+20260620,Google,cpc,brand-search,13,7,0
+20260620,google,cpc,competitor-search,8,5,0
+20260620,Google,cpc,Remarketing-Display,25,16,0
+20260620,m.facebook.com,paid_social,lead-form-prospecting,21,10,0
+20260620,m.facebook.com,paid_social,Retargeting-Website-Visitors,17,9,1
+20260620,facebook,paid_social,webinar_signup,20,12,4
+20260620,google,organic,(organic),47,28,2
+20260620,(direct),(none),(not set),39,23,0
+20260620,partner-site.com,referral,(not set),8,4,0
+20260621,google,cpc,brand-search,14,8,2
+20260621,Google,cpc,competitor-search,9,6,1
+20260621,google,cpc,remarketing-display,32,16,0
+20260621,meta,paid_social,LEAD_FORM_PROSPECTING,22,11,2
+20260621,meta,paid_social,retargeting-website-visitors,15,8,1
+20260621,Facebook,paid_social,webinar-signup,20,12,1
+20260621,google,organic,(organic),73,43,1
+20260621,(direct),(none),(not set),56,33,1
+20260621,partner-site.com,referral,(not set),8,4,0
+20260622,google,cpc,brand-search,25,16,1
+20260622,Google,cpc,Competitor-Search,13,6,1
+20260622,Google,cpc,REMARKETING_DISPLAY,39,27,0
+20260622,Facebook,paid_social,Lead-Form-Prospecting,27,15,0
+20260622,meta,paid_social,Retargeting-Website-Visitors,26,13,0
+20260622,fb,paid_social,Webinar-Signup,31,18,2
+20260622,google,organic,(organic),65,39,3
+20260622,(direct),(none),(not set),49,29,2
+20260622,partner-site.com,referral,(not set),8,4,0
+20260623,google,cpc,brand-search,25,15,3
+20260623,Google,cpc,competitor_search,13,7,0
+20260623,Google,cpc,remarketing-display,38,19,1
+20260623,m.facebook.com,paid_social,lead_form_prospecting,29,15,1
+20260623,Facebook,paid_social,retargeting_website_visitors,27,18,1
+20260623,fb,paid_social,Webinar-Signup,29,14,4
+20260623,google,organic,(organic),60,36,1
+20260623,(direct),(none),(not set),42,25,0
+20260623,newsletter,email,monthly-newsletter,28,16,1
+20260623,partner-site.com,referral,(not set),12,7,0
+20260624,google,cpc,BRAND_SEARCH,32,18,1
+20260624,Google,cpc,competitor_search,13,8,2
+20260624,Google,cpc,Remarketing-Display,45,28,0
+20260624,m.facebook.com,paid_social,lead_form_prospecting,29,17,0
+20260624,meta,paid_social,RETARGETING_WEBSITE_VISITORS,21,10,1
+20260624,Facebook,paid_social,Webinar-Signup,29,17,0
+20260624,google,organic,(organic),39,23,0
+20260624,(direct),(none),(not set),37,22,1
+20260624,partner-site.com,referral,(not set),14,8,1
+20260625,Google,cpc,brand-search,26,14,2
+20260625,google,cpc,Competitor-Search,9,5,0
+20260625,Google,cpc,REMARKETING_DISPLAY,39,25,1
+20260625,Facebook,paid_social,Lead-Form-Prospecting,28,18,0
+20260625,m.facebook.com,paid_social,retargeting_website_visitors,25,13,1
+20260625,meta,paid_social,Webinar-Signup,27,17,2
+20260625,google,organic,(organic),38,22,0
+20260625,(direct),(none),(not set),23,13,2
+20260625,partner-site.com,referral,(not set),13,7,0
+20260626,Google,cpc,brand-search,26,14,2
+20260626,google,cpc,COMPETITOR_SEARCH,13,7,0
+20260626,google,cpc,REMARKETING_DISPLAY,34,22,0
+20260626,meta,paid_social,LEAD_FORM_PROSPECTING,33,21,1
+20260626,fb,paid_social,Retargeting-Website-Visitors,32,16,0
+20260626,m.facebook.com,paid_social,Webinar-Signup,28,14,4
+20260626,google,organic,(organic),67,40,2
+20260626,(direct),(none),(not set),33,19,1
+20260626,partner-site.com,referral,(not set),11,6,0
+20260627,Google,cpc,brand_search,16,8,1
+20260627,Google,cpc,competitor_search,9,6,0
+20260627,Google,cpc,remarketing_display,24,15,0
+20260627,m.facebook.com,paid_social,lead_form_prospecting,24,15,3
+20260627,m.facebook.com,paid_social,retargeting-website-visitors,18,10,1
+20260627,Facebook,paid_social,webinar-signup,19,10,1
+20260627,google,organic,(organic),45,27,0
+20260627,(direct),(none),(not set),39,23,1
+20260627,partner-site.com,referral,(not set),11,6,0
+20260628,google,cpc,brand_search,13,6,1
+20260628,Google,cpc,competitor-search,6,4,0
+20260628,Google,cpc,remarketing_display,24,16,0
+20260628,facebook,paid_social,Lead-Form-Prospecting,23,15,3
+20260628,fb,paid_social,RETARGETING_WEBSITE_VISITORS,18,12,1
+20260628,fb,paid_social,webinar_signup,16,8,1
+20260628,google,organic,(organic),67,40,2
+20260628,(direct),(none),(not set),31,18,2
+20260628,partner-site.com,referral,(not set),10,6,0
+20260629,google,cpc,Brand-Search,23,12,0
+20260629,google,cpc,Competitor-Search,11,6,0
+20260629,google,cpc,remarketing-display,39,20,0
+20260629,m.facebook.com,paid_social,lead_form_prospecting,41,23,2
+20260629,meta,paid_social,Retargeting-Website-Visitors,29,18,1
+20260629,meta,paid_social,webinar-signup,23,11,2
+20260629,google,organic,(organic),71,42,3
+20260629,(direct),(none),(not set),47,28,0
+20260629,partner-site.com,referral,(not set),14,8,1
+20260630,Google,cpc,Brand-Search,25,13,0
+20260630,Google,cpc,COMPETITOR_SEARCH,11,6,0
+20260630,Google,cpc,remarketing_display,41,25,0
+20260630,Facebook,paid_social,Lead-Form-Prospecting,28,14,0
+20260630,facebook,paid_social,RETARGETING_WEBSITE_VISITORS,28,18,1
+20260630,Facebook,paid_social,webinar-signup,30,19,3
+20260630,google,organic,(organic),30,18,2
+20260630,(direct),(none),(not set),42,25,0
+20260630,newsletter,email,monthly-newsletter,23,13,1
+20260630,partner-site.com,referral,(not set),10,6,1
+20260701,Google,cpc,BRAND_SEARCH,23,12,0
+20260701,google,cpc,Competitor-Search,9,5,1
+20260701,Google,cpc,remarketing-display,34,17,0
+20260701,facebook,paid_social,lead_form_prospecting,26,17,1
+20260701,facebook,paid_social,retargeting-website-visitors,15,7,0
+20260701,m.facebook.com,paid_social,Webinar-Signup,26,14,3
+20260701,google,organic,(organic),63,37,0
+20260701,(direct),(none),(not set),50,30,1
+20260701,partner-site.com,referral,(not set),18,10,1
+20260702,google,cpc,BRAND_SEARCH,18,9,1
+20260702,Google,cpc,Competitor-Search,10,5,0
+20260702,google,cpc,Remarketing-Display,31,21,0
+20260702,meta,paid_social,LEAD_FORM_PROSPECTING,33,16,2
+20260702,m.facebook.com,paid_social,retargeting-website-visitors,20,12,1
+20260702,Facebook,paid_social,webinar_signup,27,15,1
+20260702,google,organic,(organic),76,45,1
+20260702,(direct),(none),(not set),27,16,2
+20260702,partner-site.com,referral,(not set),8,4,1
+20260703,google,cpc,Brand-Search,15,10,3
+20260703,Google,cpc,Competitor-Search,14,7,1
+20260703,Google,cpc,Remarketing-Display,35,22,0
+20260703,Facebook,paid_social,LEAD_FORM_PROSPECTING,40,23,1
+20260703,m.facebook.com,paid_social,retargeting-website-visitors,26,18,0
+20260703,m.facebook.com,paid_social,webinar_signup,29,15,3
+20260703,google,organic,(organic),52,31,2
+20260703,(direct),(none),(not set),23,13,1
+20260703,partner-site.com,referral,(not set),14,8,0
+20260704,Google,cpc,brand_search,13,6,1
+20260704,google,cpc,Competitor-Search,7,4,1
+20260704,Google,cpc,remarketing_display,29,19,0
+20260704,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,19,12,0
+20260704,m.facebook.com,paid_social,retargeting-website-visitors,12,7,1
+20260704,Facebook,paid_social,webinar-signup,24,16,3
+20260704,google,organic,(organic),49,29,3
+20260704,(direct),(none),(not set),25,15,0
+20260704,partner-site.com,referral,(not set),13,7,0
+20260705,google,cpc,brand-search,15,7,1
+20260705,google,cpc,COMPETITOR_SEARCH,5,3,0
+20260705,Google,cpc,remarketing_display,27,16,0
+20260705,Facebook,paid_social,lead-form-prospecting,24,15,0
+20260705,meta,paid_social,Retargeting-Website-Visitors,13,7,1
+20260705,Facebook,paid_social,webinar-signup,15,7,2
+20260705,google,organic,(organic),52,31,2
+20260705,(direct),(none),(not set),20,12,0
+20260705,partner-site.com,referral,(not set),9,5,1
+20260706,Google,cpc,BRAND_SEARCH,28,16,3
+20260706,Google,cpc,COMPETITOR_SEARCH,12,8,0
+20260706,google,cpc,remarketing_display,45,29,1
+20260706,fb,paid_social,lead-form-prospecting,39,22,0
+20260706,fb,paid_social,Retargeting-Website-Visitors,23,12,2
+20260706,m.facebook.com,paid_social,webinar_signup,25,14,1
+20260706,google,organic,(organic),75,45,2
+20260706,(direct),(none),(not set),35,21,0
+20260706,partner-site.com,referral,(not set),11,6,0
+20260707,Google,cpc,brand-search,19,11,0
+20260707,Google,cpc,competitor-search,10,5,0
+20260707,Google,cpc,Remarketing-Display,38,23,1
+20260707,meta,paid_social,lead_form_prospecting,25,16,0
+20260707,Facebook,paid_social,Retargeting-Website-Visitors,23,11,1
+20260707,Facebook,paid_social,Webinar-Signup,31,19,1
+20260707,google,organic,(organic),39,23,2
+20260707,(direct),(none),(not set),50,30,0
+20260707,newsletter,email,monthly-newsletter,20,12,0
+20260707,partner-site.com,referral,(not set),11,6,1
+20260708,google,cpc,Brand-Search,23,12,2
+20260708,google,cpc,COMPETITOR_SEARCH,14,7,1
+20260708,google,cpc,Remarketing-Display,38,22,0
+20260708,facebook,paid_social,Lead-Form-Prospecting,28,17,1
+20260708,fb,paid_social,retargeting-website-visitors,22,13,0
+20260708,Facebook,paid_social,WEBINAR_SIGNUP,26,13,0
+20260708,google,organic,(organic),68,40,2
+20260708,(direct),(none),(not set),13,7,1
+20260708,partner-site.com,referral,(not set),8,4,1
+20260709,Google,cpc,brand_search,24,12,1
+20260709,google,cpc,COMPETITOR_SEARCH,10,5,0
+20260709,Google,cpc,REMARKETING_DISPLAY,28,18,0
+20260709,facebook,paid_social,lead_form_prospecting,27,16,0
+20260709,fb,paid_social,retargeting_website_visitors,20,11,0
+20260709,meta,paid_social,Webinar-Signup,22,12,1
+20260709,google,organic,(organic),73,43,3
+20260709,(direct),(none),(not set),29,17,1
+20260709,partner-site.com,referral,(not set),13,7,2
+20260710,google,cpc,brand_search,20,12,2
+20260710,google,cpc,Competitor-Search,10,5,0
+20260710,Google,cpc,remarketing_display,32,16,0
+20260710,facebook,paid_social,Lead-Form-Prospecting,20,11,1
+20260710,fb,paid_social,retargeting-website-visitors,24,13,0
+20260710,m.facebook.com,paid_social,webinar_signup,20,10,0
+20260710,google,organic,(organic),47,28,4
+20260710,(direct),(none),(not set),29,17,1
+20260710,partner-site.com,referral,(not set),15,9,0
+20260711,google,cpc,BRAND_SEARCH,13,7,1
+20260711,Google,cpc,COMPETITOR_SEARCH,6,3,0
+20260711,google,cpc,remarketing-display,31,20,0
+20260711,meta,paid_social,Lead-Form-Prospecting,24,14,1
+20260711,fb,paid_social,RETARGETING_WEBSITE_VISITORS,13,6,1
+20260711,m.facebook.com,paid_social,webinar-signup,16,9,2
+20260711,google,organic,(organic),48,28,0
+20260711,(direct),(none),(not set),43,25,2
+20260711,partner-site.com,referral,(not set),12,7,1
+20260712,google,cpc,BRAND_SEARCH,17,8,1
+20260712,google,cpc,Competitor-Search,6,4,0
+20260712,Google,cpc,REMARKETING_DISPLAY,20,12,0
+20260712,m.facebook.com,paid_social,lead_form_prospecting,17,11,1
+20260712,facebook,paid_social,Retargeting-Website-Visitors,11,6,0
+20260712,facebook,paid_social,Webinar-Signup,20,10,1
+20260712,google,organic,(organic),49,29,2
+20260712,(direct),(none),(not set),44,26,0
+20260712,partner-site.com,referral,(not set),10,6,1
+20260713,google,cpc,BRAND_SEARCH,22,12,2
+20260713,Google,cpc,COMPETITOR_SEARCH,14,9,0
+20260713,google,cpc,remarketing-display,44,24,0
+20260713,fb,paid_social,Lead-Form-Prospecting,28,17,0
+20260713,facebook,paid_social,RETARGETING_WEBSITE_VISITORS,24,12,1
+20260713,facebook,paid_social,WEBINAR_SIGNUP,23,12,0
+20260713,google,organic,(organic),73,43,1
+20260713,(direct),(none),(not set),29,17,1
+20260713,partner-site.com,referral,(not set),13,7,1
+20260714,Google,cpc,brand_search,24,15,2
+20260714,google,cpc,COMPETITOR_SEARCH,13,7,1
+20260714,google,cpc,Remarketing-Display,37,21,0
+20260714,Facebook,paid_social,lead_form_prospecting,22,11,2
+20260714,Facebook,paid_social,RETARGETING_WEBSITE_VISITORS,23,12,1
+20260714,meta,paid_social,webinar-signup,21,10,1
+20260714,google,organic,(organic),54,32,1
+20260714,(direct),(none),(not set),57,34,2
+20260714,newsletter,email,monthly-newsletter,31,18,1
+20260714,partner-site.com,referral,(not set),13,7,1
+20260715,google,cpc,brand_search,25,13,2
+20260715,Google,cpc,competitor-search,12,8,1
+20260715,google,cpc,REMARKETING_DISPLAY,31,19,0
+20260715,m.facebook.com,paid_social,lead-form-prospecting,39,22,3
+20260715,fb,paid_social,Retargeting-Website-Visitors,27,18,1
+20260715,meta,paid_social,webinar_signup,36,21,2
+20260715,google,organic,(organic),55,33,0
+20260715,(direct),(none),(not set),38,22,0
+20260715,partner-site.com,referral,(not set),9,5,1
+20260716,Google,cpc,Brand-Search,31,17,2
+20260716,Google,cpc,Competitor-Search,13,7,1
+20260716,Google,cpc,remarketing_display,31,21,1
+20260716,facebook,paid_social,LEAD_FORM_PROSPECTING,27,17,2
+20260716,m.facebook.com,paid_social,Retargeting-Website-Visitors,17,10,0
+20260716,Facebook,paid_social,webinar_signup,27,14,1
+20260716,google,organic,(organic),60,36,2
+20260716,(direct),(none),(not set),43,25,1
+20260716,partner-site.com,referral,(not set),12,7,0
+20260717,Google,cpc,Brand-Search,21,14,3
+20260717,Google,cpc,competitor_search,11,6,0
+20260717,Google,cpc,remarketing_display,30,16,1
+20260717,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,41,24,1
+20260717,fb,paid_social,retargeting_website_visitors,24,16,2
+20260717,facebook,paid_social,WEBINAR_SIGNUP,29,15,4
+20260717,google,organic,(organic),67,40,2
+20260717,(direct),(none),(not set),34,20,2
+20260717,partner-site.com,referral,(not set),11,6,0
+20260718,Google,cpc,BRAND_SEARCH,14,9,1
+20260718,google,cpc,competitor-search,7,4,1
+20260718,google,cpc,Remarketing-Display,23,11,0
+20260718,fb,paid_social,lead_form_prospecting,19,11,0
+20260718,Facebook,paid_social,Retargeting-Website-Visitors,12,7,1
+20260718,Facebook,paid_social,webinar-signup,20,13,2
+20260718,google,organic,(organic),64,38,3
+20260718,(direct),(none),(not set),37,22,2
+20260718,partner-site.com,referral,(not set),13,7,0
+20260719,Google,cpc,brand_search,18,10,0
+20260719,Google,cpc,competitor_search,7,3,0
+20260719,Google,cpc,REMARKETING_DISPLAY,29,18,0
+20260719,meta,paid_social,Lead-Form-Prospecting,20,13,1
+20260719,Facebook,paid_social,RETARGETING_WEBSITE_VISITORS,17,11,1
+20260719,Facebook,paid_social,WEBINAR_SIGNUP,20,11,1
+20260719,google,organic,(organic),42,25,1
+20260719,(direct),(none),(not set),58,34,2
+20260719,partner-site.com,referral,(not set),10,6,0
+20260720,Google,cpc,brand-search,31,21,2
+20260720,google,cpc,Competitor-Search,11,5,0
+20260720,Google,cpc,Remarketing-Display,35,21,0
+20260720,facebook,paid_social,lead-form-prospecting,26,18,0
+20260720,Facebook,paid_social,retargeting_website_visitors,25,16,1
+20260720,Facebook,paid_social,WEBINAR_SIGNUP,25,15,2
+20260720,google,organic,(organic),79,47,2
+20260720,(direct),(none),(not set),50,30,2
+20260720,partner-site.com,referral,(not set),10,6,1
+20260721,Google,cpc,Brand-Search,26,15,4
+20260721,google,cpc,competitor_search,14,9,0
+20260721,Google,cpc,remarketing-display,38,25,2
+20260721,facebook,paid_social,Lead-Form-Prospecting,31,18,1
+20260721,fb,paid_social,retargeting-website-visitors,22,12,0
+20260721,facebook,paid_social,Webinar-Signup,24,13,0
+20260721,google,organic,(organic),56,33,0
+20260721,(direct),(none),(not set),34,20,0
+20260721,newsletter,email,monthly-newsletter,20,12,1
+20260721,partner-site.com,referral,(not set),13,7,1
+20260722,google,cpc,brand_search,19,13,1
+20260722,Google,cpc,competitor-search,9,4,0
+20260722,google,cpc,REMARKETING_DISPLAY,27,17,1
+20260722,Facebook,paid_social,lead-form-prospecting,26,15,1
+20260722,m.facebook.com,paid_social,Retargeting-Website-Visitors,20,12,0
+20260722,Facebook,paid_social,Webinar-Signup,28,17,2
+20260722,google,organic,(organic),60,36,0
+20260722,(direct),(none),(not set),40,24,1
+20260722,partner-site.com,referral,(not set),12,7,3
+20260723,Google,cpc,brand-search,26,14,3
+20260723,Google,cpc,COMPETITOR_SEARCH,9,5,0
+20260723,Google,cpc,remarketing_display,39,19,0
+20260723,fb,paid_social,lead_form_prospecting,36,23,2
+20260723,facebook,paid_social,retargeting-website-visitors,26,15,1
+20260723,meta,paid_social,WEBINAR_SIGNUP,24,16,0
+20260723,google,organic,(organic),40,24,0
+20260723,(direct),(none),(not set),17,10,0
+20260723,partner-site.com,referral,(not set),8,4,0
+20260724,Google,cpc,BRAND_SEARCH,26,17,1
+20260724,Google,cpc,competitor-search,10,6,1
+20260724,google,cpc,REMARKETING_DISPLAY,37,18,0
+20260724,fb,paid_social,lead-form-prospecting,26,15,2
+20260724,Facebook,paid_social,retargeting-website-visitors,22,14,2
+20260724,fb,paid_social,webinar_signup,30,18,0
+20260724,google,organic,(organic),70,42,0
+20260724,(direct),(none),(not set),45,27,1
+20260724,partner-site.com,referral,(not set),10,6,0
+20260725,Google,cpc,brand_search,20,10,1
+20260725,Google,cpc,competitor-search,7,3,0
+20260725,google,cpc,remarketing-display,23,16,0
+20260725,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,20,10,2
+20260725,facebook,paid_social,retargeting_website_visitors,16,10,2
+20260725,Facebook,paid_social,webinar-signup,20,12,1
+20260725,google,organic,(organic),54,32,3
+20260725,(direct),(none),(not set),34,20,1
+20260725,partner-site.com,referral,(not set),11,6,0
+20260726,google,cpc,Brand-Search,16,8,0
+20260726,google,cpc,Competitor-Search,7,4,0
+20260726,Google,cpc,remarketing-display,26,13,1
+20260726,facebook,paid_social,Lead-Form-Prospecting,17,8,1
+20260726,facebook,paid_social,Retargeting-Website-Visitors,16,8,0
+20260726,meta,paid_social,Webinar-Signup,24,16,1
+20260726,google,organic,(organic),63,37,3
+20260726,(direct),(none),(not set),44,26,1
+20260726,partner-site.com,referral,(not set),12,7,1
+20260727,google,cpc,brand-search,26,14,1
+20260727,google,cpc,competitor_search,14,9,0
+20260727,Google,cpc,remarketing_display,36,21,0
+20260727,meta,paid_social,Lead-Form-Prospecting,31,17,2
+20260727,facebook,paid_social,retargeting-website-visitors,29,16,0
+20260901,partner-site.com,referral,(not set),8,4,2
+20260727,facebook,paid_social,webinar_signup,20,13,1
+20260727,google,organic,(organic),52,31,1
+20260727,(direct),(none),(not set),45,27,0
+20260727,partner-site.com,referral,(not set),11,6,1
+20260728,Google,cpc,BRAND_SEARCH,17,10,1
+20260728,google,cpc,COMPETITOR_SEARCH,10,5,0
+20260728,Google,cpc,remarketing_display,24,13,1
+20260728,meta,paid_social,LEAD_FORM_PROSPECTING,24,13,2
+20260728,Facebook,paid_social,RETARGETING_WEBSITE_VISITORS,22,14,0
+20260728,facebook,paid_social,Webinar-Signup,25,16,2
+20260728,google,organic,(organic),44,26,1
+20260728,(direct),(none),(not set),24,14,1
+20260728,newsletter,email,monthly-newsletter,19,11,0
+20260728,partner-site.com,referral,(not set),14,8,1
+20260729,google,cpc,BRAND_SEARCH,27,18,0
+20260729,Google,cpc,competitor-search,13,7,0
+20260729,Google,cpc,Remarketing-Display,40,20,0
+20260729,m.facebook.com,paid_social,lead_form_prospecting,25,15,0
+20260729,m.facebook.com,paid_social,retargeting-website-visitors,22,11,2
+20260729,meta,paid_social,WEBINAR_SIGNUP,27,14,3
+20260729,google,organic,(organic),47,28,0
+20260729,(direct),(none),(not set),48,28,1
+20260729,partner-site.com,referral,(not set),12,7,1
+20260730,Google,cpc,brand_search,24,15,1
+20260730,Google,cpc,COMPETITOR_SEARCH,10,6,0
+20260730,google,cpc,remarketing_display,45,29,0
+20260730,meta,paid_social,lead_form_prospecting,22,11,1
+20260730,m.facebook.com,paid_social,retargeting_website_visitors,25,15,1
+20260730,Facebook,paid_social,webinar_signup,21,10,2
+20260730,google,organic,(organic),65,39,2
+20260730,(direct),(none),(not set),18,10,2
+20260730,partner-site.com,referral,(not set),7,4,0
+20260731,google,cpc,BRAND_SEARCH,22,12,2
+20260731,Google,cpc,Competitor-Search,10,5,0
+20260731,google,cpc,REMARKETING_DISPLAY,45,26,0
+20260731,Facebook,paid_social,lead_form_prospecting,35,19,0
+20260731,facebook,paid_social,Retargeting-Website-Visitors,27,14,0
+20260731,Facebook,paid_social,webinar-signup,25,15,1
+20260731,google,organic,(organic),64,38,3
+20260731,(direct),(none),(not set),46,27,1
+20260731,partner-site.com,referral,(not set),15,9,1
+20260801,google,cpc,brand-search,12,7,0
+20260801,google,cpc,competitor_search,9,6,0
+20260801,Google,cpc,Remarketing-Display,28,14,0
+20260801,fb,paid_social,lead-form-prospecting,18,10,1
+20260801,Facebook,paid_social,RETARGETING_WEBSITE_VISITORS,16,9,1
+20260801,Facebook,paid_social,Webinar-Signup,17,10,0
+20260801,google,organic,(organic),63,37,3
+20260801,(direct),(none),(not set),50,30,2
+20260801,partner-site.com,referral,(not set),16,9,1
+20260802,google,cpc,brand_search,15,7,1
+20260802,google,cpc,competitor-search,6,3,0
+20260802,google,cpc,REMARKETING_DISPLAY,30,19,0
+20260802,m.facebook.com,paid_social,Lead-Form-Prospecting,21,13,1
+20260802,Facebook,paid_social,Retargeting-Website-Visitors,18,11,0
+20260802,facebook,paid_social,WEBINAR_SIGNUP,16,8,1
+20260802,google,organic,(organic),63,37,1
+20260802,(direct),(none),(not set),19,11,1
+20260802,partner-site.com,referral,(not set),9,5,1
+20260803,Google,cpc,Brand-Search,24,14,3
+20260803,google,cpc,Competitor-Search,13,7,0
+20260803,google,cpc,Remarketing-Display,36,19,1
+20260803,Facebook,paid_social,lead_form_prospecting,29,19,2
+20260803,facebook,paid_social,retargeting-website-visitors,25,15,0
+20260803,facebook,paid_social,webinar-signup,30,20,2
+20260803,google,organic,(organic),48,28,3
+20260803,(direct),(none),(not set),29,17,2
+20260803,partner-site.com,referral,(not set),11,6,1
+20260804,google,cpc,BRAND_SEARCH,32,18,3
+20260804,Google,cpc,competitor-search,13,8,1
+20260804,google,cpc,Remarketing-Display,36,18,0
+20260804,m.facebook.com,paid_social,lead_form_prospecting,26,13,1
+20260804,facebook,paid_social,Retargeting-Website-Visitors,27,18,1
+20260804,facebook,paid_social,Webinar-Signup,30,16,2
+20260804,google,organic,(organic),70,42,0
+20260804,(direct),(none),(not set),27,16,1
+20260804,newsletter,email,monthly-newsletter,18,10,1
+20260804,partner-site.com,referral,(not set),9,5,2
+20260805,Google,cpc,brand_search,26,16,0
+20260805,Google,cpc,Competitor-Search,13,7,0
+20260805,google,cpc,remarketing_display,32,22,0
+20260805,m.facebook.com,paid_social,lead_form_prospecting,34,19,2
+20260805,fb,paid_social,retargeting-website-visitors,28,14,0
+20260805,meta,paid_social,webinar-signup,27,17,1
+20260805,google,organic,(organic),57,34,2
+20260805,(direct),(none),(not set),37,22,0
+20260805,partner-site.com,referral,(not set),8,4,0
+20260806,Google,cpc,brand-search,22,14,0
+20260806,google,cpc,Competitor-Search,11,6,1
+20260806,google,cpc,Remarketing-Display,44,28,0
+20260806,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,31,21,3
+20260806,meta,paid_social,retargeting_website_visitors,25,14,1
+20260806,facebook,paid_social,Webinar-Signup,32,21,0
+20260806,google,organic,(organic),60,36,1
+20260806,(direct),(none),(not set),35,21,1
+20260806,partner-site.com,referral,(not set),15,9,0
+20260807,Google,cpc,brand-search,23,15,0
+20260807,Google,cpc,COMPETITOR_SEARCH,10,5,1
+20260807,google,cpc,Remarketing-Display,47,31,0
+20260807,facebook,paid_social,lead-form-prospecting,26,17,2
+20260807,m.facebook.com,paid_social,retargeting-website-visitors,23,16,0
+20260807,facebook,paid_social,webinar-signup,31,21,2
+20260807,google,organic,(organic),61,36,3
+20260807,(direct),(none),(not set),36,21,1
+20260807,partner-site.com,referral,(not set),9,5,1
+20260808,Google,cpc,BRAND_SEARCH,13,7,1
+20260808,google,cpc,competitor_search,7,3,0
+(not set),Google,cpc,remarketing-display,23,16,0
+20260808,m.facebook.com,paid_social,lead_form_prospecting,21,10,3
+20260808,m.facebook.com,paid_social,retargeting-website-visitors,18,10,1
+20260808,Facebook,paid_social,WEBINAR_SIGNUP,16,8,2
+20260808,google,organic,(organic),65,39,1
+20260808,(direct),(none),(not set),45,27,2
+20260808,partner-site.com,referral,(not set),9,5,0
+20260809,google,cpc,brand-search,12,7,1
+20260809,Google,cpc,COMPETITOR_SEARCH,7,4,0
+20260809,google,cpc,remarketing-display,29,19,0
+20260809,m.facebook.com,paid_social,lead_form_prospecting,24,14,1
+20260809,Facebook,paid_social,retargeting_website_visitors,20,13,0
+20260809,facebook,paid_social,WEBINAR_SIGNUP,17,11,2
+20260809,google,organic,(organic),40,24,1
+20260809,(direct),(none),(not set),39,23,2
+20260809,partner-site.com,referral,(not set),12,7,0
+20260810,google,cpc,brand_search,23,12,1
+20260810,Google,cpc,competitor-search,11,7,0
+20260810,google,cpc,remarketing_display,28,15,0
+20260810,m.facebook.com,paid_social,Lead-Form-Prospecting,30,19,0
+20260810,facebook,paid_social,retargeting_website_visitors,25,15,0
+20260810,fb,paid_social,webinar-signup,33,20,1
+20260810,google,organic,(organic),30,18,2
+20260810,(direct),(none),(not set),36,21,1
+20260810,partner-site.com,referral,(not set),13,7,0
+20260811,Google,cpc,BRAND_SEARCH,26,17,2
+20260811,Google,cpc,competitor_search,10,6,1
+20260811,google,cpc,REMARKETING_DISPLAY,34,23,0
+20260811,Facebook,paid_social,Lead-Form-Prospecting,30,15,1
+20260811,meta,paid_social,retargeting-website-visitors,21,10,1
+20260811,fb,paid_social,webinar_signup,24,16,1
+20260811,google,organic,(organic),49,29,1
+20260811,(direct),(none),(not set),32,19,1
+20260811,newsletter,email,monthly-newsletter,22,13,0
+20260811,partner-site.com,referral,(not set),11,6,0
+20260812,Google,cpc,BRAND_SEARCH,21,11,2
+20260812,Google,cpc,competitor_search,11,7,0
+20260812,Google,cpc,remarketing-display,30,16,0
+20260812,m.facebook.com,paid_social,Lead-Form-Prospecting,31,21,0
+20260812,Facebook,paid_social,retargeting-website-visitors,21,11,0
+20260812,m.facebook.com,paid_social,WEBINAR_SIGNUP,22,11,2
+20260812,google,organic,(organic),44,26,2
+20260812,(direct),(none),(not set),44,26,2
+20260812,partner-site.com,referral,(not set),12,7,1
+20260813,Google,cpc,BRAND_SEARCH,21,14,2
+20260813,google,cpc,competitor-search,12,7,0
+20260813,Google,cpc,remarketing-display,35,21,0
+20260813,m.facebook.com,paid_social,lead_form_prospecting,30,20,1
+20260813,meta,paid_social,RETARGETING_WEBSITE_VISITORS,27,17,2
+20260813,fb,paid_social,Webinar-Signup,24,15,0
+20260813,google,organic,(organic),61,36,2
+20260813,(direct),(none),(not set),37,22,0
+20260813,partner-site.com,referral,(not set),12,7,1
+20260814,google,cpc,brand-search,24,16,2
+20260814,Google,cpc,competitor-search,15,8,0
+20260814,Google,cpc,Remarketing-Display,36,20,0
+20260814,Facebook,paid_social,LEAD_FORM_PROSPECTING,33,19,2
+20260814,Facebook,paid_social,Retargeting-Website-Visitors,25,13,1
+20260814,facebook,paid_social,webinar_signup,21,11,1
+20260814,google,organic,(organic),62,37,2
+20260814,(direct),(none),(not set),44,26,1
+20260814,partner-site.com,referral,(not set),14,8,1
+20260815,Google,cpc,brand_search,12,7,2
+20260815,Google,cpc,competitor_search,7,4,0
+20260815,Google,cpc,REMARKETING_DISPLAY,24,16,1
+20260815,facebook,paid_social,LEAD_FORM_PROSPECTING,22,14,1
+20260815,facebook,paid_social,Retargeting-Website-Visitors,20,10,1
+20260815,fb,paid_social,webinar-signup,24,15,1
+20260815,google,organic,(organic),65,39,2
+20260815,(direct),(none),(not set),21,12,2
+20260815,partner-site.com,referral,(not set),15,9,1
+20260816,Google,cpc,brand_search,15,10,1
+20260816,google,cpc,competitor_search,7,4,0
+20260816,Google,cpc,remarketing_display,28,17,0
+20260816,fb,paid_social,lead_form_prospecting,27,16,1
+20260816,m.facebook.com,paid_social,retargeting-website-visitors,17,10,1
+20260816,m.facebook.com,paid_social,WEBINAR_SIGNUP,19,10,0
+20260816,google,organic,(organic),33,19,1
+20260816,(direct),(none),(not set),39,23,0
+20260816,partner-site.com,referral,(not set),17,10,0
+20260817,Google,cpc,brand-search,29,19,2
+20260817,google,cpc,competitor-search,10,6,0
+20260817,google,cpc,remarketing-display,35,19,0
+20260817,m.facebook.com,paid_social,lead-form-prospecting,35,18,1
+20260817,Facebook,paid_social,retargeting_website_visitors,20,10,0
+20260817,facebook,paid_social,webinar-signup,33,17,0
+20260817,google,organic,(organic),52,31,3
+20260817,(direct),(none),(not set),30,18,1
+20260817,partner-site.com,referral,(not set),18,10,1
+20260818,Google,cpc,brand-search,18,9,1
+20260818,Google,cpc,competitor_search,9,6,0
+20260818,google,cpc,Remarketing-Display,32,22,0
+20260818,Facebook,paid_social,Lead-Form-Prospecting,30,15,1
+20260818,fb,paid_social,Retargeting-Website-Visitors,19,11,1
+20260818,Facebook,paid_social,webinar-signup,25,13,1
+20260818,google,organic,(organic),57,34,2
+20260818,(direct),(none),(not set),37,22,0
+20260818,newsletter,email,monthly-newsletter,32,19,1
+20260818,partner-site.com,referral,(not set),10,6,0
+20260819,google,cpc,brand-search,22,11,3
+20260819,Google,cpc,COMPETITOR_SEARCH,10,6,1
+20260819,Google,cpc,Remarketing-Display,35,19,0
+20260819,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,35,17,1
+20260819,m.facebook.com,paid_social,retargeting_website_visitors,17,8,1
+20260819,fb,paid_social,WEBINAR_SIGNUP,25,13,2
+20260819,google,organic,(organic),50,30,2
+20260819,(direct),(none),(not set),46,27,2
+20260819,partner-site.com,referral,(not set),10,6,1
+20260820,Google,cpc,BRAND_SEARCH,26,15,5
+20260820,google,cpc,COMPETITOR_SEARCH,9,4,0
+20260820,Google,cpc,remarketing_display,49,25,0
+20260820,m.facebook.com,paid_social,lead-form-prospecting,34,19,1
+20260820,m.facebook.com,paid_social,retargeting-website-visitors,25,17,1
+20260820,fb,paid_social,webinar-signup,27,15,2
+20260820,google,organic,(organic),51,30,0
+20260820,(direct),(none),(not set),43,25,0
+20260820,partner-site.com,referral,(not set),12,7,1
+20260821,Google,cpc,BRAND_SEARCH,22,14,2
+20260821,Google,cpc,competitor-search,11,5,0
+20260821,Google,cpc,remarketing_display,43,23,0
+20260821,fb,paid_social,lead_form_prospecting,30,20,4
+20260821,facebook,paid_social,retargeting-website-visitors,25,14,1
+20260821,meta,paid_social,webinar-signup,30,16,2
+20260821,google,organic,(organic),37,22,2
+20260821,(direct),(none),(not set),29,17,1
+20260821,partner-site.com,referral,(not set),18,10,2
+20260822,Google,cpc,Brand-Search,18,10,0
+20260822,Google,cpc,Competitor-Search,9,5,0
+20260822,Google,cpc,remarketing-display,23,15,1
+20260822,Facebook,paid_social,LEAD_FORM_PROSPECTING,19,12,0
+20260822,m.facebook.com,paid_social,RETARGETING_WEBSITE_VISITORS,17,10,1
+20260822,fb,paid_social,WEBINAR_SIGNUP,14,7,1
+20260822,google,organic,(organic),48,28,4
+20260822,(direct),(none),(not set),35,21,0
+20260822,partner-site.com,referral,(not set),10,6,1
+20260823,Google,cpc,BRAND_SEARCH,18,10,0
+20260823,Google,cpc,competitor_search,7,3,0
+20260823,Google,cpc,Remarketing-Display,23,13,1
+20260823,meta,paid_social,lead_form_prospecting,22,13,1
+20260823,m.facebook.com,paid_social,retargeting-website-visitors,12,7,1
+20260823,Facebook,paid_social,Webinar-Signup,15,9,1
+20260823,google,organic,(organic),48,28,1
+20260823,(direct),(none),(not set),49,29,1
+20260823,partner-site.com,referral,(not set),12,7,1
+20260824,google,cpc,Brand-Search,26,17,2
+20260824,google,cpc,Competitor-Search,8,4,0
+20260824,google,cpc,remarketing_display,40,25,1
+20260824,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,31,20,0
+20260824,facebook,paid_social,retargeting_website_visitors,21,14,0
+20260824,Facebook,paid_social,WEBINAR_SIGNUP,32,20,0
+20260824,google,organic,(organic),37,22,1
+20260824,(direct),(none),(not set),45,27,1
+20260824,partner-site.com,referral,(not set),7,4,0
+20260825,Google,cpc,brand_search,22,14,2
+20260825,google,cpc,competitor_search,12,7,1
+20260825,google,cpc,remarketing-display,44,26,0
+20260825,fb,paid_social,lead_form_prospecting,25,13,2
+20260825,meta,paid_social,RETARGETING_WEBSITE_VISITORS,18,10,1
+20260825,fb,paid_social,WEBINAR_SIGNUP,25,16,1
+20260825,google,organic,(organic),60,36,0
+20260825,(direct),(none),(not set),41,24,2
+20260825,newsletter,email,monthly-newsletter,24,14,1
+20260825,partner-site.com,referral,(not set),10,6,0
+20260826,google,cpc,BRAND_SEARCH,21,11,0
+20260826,google,cpc,competitor-search,10,6,0
+20260826,Google,cpc,REMARKETING_DISPLAY,29,18,0
+20260826,fb,paid_social,Lead-Form-Prospecting,30,18,4
+20260826,m.facebook.com,paid_social,RETARGETING_WEBSITE_VISITORS,19,12,1
+20260826,m.facebook.com,paid_social,webinar-signup,26,17,1
+20260826,google,organic,(organic),71,42,3
+20260826,(direct),(none),(not set),42,25,0
+20260826,partner-site.com,referral,(not set),11,6,1
+20260827,google,cpc,BRAND_SEARCH,21,12,0
+20260827,google,cpc,Competitor-Search,11,7,0
+20260827,Google,cpc,Remarketing-Display,45,25,0
+20260827,m.facebook.com,paid_social,Lead-Form-Prospecting,30,19,2
+20260827,m.facebook.com,paid_social,RETARGETING_WEBSITE_VISITORS,27,17,2
+20260827,m.facebook.com,paid_social,webinar_signup,25,16,1
+20260827,google,organic,(organic),31,18,2
+20260827,(direct),(none),(not set),55,33,0
+20260827,partner-site.com,referral,(not set),9,5,1
+20260828,google,cpc,Brand-Search,19,12,2
+20260828,google,cpc,competitor-search,10,6,0
+20260828,Google,cpc,Remarketing-Display,31,21,0
+20260828,meta,paid_social,Lead-Form-Prospecting,27,17,0
+20260828,fb,paid_social,retargeting_website_visitors,24,15,1
+20260828,meta,paid_social,WEBINAR_SIGNUP,31,21,3
+20260828,google,organic,(organic),26,15,2
+20260828,(direct),(none),(not set),67,40,0
+20260828,partner-site.com,referral,(not set),16,9,1
+20260829,Google,cpc,Brand-Search,17,9,2
+20260829,google,cpc,competitor_search,7,4,0
+20260829,google,cpc,remarketing_display,27,16,0
+20260829,Facebook,paid_social,lead_form_prospecting,17,11,1
+20260829,meta,paid_social,RETARGETING_WEBSITE_VISITORS,17,10,1
+20260829,meta,paid_social,Webinar-Signup,20,13,1
+20260829,google,organic,(organic),50,30,2
+20260829,(direct),(none),(not set),25,15,1
+20260829,partner-site.com,referral,(not set),10,6,0
+20260830,google,cpc,BRAND_SEARCH,16,10,2
+20260830,Google,cpc,COMPETITOR_SEARCH,7,4,0
+20260830,Google,cpc,Remarketing-Display,24,13,1
+20260830,fb,paid_social,lead-form-prospecting,19,12,0
+20260830,meta,paid_social,retargeting-website-visitors,13,7,0
+20260830,m.facebook.com,paid_social,WEBINAR_SIGNUP,16,8,0
+20260830,google,organic,(organic),38,22,2
+20260830,(direct),(none),(not set),38,22,0
+20260830,partner-site.com,referral,(not set),12,7,1
+20260831,Google,cpc,BRAND_SEARCH,21,10,1
+20260831,google,cpc,COMPETITOR_SEARCH,11,5,1
+20260831,Google,cpc,remarketing_display,32,22,0
+20260831,m.facebook.com,paid_social,Lead-Form-Prospecting,30,17,2
+20260831,facebook,paid_social,RETARGETING_WEBSITE_VISITORS,18,12,1
+20260831,fb,paid_social,Webinar-Signup,20,11,0
+20260831,google,organic,(organic),28,16,3
+20260831,(direct),(none),(not set),40,24,1
+20260831,partner-site.com,referral,(not set),10,6,1
+20260901,Google,cpc,Brand-Search,24,16,3
+20260901,google,cpc,competitor_search,9,6,0
+20260901,google,cpc,remarketing_display,49,31,1
+20260901,Google,cpc,autumn-offer-search,16,9,1
+20260901,m.facebook.com,paid_social,lead-form-prospecting,30,20,2
+20260901,fb,paid_social,retargeting_website_visitors,20,13,0
+20260901,m.facebook.com,paid_social,Webinar-Signup,27,18,3
+20260901,google,organic,(organic),44,26,2
+20260901,(direct),(none),(not set),36,21,0
+20260901,newsletter,email,monthly-newsletter,26,15,0
+20260901,partner-site.com,referral,(not set),8,4,2
+20260902,google,cpc,BRAND_SEARCH,22,14,2
+20260902,google,cpc,competitor-search,13,6,1
+20260902,google,cpc,remarketing-display,32,18,0
+20260902,google,cpc,Autumn-Offer-Search,28,18,0
+20260902,Facebook,paid_social,lead_form_prospecting,30,20,2
+20260902,Facebook,paid_social,RETARGETING_WEBSITE_VISITORS,29,19,0
+20260902,fb,paid_social,webinar-signup,28,16,1
+20260902,google,organic,(organic),59,35,2
+20260902,(direct),(none),(not set),47,28,0
+20260902,partner-site.com,referral,(not set),13,7,1
+20260903,Google,cpc,Brand-Search,21,13,0
+20260903,Google,cpc,competitor-search,14,8,0
+20260903,Google,cpc,remarketing-display,33,21,0
+20260903,google,cpc,autumn_offer_search,20,13,1
+20260903,fb,paid_social,lead-form-prospecting,32,16,1
+20260903,Facebook,paid_social,Retargeting-Website-Visitors,28,19,0
+20260903,m.facebook.com,paid_social,webinar-signup,27,17,3
+20260903,google,organic,(organic),42,25,2
+20260903,(direct),(none),(not set),27,16,0
+20260903,partner-site.com,referral,(not set),12,7,1
+20260904,google,cpc,brand_search,26,16,1
+20260904,Google,cpc,competitor-search,9,4,0
+20260904,google,cpc,Remarketing-Display,33,18,0
+20260904,google,cpc,autumn-offer-search,25,14,2
+20260904,facebook,paid_social,lead_form_prospecting,39,27,2
+20260904,fb,paid_social,retargeting_website_visitors,21,10,1
+20260904,fb,paid_social,webinar-signup,26,13,2
+20260904,google,organic,(organic),62,37,1
+20260904,(direct),(none),(not set),44,26,1
+20260904,partner-site.com,referral,(not set),11,6,1
+20260905,google,cpc,brand-search,16,10,0
+20260905,Google,cpc,Competitor-Search,7,3,0
+20260905,google,cpc,remarketing-display,24,13,0
+20260905,Google,cpc,Autumn-Offer-Search,20,13,1
+20260905,Facebook,paid_social,LEAD_FORM_PROSPECTING,18,9,0
+20260905,meta,paid_social,retargeting_website_visitors,15,7,1
+20260905,m.facebook.com,paid_social,webinar-signup,14,7,0
+20260905,google,organic,(organic),73,43,3
+20260905,(direct),(none),(not set),38,22,1
+20260905,partner-site.com,referral,(not set),16,9,0
+20260906,google,cpc,BRAND_SEARCH,19,9,0
+20260906,Google,cpc,COMPETITOR_SEARCH,7,3,0
+20260906,Google,cpc,remarketing_display,24,14,0
+20260906,google,cpc,Autumn-Offer-Search,16,9,2
+20260906,m.facebook.com,paid_social,lead_form_prospecting,27,13,1
+20260906,facebook,paid_social,Retargeting-Website-Visitors,12,6,2
+20260906,facebook,paid_social,webinar-signup,22,12,0
+20260906,google,organic,(organic),69,41,1
+20260906,(direct),(none),(not set),40,24,1
+20260906,partner-site.com,referral,(not set),16,9,1
+20260907,google,cpc,brand-search,17,9,0
+20260907,google,cpc,competitor-search,9,5,1
+20260907,Google,cpc,REMARKETING_DISPLAY,36,24,1
+20260907,google,cpc,AUTUMN_OFFER_SEARCH,18,10,1
+20260907,facebook,paid_social,Lead-Form-Prospecting,27,14,1
+20260907,Facebook,paid_social,retargeting-website-visitors,21,12,0
+20260907,m.facebook.com,paid_social,WEBINAR_SIGNUP,22,15,2
+20260907,google,organic,(organic),57,34,2
+20260907,(direct),(none),(not set),32,19,0
+20260907,partner-site.com,referral,(not set),12,7,1
+20260908,Google,cpc,brand_search,20,12,0
+20260908,Google,cpc,competitor_search,10,5,0
+20260908,Google,cpc,Remarketing-Display,34,18,1
+20260908,google,cpc,AUTUMN_OFFER_SEARCH,25,13,2
+20260908,fb,paid_social,lead_form_prospecting,32,17,1
+20260908,facebook,paid_social,Retargeting-Website-Visitors,18,10,2
+20260908,facebook,paid_social,Webinar-Signup,21,14,1
+20260908,google,organic,(organic),62,37,1
+20260908,(direct),(none),(not set),48,28,0
+20260908,newsletter,email,monthly-newsletter,11,6,0
+20260908,partner-site.com,referral,(not set),11,6,0
+20260909,google,cpc,Brand-Search,21,14,3
+20260909,Google,cpc,competitor-search,14,8,0
+20260909,Google,cpc,remarketing-display,26,17,1
+20260909,Google,cpc,AUTUMN_OFFER_SEARCH,17,9,1
+20260909,m.facebook.com,paid_social,lead-form-prospecting,27,18,2
+20260909,Facebook,paid_social,RETARGETING_WEBSITE_VISITORS,30,19,1
+20260909,facebook,paid_social,webinar-signup,24,14,3
+20260909,google,organic,(organic),68,40,2
+20260909,(direct),(none),(not set),43,25,0
+20260909,partner-site.com,referral,(not set),11,6,0
+20260910,google,cpc,BRAND_SEARCH,24,16,0
+20260910,google,cpc,COMPETITOR_SEARCH,11,5,1
+20260910,google,cpc,remarketing_display,45,30,0
+20260910,google,cpc,AUTUMN_OFFER_SEARCH,16,8,0
+20260910,m.facebook.com,paid_social,lead-form-prospecting,26,13,0
+20260910,Facebook,paid_social,RETARGETING_WEBSITE_VISITORS,20,13,0
+20260910,facebook,paid_social,Webinar-Signup,20,10,0
+20260910,google,organic,(organic),61,36,0
+20260910,(direct),(none),(not set),42,25,0
+20260910,partner-site.com,referral,(not set),12,7,0
+20260911,Google,cpc,brand_search,17,11,0
+20260911,google,cpc,Competitor-Search,12,8,1
+20260911,Google,cpc,remarketing_display,44,28,0
+20260911,google,cpc,Autumn-Offer-Search,22,11,1
+20260911,facebook,paid_social,lead_form_prospecting,32,18,1
+20260911,facebook,paid_social,retargeting-website-visitors,28,14,1
+20260911,Facebook,paid_social,webinar-signup,24,16,2
+20260911,google,organic,(organic),60,36,0
+20260911,(direct),(none),(not set),55,33,0
+20260911,partner-site.com,referral,(not set),11,6,0
+20260912,google,cpc,brand_search,15,10,1
+20260912,google,cpc,Competitor-Search,8,4,0
+20260912,Google,cpc,REMARKETING_DISPLAY,25,12,1
+20260912,Google,cpc,autumn_offer_search,18,11,1
+20260912,m.facebook.com,paid_social,Lead-Form-Prospecting,26,13,1
+20260912,facebook,paid_social,Retargeting-Website-Visitors,16,8,0
+20260912,m.facebook.com,paid_social,webinar_signup,15,9,0
+20260912,google,organic,(organic),47,28,0
+20260912,(direct),(none),(not set),36,21,0
+20260912,partner-site.com,referral,(not set),13,7,0
+20260913,google,cpc,Brand-Search,11,6,1
+20260913,google,cpc,Competitor-Search,8,4,0
+20260913,google,cpc,remarketing-display,23,11,0
+20260913,google,cpc,autumn_offer_search,12,7,0
+20260913,meta,paid_social,LEAD_FORM_PROSPECTING,23,12,0
+20260913,Facebook,paid_social,retargeting_website_visitors,16,9,0
+20260913,meta,paid_social,WEBINAR_SIGNUP,20,11,0
+20260913,google,organic,(organic),74,44,1
+20260913,(direct),(none),(not set),52,31,0
+20260913,partner-site.com,referral,(not set),13,7,0
+20260914,google,cpc,brand_search,21,11,2
+20260914,Google,cpc,Competitor-Search,8,5,1
+20260914,Google,cpc,REMARKETING_DISPLAY,39,21,0
+20260914,Google,cpc,autumn-offer-search,22,12,1
+20260914,fb,paid_social,lead_form_prospecting,34,20,1
+20260914,m.facebook.com,paid_social,retargeting-website-visitors,30,15,1
+20260914,Facebook,paid_social,Webinar-Signup,26,14,2
+20260914,google,organic,(organic),58,34,2
+20260914,(direct),(none),(not set),23,13,2
+20260914,partner-site.com,referral,(not set),9,5,0
+20260915,Google,cpc,Brand-Search,22,14,2
+20260915,Google,cpc,competitor_search,9,5,0
+20260915,Google,cpc,Remarketing-Display,45,22,0
+20260915,Google,cpc,autumn_offer_search,25,15,1
+20260915,fb,paid_social,lead-form-prospecting,42,23,0
+20260915,Facebook,paid_social,retargeting-website-visitors,19,12,0
+20260915,fb,paid_social,WEBINAR_SIGNUP,24,15,1
+20260915,google,organic,(organic),66,39,2
+20260915,(direct),(none),(not set),45,27,1
+20260915,newsletter,email,monthly-newsletter,34,20,0
+20260915,partner-site.com,referral,(not set),12,7,1
+20260916,Google,cpc,BRAND_SEARCH,31,20,2
+20260916,Google,cpc,competitor-search,11,7,0
+20260916,Google,cpc,Remarketing-Display,38,22,0
+20260916,Google,cpc,autumn_offer_search,18,12,1
+20260916,Facebook,paid_social,lead-form-prospecting,23,11,1
+20260916,meta,paid_social,retargeting-website-visitors,22,11,0
+20260916,meta,paid_social,Webinar-Signup,34,19,0
+20260916,google,organic,(organic),63,37,4
+20260916,(direct),(none),(not set),50,30,1
+20260916,partner-site.com,referral,(not set),6,3,1
+20260917,Google,cpc,BRAND_SEARCH,19,10,1
+20260917,google,cpc,competitor_search,12,6,0
+20260917,google,cpc,remarketing_display,32,17,1
+20260917,Google,cpc,autumn_offer_search,21,13,2
+20260917,Facebook,paid_social,Lead-Form-Prospecting,33,20,0
+20260917,m.facebook.com,paid_social,retargeting_website_visitors,20,10,0
+20260917,fb,paid_social,WEBINAR_SIGNUP,31,15,0
+20260917,google,organic,(organic),43,25,0
+20260917,(direct),(none),(not set),39,23,2
+20260917,partner-site.com,referral,(not set),9,5,0
+20260918,google,cpc,BRAND_SEARCH,27,16,2
+20260918,Google,cpc,competitor-search,10,5,0
+20260918,Google,cpc,remarketing_display,36,20,0
+20260918,Google,cpc,Autumn-Offer-Search,15,10,1
+20260918,meta,paid_social,lead-form-prospecting,23,15,0
+20260918,fb,paid_social,RETARGETING_WEBSITE_VISITORS,21,13,0
+20260918,m.facebook.com,paid_social,Webinar-Signup,25,15,2
+20260918,google,organic,(organic),47,28,3
+20260918,(direct),(none),(not set),49,29,1
+20260918,partner-site.com,referral,(not set),13,7,0
+20260919,google,cpc,Brand-Search,20,13,2
+20260919,Google,cpc,competitor_search,6,4,0
+20260919,Google,cpc,Remarketing-Display,21,12,0
+20260919,Google,cpc,AUTUMN_OFFER_SEARCH,11,5,0
+20260919,meta,paid_social,Lead-Form-Prospecting,25,13,1
+20260919,meta,paid_social,Retargeting-Website-Visitors,16,9,0
+20260919,facebook,paid_social,WEBINAR_SIGNUP,17,8,2
+20260919,google,organic,(organic),52,31,1
+20260919,(direct),(none),(not set),41,24,2
+20260919,partner-site.com,referral,(not set),9,5,0
+20260920,google,cpc,BRAND_SEARCH,18,9,3
+20260920,google,cpc,competitor-search,9,5,0
+20260920,Google,cpc,remarketing-display,28,15,0
+20260920,google,cpc,autumn-offer-search,12,7,1
+20260920,fb,paid_social,lead-form-prospecting,21,13,1
+20260920,facebook,paid_social,Retargeting-Website-Visitors,19,10,1
+20260920,facebook,paid_social,WEBINAR_SIGNUP,20,10,1
+20260920,google,organic,(organic),46,27,3
+20260920,(direct),(none),(not set),37,22,0
+20260920,partner-site.com,referral,(not set),11,6,0
+20260921,google,cpc,brand-search,19,11,0
+20260921,Google,cpc,competitor_search,9,5,0
+20260921,google,cpc,remarketing-display,37,21,1
+20260921,google,cpc,autumn_offer_search,19,11,0
+20260921,m.facebook.com,paid_social,lead-form-prospecting,29,18,0
+20260921,Facebook,paid_social,retargeting-website-visitors,22,11,1
+20260921,fb,paid_social,webinar_signup,22,15,2
+20260921,google,organic,(organic),41,24,0
+20260921,(direct),(none),(not set),34,20,0
+20260921,partner-site.com,referral,(not set),8,4,1
+20260922,Google,cpc,brand_search,18,9,1
+20260922,Google,cpc,competitor_search,12,6,1
+20260922,google,cpc,remarketing_display,31,16,1
+20260922,google,cpc,AUTUMN_OFFER_SEARCH,18,11,0
+20260922,facebook,paid_social,LEAD_FORM_PROSPECTING,26,17,1
+20260922,facebook,paid_social,retargeting-website-visitors,23,15,0
+20260922,m.facebook.com,paid_social,webinar-signup,20,11,0
+20260922,google,organic,(organic),78,46,4
+20260922,(direct),(none),(not set),54,32,0
+20260922,newsletter,email,monthly-newsletter,33,19,1
+20260922,partner-site.com,referral,(not set),10,6,1
+20260923,google,cpc,brand_search,24,13,1
+20260923,Google,cpc,competitor_search,12,7,0
+20260923,google,cpc,REMARKETING_DISPLAY,33,18,0
+20260923,Google,cpc,AUTUMN_OFFER_SEARCH,20,11,1
+20260923,meta,paid_social,Lead-Form-Prospecting,33,19,1
+20260923,facebook,paid_social,RETARGETING_WEBSITE_VISITORS,26,15,0
+20260923,facebook,paid_social,WEBINAR_SIGNUP,30,16,0
+20260923,google,organic,(organic),38,22,3
+20260923,(direct),(none),(not set),30,18,0
+20260923,partner-site.com,referral,(not set),11,6,1
+20260924,google,cpc,Brand-Search,16,9,2
+20260924,google,cpc,competitor-search,13,7,0
+20260924,google,cpc,Remarketing-Display,42,24,0
+20260924,google,cpc,autumn-offer-search,18,9,0
+20260924,fb,paid_social,LEAD_FORM_PROSPECTING,30,16,3
+20260924,fb,paid_social,RETARGETING_WEBSITE_VISITORS,23,13,1
+20260924,facebook,paid_social,webinar-signup,34,17,1
+20260924,google,organic,(organic),29,17,0
+20260924,(direct),(none),(not set),47,28,2
+20260924,partner-site.com,referral,(not set),11,6,1
+20260925,Google,cpc,brand-search,18,10,2
+20260925,Google,cpc,competitor_search,9,5,0
+20260925,Google,cpc,REMARKETING_DISPLAY,34,22,0
+20260925,Google,cpc,Autumn-Offer-Search,20,12,0
+20260925,Facebook,paid_social,Lead-Form-Prospecting,26,14,1
+20260925,Facebook,paid_social,RETARGETING_WEBSITE_VISITORS,19,9,1
+20260925,m.facebook.com,paid_social,webinar_signup,26,15,2
+20260925,google,organic,(organic),52,31,1
+20260925,(direct),(none),(not set),25,15,0
+20260925,partner-site.com,referral,(not set),14,8,0
+20260926,google,cpc,Brand-Search,13,7,1
+20260926,google,cpc,Competitor-Search,6,3,0
+20260926,google,cpc,Remarketing-Display,22,12,0
+20260926,Google,cpc,autumn-offer-search,17,9,0
+20260926,m.facebook.com,paid_social,lead-form-prospecting,25,13,1
+20260926,meta,paid_social,retargeting_website_visitors,12,7,1
+20260926,m.facebook.com,paid_social,webinar_signup,18,9,1
+20260926,google,organic,(organic),53,31,1
+20260926,(direct),(none),(not set),31,18,1
+20260926,partner-site.com,referral,(not set),6,3,0
+20260927,google,cpc,Brand-Search,17,9,0
+20260927,Google,cpc,COMPETITOR_SEARCH,8,5,0
+20260927,Google,cpc,REMARKETING_DISPLAY,26,16,0
+20260927,google,cpc,autumn-offer-search,16,9,2
+20260927,facebook,paid_social,LEAD_FORM_PROSPECTING,21,13,1
+20260927,meta,paid_social,RETARGETING_WEBSITE_VISITORS,15,9,2
+20260927,meta,paid_social,webinar-signup,21,14,2
+20260927,google,organic,(organic),38,22,1
+20260927,(direct),(none),(not set),23,13,1
+20260927,partner-site.com,referral,(not set),7,4,1
+20260928,Google,cpc,Brand-Search,20,13,2
+20260928,google,cpc,COMPETITOR_SEARCH,14,9,0
+20260928,google,cpc,remarketing-display,28,17,0
+20260928,google,cpc,autumn-offer-search,26,16,1
+20260928,facebook,paid_social,Lead-Form-Prospecting,41,23,1
+20260928,fb,paid_social,retargeting-website-visitors,22,13,0
+20260928,fb,paid_social,webinar_signup,30,15,1
+20260928,google,organic,(organic),54,32,0
+20260928,(direct),(none),(not set),24,14,0
+20260928,partner-site.com,referral,(not set),13,7,1
+20260929,google,cpc,Brand-Search,20,13,2
+20260929,Google,cpc,competitor_search,15,9,1
+20260929,Google,cpc,remarketing_display,27,18,0
+20260929,google,cpc,Autumn-Offer-Search,22,12,0
+20260929,fb,paid_social,LEAD_FORM_PROSPECTING,34,22,5
+20260929,facebook,paid_social,RETARGETING_WEBSITE_VISITORS,22,12,0
+20260929,Facebook,paid_social,WEBINAR_SIGNUP,24,16,1
+20260929,google,organic,(organic),55,33,2
+20260929,(direct),(none),(not set),42,25,1
+20260929,newsletter,email,monthly-newsletter,28,16,0
+20260929,partner-site.com,referral,(not set),17,10,0
+20260930,Google,cpc,BRAND_SEARCH,25,16,2
+20260930,google,cpc,competitor-search,10,5,0
+20260930,Google,cpc,Remarketing-Display,29,18,0
+20260930,google,cpc,AUTUMN_OFFER_SEARCH,21,12,1
+20260930,facebook,paid_social,lead_form_prospecting,39,20,0
+20260930,Facebook,paid_social,Retargeting-Website-Visitors,29,17,1
+20260930,facebook,paid_social,WEBINAR_SIGNUP,23,15,0
+20260930,google,organic,(organic),52,31,4
+20260930,(direct),(none),(not set),37,22,1
+20260930,partner-site.com,referral,(not set),8,4,1
+20261001,Google,cpc,Brand-Search,23,15,1
+20261001,Google,cpc,competitor_search,11,6,0
+20261001,Google,cpc,Remarketing-Display,29,19,0
+20261001,Google,cpc,AUTUMN_OFFER_SEARCH,20,11,1
+20261001,fb,paid_social,lead-form-prospecting,30,18,1
+20261001,meta,paid_social,Retargeting-Website-Visitors,23,11,0
+20261001,meta,paid_social,WEBINAR_SIGNUP,24,12,1
+20261001,google,organic,(organic),86,51,1
+20261001,(direct),(none),(not set),48,28,1
+20261001,partner-site.com,referral,(not set),14,8,0
+20261002,google,cpc,brand-search,22,11,0
+20261002,google,cpc,competitor-search,11,7,0
+20261002,Google,cpc,remarketing_display,28,14,0
+20261002,google,cpc,autumn-offer-search,19,11,0
+20261002,facebook,paid_social,LEAD_FORM_PROSPECTING,36,19,3
+20261002,m.facebook.com,paid_social,RETARGETING_WEBSITE_VISITORS,20,10,0
+20261002,fb,paid_social,WEBINAR_SIGNUP,28,18,0
+20261002,google,organic,(organic),60,36,2
+20261002,(direct),(none),(not set),40,24,1
+20261002,partner-site.com,referral,(not set),12,7,1
+20261003,Google,cpc,brand-search,19,10,0
+20261003,Google,cpc,Competitor-Search,8,5,1
+20261003,google,cpc,REMARKETING_DISPLAY,30,18,0
+20261003,google,cpc,autumn_offer_search,13,7,1
+20261003,facebook,paid_social,Lead-Form-Prospecting,22,15,2
+20261003,fb,paid_social,RETARGETING_WEBSITE_VISITORS,16,8,0
+20261003,m.facebook.com,paid_social,webinar-signup,22,14,1
+20261003,google,organic,(organic),70,42,1
+20261003,(direct),(none),(not set),29,17,1
+20261003,partner-site.com,referral,(not set),12,7,0
+20261004,google,cpc,BRAND_SEARCH,13,8,0
+20261004,Google,cpc,COMPETITOR_SEARCH,5,3,0
+20261004,google,cpc,remarketing_display,19,12,1
+20261004,google,cpc,Autumn-Offer-Search,10,6,0
+20261004,Facebook,paid_social,Lead-Form-Prospecting,17,11,1
+20261004,facebook,paid_social,retargeting-website-visitors,16,8,1
+20261004,Facebook,paid_social,webinar_signup,15,7,1
+20261004,google,organic,(organic),45,27,4
+20261004,(direct),(none),(not set),26,15,1
+20261004,partner-site.com,referral,(not set),9,5,0
+20261005,Google,cpc,brand_search,33,18,5
+20261005,Google,cpc,competitor-search,11,6,0
+20261005,Google,cpc,remarketing_display,32,22,0
+20261005,Google,cpc,AUTUMN_OFFER_SEARCH,19,9,0
+20261005,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,39,20,2
+20261005,meta,paid_social,retargeting-website-visitors,17,10,0
+20261005,fb,paid_social,webinar-signup,21,11,0
+20261005,google,organic,(organic),68,40,3
+20261005,(direct),(none),(not set),44,26,1
+20261005,partner-site.com,referral,(not set),14,8,0
+20261006,google,cpc,Brand-Search,22,11,1
+20261006,Google,cpc,COMPETITOR_SEARCH,10,5,0
+20261006,google,cpc,remarketing-display,32,16,0
+20261006,google,cpc,AUTUMN_OFFER_SEARCH,19,9,0
+20261006,facebook,paid_social,LEAD_FORM_PROSPECTING,29,18,0
+20261006,m.facebook.com,paid_social,retargeting-website-visitors,23,15,0
+20261006,fb,paid_social,WEBINAR_SIGNUP,21,13,0
+20261006,google,organic,(organic),46,27,1
+20261006,(direct),(none),(not set),40,24,0
+20261006,newsletter,email,monthly-newsletter,21,12,0
+20261006,partner-site.com,referral,(not set),8,4,0
+20261007,google,cpc,brand_search,17,11,0
+20261007,Google,cpc,COMPETITOR_SEARCH,12,8,0
+20261007,google,cpc,remarketing_display,42,23,0
+20261007,Google,cpc,Autumn-Offer-Search,27,16,2
+20261007,meta,paid_social,Lead-Form-Prospecting,32,19,1
+20261007,fb,paid_social,retargeting-website-visitors,19,10,1
+20261007,fb,paid_social,webinar_signup,27,15,2
+20261007,google,organic,(organic),49,29,2
+20261007,(direct),(none),(not set),36,21,0
+20261007,partner-site.com,referral,(not set),8,4,0
+20261008,google,cpc,Brand-Search,19,12,1
+20261008,Google,cpc,COMPETITOR_SEARCH,13,7,0
+20261008,google,cpc,Remarketing-Display,36,20,1
+20261008,google,cpc,AUTUMN_OFFER_SEARCH,21,10,0
+20261008,facebook,paid_social,lead-form-prospecting,36,19,2
+20261008,facebook,paid_social,retargeting-website-visitors,22,11,1
+20261008,facebook,paid_social,WEBINAR_SIGNUP,29,18,1
+20261008,google,organic,(organic),72,43,2
+20261008,(direct),(none),(not set),44,26,0
+20261008,partner-site.com,referral,(not set),11,6,1
+20261009,Google,cpc,Brand-Search,31,21,2
+20261009,google,cpc,competitor-search,10,5,1
+20261009,google,cpc,remarketing_display,42,24,0
+20261009,Google,cpc,autumn_offer_search,14,7,0
+20261009,meta,paid_social,lead_form_prospecting,35,20,0
+20261009,Facebook,paid_social,Retargeting-Website-Visitors,22,13,1
+20261009,Facebook,paid_social,webinar_signup,27,18,3
+20261009,google,organic,(organic),68,40,0
+20261009,(direct),(none),(not set),53,31,2
+20261009,partner-site.com,referral,(not set),10,6,0
+20261010,google,cpc,brand_search,15,9,1
+20261010,google,cpc,Competitor-Search,10,5,0
+20261010,google,cpc,Remarketing-Display,22,14,1
+20261010,google,cpc,Autumn-Offer-Search,18,10,1
+20261010,facebook,paid_social,Lead-Form-Prospecting,14,9,1
+20261010,meta,paid_social,RETARGETING_WEBSITE_VISITORS,15,9,1
+20261010,facebook,paid_social,webinar-signup,18,9,0
+20261010,google,organic,(organic),57,34,1
+20261010,(direct),(none),(not set),24,14,0
+20261010,partner-site.com,referral,(not set),11,6,0
+20261011,google,cpc,brand_search,19,11,0
+20261011,Google,cpc,COMPETITOR_SEARCH,7,4,0
+20261011,Google,cpc,remarketing-display,21,11,1
+20261011,Google,cpc,AUTUMN_OFFER_SEARCH,15,7,1
+20261011,m.facebook.com,paid_social,lead_form_prospecting,19,11,1
+20261011,facebook,paid_social,retargeting_website_visitors,13,8,0
+20261011,Facebook,paid_social,webinar_signup,14,7,0
+20261011,google,organic,(organic),41,24,0
+20261011,(direct),(none),(not set),45,27,1
+20261011,partner-site.com,referral,(not set),11,6,0
+20261012,google,cpc,brand_search,18,12,2
+20261012,Google,cpc,competitor_search,13,7,0
+20261012,Google,cpc,REMARKETING_DISPLAY,40,24,0
+20261012,google,cpc,autumn_offer_search,15,8,1
+20261012,fb,paid_social,LEAD_FORM_PROSPECTING,37,21,2
+20261012,fb,paid_social,retargeting_website_visitors,25,14,0
+20261012,m.facebook.com,paid_social,webinar_signup,23,13,1
+20261012,google,organic,(organic),69,41,1
+20261012,(direct),(none),(not set),49,29,3
+20261012,partner-site.com,referral,(not set),9,5,0
+20261013,Google,cpc,brand_search,27,13,3
+20261013,google,cpc,competitor_search,9,4,1
+20261013,Google,cpc,remarketing_display,42,26,0
+20261013,google,cpc,autumn_offer_search,20,13,1
+20261013,m.facebook.com,paid_social,lead_form_prospecting,35,19,3
+20261013,meta,paid_social,Retargeting-Website-Visitors,26,17,0
+20261013,Facebook,paid_social,Webinar-Signup,23,14,2
+20261013,google,organic,(organic),51,30,2
+20261013,(direct),(none),(not set),35,21,0
+20261013,newsletter,email,monthly-newsletter,19,11,0
+20261013,partner-site.com,referral,(not set),8,4,0
+20261014,google,cpc,Brand-Search,20,13,1
+20261014,google,cpc,COMPETITOR_SEARCH,9,6,0
+20261014,Google,cpc,remarketing-display,39,23,1
+20261014,Google,cpc,autumn-offer-search,23,12,0
+20261014,Facebook,paid_social,lead-form-prospecting,36,24,2
+20261014,Facebook,paid_social,retargeting_website_visitors,28,19,1
+20261014,facebook,paid_social,webinar_signup,20,13,1
+20261014,google,organic,(organic),43,25,2
+20261014,(direct),(none),(not set),35,21,1
+20261014,partner-site.com,referral,(not set),12,7,1
+20261015,google,cpc,brand_search,22,14,2
+20261015,google,cpc,competitor-search,11,5,1
+20261015,Google,cpc,REMARKETING_DISPLAY,30,16,1
+20261015,Google,cpc,Autumn-Offer-Search,19,10,2
+20261015,facebook,paid_social,lead_form_prospecting,32,17,4
+20261015,fb,paid_social,RETARGETING_WEBSITE_VISITORS,21,11,0
+20261015,facebook,paid_social,WEBINAR_SIGNUP,31,16,1
+20261015,google,organic,(organic),56,33,2
+20261015,(direct),(none),(not set),25,15,2
+20261015,partner-site.com,referral,(not set),12,7,1
+20261016,Google,cpc,brand_search,16,10,2
+20261016,google,cpc,Competitor-Search,13,8,0
+20261016,Google,cpc,Remarketing-Display,33,21,0
+20261016,Google,cpc,autumn_offer_search,16,11,2
+20261016,facebook,paid_social,lead_form_prospecting,37,21,2
+20261016,meta,paid_social,retargeting_website_visitors,28,18,1
+20261016,Facebook,paid_social,webinar-signup,28,18,1
+20261016,google,organic,(organic),57,34,0
+20261016,(direct),(none),(not set),30,18,1
+20261016,partner-site.com,referral,(not set),8,4,0
+20261017,google,cpc,Brand-Search,14,9,2
+20261017,Google,cpc,competitor_search,7,4,0
+20261017,google,cpc,remarketing-display,31,20,1
+20261017,Google,cpc,Autumn-Offer-Search,14,9,0
+20261017,facebook,paid_social,lead-form-prospecting,21,13,1
+20261017,Facebook,paid_social,retargeting_website_visitors,14,7,0
+20261017,meta,paid_social,webinar_signup,16,9,3
+20261017,google,organic,(organic),65,39,1
+20261017,(direct),(none),(not set),30,18,0
+20261017,partner-site.com,referral,(not set),13,7,0
+20261018,google,cpc,Brand-Search,18,10,2
+20261018,google,cpc,competitor-search,7,4,1
+20261018,google,cpc,REMARKETING_DISPLAY,25,14,1
+20261018,Google,cpc,AUTUMN_OFFER_SEARCH,15,10,1
+20261018,fb,paid_social,LEAD_FORM_PROSPECTING,23,15,2
+20261018,meta,paid_social,retargeting_website_visitors,16,8,1
+20261018,fb,paid_social,webinar-signup,13,8,1
+20261018,google,organic,(organic),69,41,1
+20261018,(direct),(none),(not set),57,34,1
+20261018,partner-site.com,referral,(not set),10,6,1
+20261019,Google,cpc,BRAND_SEARCH,25,13,2
+20261019,Google,cpc,Competitor-Search,11,6,0
+20261019,google,cpc,remarketing-display,29,17,0
+20261019,google,cpc,Autumn-Offer-Search,19,10,0
+20261019,fb,paid_social,LEAD_FORM_PROSPECTING,35,19,4
+20261019,facebook,paid_social,Retargeting-Website-Visitors,25,15,1
+20261019,Facebook,paid_social,webinar-signup,21,10,3
+20261019,google,organic,(organic),73,43,1
+20261019,(direct),(none),(not set),31,18,1
+20261019,partner-site.com,referral,(not set),13,7,1
+20261020,Google,cpc,BRAND_SEARCH,18,11,1
+20261020,google,cpc,competitor_search,9,5,0
+20261020,google,cpc,REMARKETING_DISPLAY,34,20,0
+20261020,google,cpc,AUTUMN_OFFER_SEARCH,19,10,0
+20261020,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,28,14,0
+20261020,facebook,paid_social,RETARGETING_WEBSITE_VISITORS,26,13,1
+20261020,m.facebook.com,paid_social,WEBINAR_SIGNUP,29,14,0
+20261020,google,organic,(organic),59,35,2
+20261020,(direct),(none),(not set),27,16,0
+20261020,newsletter,email,monthly-newsletter,24,14,1
+20261020,partner-site.com,referral,(not set),8,4,1
+20261021,google,cpc,brand_search,22,12,0
+20261021,Google,cpc,competitor-search,12,7,0
+20261021,google,cpc,remarketing-display,31,19,0
+20261021,Google,cpc,AUTUMN_OFFER_SEARCH,19,11,1
+20261021,meta,paid_social,lead_form_prospecting,27,18,0
+20261021,Facebook,paid_social,retargeting-website-visitors,24,15,0
+20261021,m.facebook.com,paid_social,Webinar-Signup,29,18,2
+20261021,google,organic,(organic),43,25,1
+20261021,(direct),(none),(not set),40,24,0
+20261021,partner-site.com,referral,(not set),12,7,1
+20261022,google,cpc,brand-search,27,16,3
+20261022,google,cpc,competitor-search,12,7,1
+20261022,google,cpc,Remarketing-Display,39,25,0
+20261022,Google,cpc,autumn_offer_search,21,13,1
+20261022,meta,paid_social,LEAD_FORM_PROSPECTING,23,15,0
+20261022,facebook,paid_social,retargeting_website_visitors,21,13,1
+20261022,fb,paid_social,Webinar-Signup,31,16,0
+20261022,google,organic,(organic),47,28,2
+20261022,(direct),(none),(not set),21,12,0
+20261022,partner-site.com,referral,(not set),12,7,0
+20261023,Google,cpc,brand_search,20,11,0
+20261023,google,cpc,competitor-search,10,5,0
+20261023,Google,cpc,remarketing-display,35,18,0
+20261023,Google,cpc,autumn-offer-search,18,10,0
+20261023,fb,paid_social,lead-form-prospecting,33,22,1
+20261023,Facebook,paid_social,retargeting-website-visitors,24,13,0
+20261023,Facebook,paid_social,webinar_signup,27,15,1
+20261023,google,organic,(organic),53,31,4
+20261023,(direct),(none),(not set),33,19,1
+20261023,partner-site.com,referral,(not set),10,6,0
+20261024,google,cpc,brand-search,21,12,0
+20261024,google,cpc,Competitor-Search,10,5,0
+20261024,google,cpc,remarketing_display,34,19,1
+20261024,Google,cpc,AUTUMN_OFFER_SEARCH,16,8,2
+20261024,fb,paid_social,lead_form_prospecting,17,10,1
+20261024,facebook,paid_social,retargeting-website-visitors,18,9,0
+20261024,facebook,paid_social,Webinar-Signup,18,11,0
+20261024,google,organic,(organic),52,31,2
+20261024,(direct),(none),(not set),41,24,0
+20261024,partner-site.com,referral,(not set),8,4,1
+20261025,Google,cpc,Brand-Search,17,9,0
+20261025,google,cpc,competitor-search,8,4,0
+20261025,Google,cpc,REMARKETING_DISPLAY,23,12,1
+20261025,Google,cpc,AUTUMN_OFFER_SEARCH,19,11,1
+20261025,meta,paid_social,Lead-Form-Prospecting,18,12,2
+20261025,facebook,paid_social,Retargeting-Website-Visitors,21,11,0
+20261025,fb,paid_social,WEBINAR_SIGNUP,16,8,1
+20261025,google,organic,(organic),62,37,2
+20261025,(direct),(none),(not set),25,15,2
+20261025,partner-site.com,referral,(not set),12,7,1
+20261026,Google,cpc,brand-search,27,14,1
+20261026,Google,cpc,competitor-search,15,9,0
+20261026,google,cpc,REMARKETING_DISPLAY,29,16,1
+20261026,Google,cpc,autumn-offer-search,19,11,0
+20261026,fb,paid_social,lead-form-prospecting,35,19,3
+20261026,fb,paid_social,RETARGETING_WEBSITE_VISITORS,20,12,1
+20261026,facebook,paid_social,webinar_signup,30,20,0
+20261026,google,organic,(organic),48,28,2
+20261026,(direct),(none),(not set),40,24,2
+20261026,partner-site.com,referral,(not set),10,6,0
+20261027,Google,cpc,brand-search,23,14,3
+20261027,google,cpc,COMPETITOR_SEARCH,9,5,0
+20261027,google,cpc,REMARKETING_DISPLAY,40,22,0
+20261027,google,cpc,AUTUMN_OFFER_SEARCH,21,14,1
+20261027,fb,paid_social,lead_form_prospecting,31,15,0
+20261027,fb,paid_social,Retargeting-Website-Visitors,22,13,0
+20261027,m.facebook.com,paid_social,webinar_signup,25,13,1
+20261027,google,organic,(organic),53,31,1
+20261027,(direct),(none),(not set),37,22,1
+20261027,newsletter,email,monthly-newsletter,27,16,2
+20261027,partner-site.com,referral,(not set),5,3,0
+20261028,Google,cpc,BRAND_SEARCH,29,18,1
+20261028,Google,cpc,competitor_search,13,8,0
+20261028,google,cpc,remarketing_display,34,22,1
+20261028,Google,cpc,autumn-offer-search,18,10,1
+20261028,facebook,paid_social,Lead-Form-Prospecting,25,12,0
+20261028,Facebook,paid_social,retargeting-website-visitors,22,13,1
+20261028,fb,paid_social,webinar_signup,24,15,2
+20261028,google,organic,(organic),58,34,0
+20261028,(direct),(none),(not set),42,25,0
+20261028,partner-site.com,referral,(not set),11,6,1
+20261029,Google,cpc,Brand-Search,25,15,2
+20261029,Google,cpc,Competitor-Search,11,5,1
+20261029,Google,cpc,Remarketing-Display,38,23,0
+20261029,google,cpc,Autumn-Offer-Search,20,10,0
+20261029,fb,paid_social,LEAD_FORM_PROSPECTING,30,15,4
+20261029,facebook,paid_social,Retargeting-Website-Visitors,23,13,1
+20261029,facebook,paid_social,WEBINAR_SIGNUP,23,13,1
+20261029,google,organic,(organic),60,36,1
+20261029,(direct),(none),(not set),41,24,1
+20261029,partner-site.com,referral,(not set),11,6,1
+20261030,google,cpc,Brand-Search,29,18,4
+20261030,Google,cpc,COMPETITOR_SEARCH,11,6,0
+20261030,Google,cpc,Remarketing-Display,31,19,0
+20261030,Google,cpc,AUTUMN_OFFER_SEARCH,24,15,0
+20261030,fb,paid_social,LEAD_FORM_PROSPECTING,29,17,2
+20261030,Facebook,paid_social,RETARGETING_WEBSITE_VISITORS,24,13,0
+20261030,m.facebook.com,paid_social,WEBINAR_SIGNUP,36,22,1
+20261030,google,organic,(organic),62,37,2
+20261030,(direct),(none),(not set),37,22,1
+20261030,partner-site.com,referral,(not set),13,7,0
+20261031,Google,cpc,Brand-Search,17,8,2
+20261031,Google,cpc,Competitor-Search,7,4,0
+20261031,Google,cpc,Remarketing-Display,20,11,1
+20261031,Google,cpc,autumn_offer_search,14,7,0
+20261031,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,24,14,1
+20261031,fb,paid_social,RETARGETING_WEBSITE_VISITORS,18,9,0
+20261031,meta,paid_social,Webinar-Signup,14,7,1
+20261031,google,organic,(organic),73,43,1
+20261031,(direct),(none),(not set),27,16,1
+20261031,partner-site.com,referral,(not set),9,5,1
+20261101,Google,cpc,brand_search,16,9,0
+20261101,Google,cpc,COMPETITOR_SEARCH,9,6,0
+20261101,Google,cpc,REMARKETING_DISPLAY,31,19,0
+20261101,Google,cpc,autumn-offer-search,14,7,1
+20261101,fb,paid_social,lead-form-prospecting,19,12,0
+20261101,Facebook,paid_social,retargeting_website_visitors,15,10,0
+20261101,meta,paid_social,webinar-signup,15,9,0
+20261101,google,organic,(organic),64,38,1
+20261101,(direct),(none),(not set),41,24,1
+20261101,partner-site.com,referral,(not set),13,7,1
+20261102,Google,cpc,brand_search,22,14,1
+20261102,google,cpc,competitor_search,10,5,0
+20261102,Google,cpc,remarketing-display,36,20,0
+20261102,Google,cpc,AUTUMN_OFFER_SEARCH,24,12,1
+20261102,m.facebook.com,paid_social,lead_form_prospecting,33,22,0
+20261102,facebook,paid_social,retargeting-website-visitors,31,19,0
+20261102,m.facebook.com,paid_social,WEBINAR_SIGNUP,20,13,2
+20261102,google,organic,(organic),40,24,1
+20261102,(direct),(none),(not set),54,32,0
+20261102,partner-site.com,referral,(not set),13,7,0
+20261103,google,cpc,Brand-Search,18,11,2
+20261103,Google,cpc,Competitor-Search,10,5,1
+20261103,google,cpc,Remarketing-Display,37,24,1
+20261103,Google,cpc,autumn_offer_search,22,15,0
+20261103,meta,paid_social,lead_form_prospecting,25,12,1
+20261103,meta,paid_social,RETARGETING_WEBSITE_VISITORS,29,17,1
+20261103,meta,paid_social,Webinar-Signup,36,18,2
+20261103,google,organic,(organic),44,26,0
+20261103,(direct),(none),(not set),61,36,0
+20261103,newsletter,email,monthly-newsletter,26,15,0
+20261103,partner-site.com,referral,(not set),7,4,1
+20261104,google,cpc,Brand-Search,31,19,1
+20261104,Google,cpc,Competitor-Search,11,5,1
+20261104,google,cpc,Remarketing-Display,47,28,0
+20261104,Google,cpc,AUTUMN_OFFER_SEARCH,23,13,2
+20261104,meta,paid_social,lead_form_prospecting,31,16,2
+20261104,m.facebook.com,paid_social,Retargeting-Website-Visitors,23,11,1
+20261104,meta,paid_social,Webinar-Signup,25,13,2
+20261104,google,organic,(organic),63,37,1
+20261104,(direct),(none),(not set),25,15,1
+20261104,partner-site.com,referral,(not set),15,9,1
+20261105,Google,cpc,brand_search,25,16,3
+20261105,google,cpc,COMPETITOR_SEARCH,13,8,0
+20261105,google,cpc,remarketing_display,29,15,1
+20261105,Google,cpc,AUTUMN_OFFER_SEARCH,18,9,1
+20261105,m.facebook.com,paid_social,Lead-Form-Prospecting,27,15,1
+20261105,m.facebook.com,paid_social,retargeting_website_visitors,21,12,1
+20261105,m.facebook.com,paid_social,webinar_signup,26,15,1
+20261105,google,organic,(organic),40,24,1
+20261105,(direct),(none),(not set),40,24,0
+20261105,partner-site.com,referral,(not set),12,7,1
+20261106,google,cpc,brand-search,21,11,2
+20261106,google,cpc,competitor-search,14,8,1
+20261106,Google,cpc,remarketing_display,38,20,0
+20261106,Google,cpc,Autumn-Offer-Search,18,11,1
+20261106,meta,paid_social,lead_form_prospecting,27,18,0
+20261106,Facebook,paid_social,retargeting_website_visitors,21,10,1
+20261106,facebook,paid_social,WEBINAR_SIGNUP,29,18,0
+20261106,google,organic,(organic),54,32,3
+20261106,(direct),(none),(not set),33,19,1
+20261106,partner-site.com,referral,(not set),14,8,0
+20261107,Google,cpc,brand-search,13,7,1
+20261107,google,cpc,competitor-search,7,4,0
+20261107,Google,cpc,Remarketing-Display,30,17,0
+20261107,google,cpc,AUTUMN_OFFER_SEARCH,14,9,0
+20261107,Facebook,paid_social,lead-form-prospecting,17,9,2
+20261107,Facebook,paid_social,RETARGETING_WEBSITE_VISITORS,16,8,0
+20261107,Facebook,paid_social,webinar_signup,24,13,3
+20261107,google,organic,(organic),42,25,2
+20261107,(direct),(none),(not set),40,24,2
+20261107,partner-site.com,referral,(not set),10,6,1
+20261108,Google,cpc,brand-search,19,13,1
+20261108,Google,cpc,competitor-search,10,5,0
+20261108,Google,cpc,remarketing-display,25,13,0
+20261108,Google,cpc,autumn_offer_search,17,10,1
+20261108,Facebook,paid_social,lead_form_prospecting,21,13,2
+20261108,facebook,paid_social,RETARGETING_WEBSITE_VISITORS,17,10,0
+20261108,m.facebook.com,paid_social,WEBINAR_SIGNUP,16,9,0
+20261108,google,organic,(organic),46,27,2
+20261108,(direct),(none),(not set),42,25,1
+20261108,partner-site.com,referral,(not set),10,6,1
+20261109,google,cpc,brand-search,21,12,4
+20261109,Google,cpc,competitor-search,8,4,1
+20261109,Google,cpc,remarketing-display,37,19,1
+20261109,Google,cpc,AUTUMN_OFFER_SEARCH,18,12,0
+20261109,fb,paid_social,lead-form-prospecting,33,18,0
+20261109,Facebook,paid_social,Retargeting-Website-Visitors,22,12,1
+20261109,Facebook,paid_social,webinar_signup,34,20,2
+20261109,google,organic,(organic),59,35,3
+20261109,(direct),(none),(not set),37,22,1
+20261109,partner-site.com,referral,(not set),12,7,0
+20261110,Google,cpc,brand_search,19,9,1
+20261110,Google,cpc,COMPETITOR_SEARCH,7,4,0
+20261110,Google,cpc,remarketing_display,30,15,0
+20261110,Google,cpc,autumn_offer_search,15,9,1
+20261110,fb,paid_social,LEAD_FORM_PROSPECTING,27,15,1
+20261110,m.facebook.com,paid_social,retargeting_website_visitors,18,9,1
+20261110,facebook,paid_social,webinar_signup,23,15,1
+20261110,google,organic,(organic),35,21,1
+20261110,(direct),(none),(not set),41,24,0
+20261110,newsletter,email,monthly-newsletter,26,15,1
+20261110,partner-site.com,referral,(not set),11,6,0
+20261111,Google,cpc,Brand-Search,21,13,1
+20261111,google,cpc,competitor_search,11,5,0
+20261111,google,cpc,remarketing_display,35,22,0
+20261111,google,cpc,autumn-offer-search,19,12,0
+20261111,Facebook,paid_social,Lead-Form-Prospecting,25,13,0
+20261111,fb,paid_social,Retargeting-Website-Visitors,29,15,1
+20261111,facebook,paid_social,webinar_signup,24,13,1
+20261111,google,organic,(organic),59,35,1
+20261111,(direct),(none),(not set),26,15,1
+20261111,partner-site.com,referral,(not set),7,4,1
+20261112,google,cpc,BRAND_SEARCH,22,14,0
+20261112,google,cpc,Competitor-Search,11,6,2
+20261112,google,cpc,REMARKETING_DISPLAY,41,23,0
+20261112,Google,cpc,AUTUMN_OFFER_SEARCH,23,15,0
+20261112,m.facebook.com,paid_social,lead_form_prospecting,35,22,2
+20261112,m.facebook.com,paid_social,RETARGETING_WEBSITE_VISITORS,27,18,1
+20261112,Facebook,paid_social,webinar_signup,23,12,2
+20261112,google,organic,(organic),43,25,1
+20261112,(direct),(none),(not set),32,19,1
+20261112,partner-site.com,referral,(not set),14,8,1
+20261113,Google,cpc,brand-search,22,12,2
+20261113,google,cpc,competitor-search,12,6,0
+20261113,google,cpc,remarketing-display,28,15,0
+20261113,google,cpc,Autumn-Offer-Search,26,15,3
+20261113,meta,paid_social,lead_form_prospecting,39,22,2
+20261113,meta,paid_social,Retargeting-Website-Visitors,22,11,1
+20261113,m.facebook.com,paid_social,Webinar-Signup,27,16,2
+20261113,google,organic,(organic),77,46,0
+20261113,(direct),(none),(not set),42,25,2
+20261113,partner-site.com,referral,(not set),14,8,1
+20261114,google,cpc,brand-search,14,7,2
+20261114,Google,cpc,competitor-search,9,5,0
+20261114,google,cpc,REMARKETING_DISPLAY,25,14,0
+20261114,google,cpc,autumn-offer-search,10,5,0
+20261114,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,23,15,1
+20261114,Facebook,paid_social,Retargeting-Website-Visitors,13,7,1
+20261114,Facebook,paid_social,Webinar-Signup,18,9,0
+20261114,google,organic,(organic),38,22,1
+20261114,(direct),(none),(not set),42,25,0
+20261114,partner-site.com,referral,(not set),10,6,0
+20261115,google,cpc,brand_search,14,9,1
+20261115,google,cpc,competitor_search,6,4,1
+20261115,Google,cpc,Remarketing-Display,23,12,0
+20261115,Google,cpc,Autumn-Offer-Search,14,9,1
+20261115,facebook,paid_social,LEAD_FORM_PROSPECTING,18,9,2
+20261115,Facebook,paid_social,retargeting-website-visitors,12,8,0
+20261115,fb,paid_social,Webinar-Signup,15,8,2
+20261115,google,organic,(organic),72,43,2
+20261115,(direct),(none),(not set),40,24,2
+20261115,partner-site.com,referral,(not set),5,3,1
+20261116,google,cpc,brand-search,22,11,1
+20261116,google,cpc,Competitor-Search,16,9,0
+20261116,google,cpc,REMARKETING_DISPLAY,43,24,1
+20261116,Google,cpc,autumn-offer-search,17,11,1
+20261116,Facebook,paid_social,Lead-Form-Prospecting,35,17,0
+20261116,fb,paid_social,retargeting-website-visitors,24,14,2
+20261116,Facebook,paid_social,webinar_signup,19,10,1
+20261116,google,organic,(organic),70,42,2
+20261116,(direct),(none),(not set),43,25,0
+20261116,partner-site.com,referral,(not set),8,4,0
+20261117,Google,cpc,BRAND_SEARCH,18,11,0
+20261117,Google,cpc,competitor_search,12,6,1
+20261117,google,cpc,remarketing-display,31,20,0
+20261117,google,cpc,autumn_offer_search,18,12,2
+20261117,fb,paid_social,lead_form_prospecting,30,16,1
+20261117,meta,paid_social,RETARGETING_WEBSITE_VISITORS,23,15,1
+20261117,meta,paid_social,webinar_signup,27,13,1
+20261117,google,organic,(organic),87,52,0
+20261117,(direct),(none),(not set),34,20,0
+20261117,newsletter,email,monthly-newsletter,28,16,3
+20261117,partner-site.com,referral,(not set),13,7,1
+20261118,Google,cpc,Brand-Search,25,17,2
+20261118,Google,cpc,competitor_search,14,8,0
+20261118,google,cpc,REMARKETING_DISPLAY,41,20,0
+20261118,Google,cpc,Autumn-Offer-Search,15,8,0
+20261118,facebook,paid_social,lead_form_prospecting,28,16,2
+20261118,Facebook,paid_social,RETARGETING_WEBSITE_VISITORS,21,11,0
+20261118,Facebook,paid_social,webinar_signup,28,18,1
+20261118,google,organic,(organic),73,43,4
+20261118,(direct),(none),(not set),38,22,1
+20261118,partner-site.com,referral,(not set),10,6,1
+20261119,google,cpc,Brand-Search,21,12,4
+20261119,Google,cpc,Competitor-Search,12,6,0
+20261119,google,cpc,REMARKETING_DISPLAY,29,16,1
+20261119,google,cpc,autumn_offer_search,22,14,1
+20261119,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,25,15,1
+20261119,facebook,paid_social,retargeting_website_visitors,23,12,1
+20261119,meta,paid_social,webinar-signup,18,9,2
+20261119,google,organic,(organic),48,28,1
+20261119,(direct),(none),(not set),43,25,1
+20261119,partner-site.com,referral,(not set),12,7,2
+20261120,Google,cpc,Brand-Search,18,12,1
+20261120,google,cpc,competitor-search,14,7,0
+20261120,Google,cpc,REMARKETING_DISPLAY,45,30,0
+20261120,google,cpc,Autumn-Offer-Search,16,11,2
+20261120,fb,paid_social,lead_form_prospecting,35,22,3
+20261120,fb,paid_social,RETARGETING_WEBSITE_VISITORS,22,13,1
+20261120,m.facebook.com,paid_social,webinar-signup,23,13,2
+20261120,google,organic,(organic),55,33,2
+20261120,(direct),(none),(not set),46,27,1
+20261120,partner-site.com,referral,(not set),9,5,1
+20261121,Google,cpc,brand_search,19,9,1
+20261121,google,cpc,competitor_search,8,5,1
+20261121,google,cpc,remarketing_display,20,13,0
+20261121,Google,cpc,AUTUMN_OFFER_SEARCH,13,7,0
+20261121,m.facebook.com,paid_social,Lead-Form-Prospecting,28,14,2
+20261121,fb,paid_social,retargeting-website-visitors,15,9,1
+20261121,meta,paid_social,WEBINAR_SIGNUP,21,14,4
+20261121,google,organic,(organic),51,30,1
+20261121,(direct),(none),(not set),26,15,2
+20261121,partner-site.com,referral,(not set),11,6,1
+20261122,Google,cpc,brand-search,11,5,1
+20261122,google,cpc,competitor_search,10,6,1
+20261122,google,cpc,remarketing-display,26,14,0
+20261122,Google,cpc,AUTUMN_OFFER_SEARCH,17,10,0
+20261122,meta,paid_social,LEAD_FORM_PROSPECTING,26,17,1
+20261122,facebook,paid_social,retargeting_website_visitors,12,6,0
+20261122,Facebook,paid_social,webinar-signup,13,8,2
+20261122,google,organic,(organic),54,32,0
+20261122,(direct),(none),(not set),23,13,1
+20261122,partner-site.com,referral,(not set),13,7,0
+20261123,google,cpc,brand-search,19,12,2
+20261123,Google,cpc,competitor_search,14,8,0
+20261123,Google,cpc,remarketing-display,43,29,0
+20261123,google,cpc,autumn_offer_search,26,14,0
+20261123,fb,paid_social,lead-form-prospecting,32,16,3
+20261123,Facebook,paid_social,Retargeting-Website-Visitors,21,10,0
+20261123,meta,paid_social,webinar-signup,27,16,1
+20261123,google,organic,(organic),56,33,3
+20261123,(direct),(none),(not set),36,21,0
+20261123,partner-site.com,referral,(not set),14,8,1
+20261124,Google,cpc,brand_search,20,11,0
+20261124,Google,cpc,Competitor-Search,8,4,1
+20261124,google,cpc,REMARKETING_DISPLAY,38,25,2
+20261124,Google,cpc,AUTUMN_OFFER_SEARCH,21,12,1
+20261124,meta,paid_social,lead_form_prospecting,32,20,0
+20261124,meta,paid_social,retargeting_website_visitors,20,11,1
+20261124,Facebook,paid_social,webinar_signup,23,14,1
+20261124,google,organic,(organic),48,28,3
+20261124,(direct),(none),(not set),41,24,1
+20261124,newsletter,email,monthly-newsletter,22,13,0
+20261124,partner-site.com,referral,(not set),9,5,0
+20261125,google,cpc,Brand-Search,25,13,3
+20261125,Google,cpc,competitor-search,11,6,0
+20261125,Google,cpc,REMARKETING_DISPLAY,34,17,0
+20261125,google,cpc,AUTUMN_OFFER_SEARCH,23,15,2
+20261125,facebook,paid_social,lead-form-prospecting,39,26,1
+20261125,meta,paid_social,retargeting-website-visitors,17,8,0
+20261125,Facebook,paid_social,webinar_signup,20,11,0
+20261125,google,organic,(organic),75,45,2
+20261125,(direct),(none),(not set),41,24,0
+20261125,partner-site.com,referral,(not set),15,9,0
+20261126,google,cpc,BRAND_SEARCH,29,16,2
+20261126,Google,cpc,competitor_search,11,5,0
+20261126,Google,cpc,remarketing_display,28,19,0
+20261126,google,cpc,Autumn-Offer-Search,19,10,1
+20261126,facebook,paid_social,Lead-Form-Prospecting,20,11,2
+20261126,Facebook,paid_social,RETARGETING_WEBSITE_VISITORS,22,11,1
+20261126,m.facebook.com,paid_social,Webinar-Signup,20,12,1
+20261126,google,organic,(organic),50,30,2
+20261126,(direct),(none),(not set),30,18,1
+20261126,partner-site.com,referral,(not set),8,4,0
+20261127,Google,cpc,BRAND_SEARCH,18,12,0
+20261127,Google,cpc,COMPETITOR_SEARCH,8,4,1
+20261127,google,cpc,REMARKETING_DISPLAY,30,19,1
+20261127,google,cpc,autumn-offer-search,14,7,0
+20261127,Facebook,paid_social,lead_form_prospecting,32,19,1
+20261127,fb,paid_social,RETARGETING_WEBSITE_VISITORS,26,17,0
+20261127,facebook,paid_social,webinar-signup,26,17,0
+20261127,google,organic,(organic),56,33,2
+20261127,(direct),(none),(not set),44,26,2
+20261127,partner-site.com,referral,(not set),3,1,0
+20261128,google,cpc,brand-search,15,9,0
+20261128,Google,cpc,competitor_search,10,6,0
+20261128,Google,cpc,remarketing-display,26,14,0
+20261128,google,cpc,Autumn-Offer-Search,15,10,0
+20261128,meta,paid_social,lead_form_prospecting,30,19,0
+20261128,facebook,paid_social,retargeting-website-visitors,14,9,1
+20261128,facebook,paid_social,WEBINAR_SIGNUP,15,9,2
+20261128,google,organic,(organic),49,29,1
+20261128,(direct),(none),(not set),52,31,0
+20261128,partner-site.com,referral,(not set),14,8,0
+20261129,Google,cpc,brand_search,13,7,1
+20261129,google,cpc,COMPETITOR_SEARCH,7,4,0
+20261129,google,cpc,REMARKETING_DISPLAY,26,14,0
+20261129,google,cpc,AUTUMN_OFFER_SEARCH,16,9,0
+20261129,meta,paid_social,lead-form-prospecting,21,11,2
+20261129,m.facebook.com,paid_social,retargeting_website_visitors,20,12,1
+20261129,facebook,paid_social,WEBINAR_SIGNUP,17,8,1
+20261129,google,organic,(organic),52,31,3
+20261129,(direct),(none),(not set),44,26,2
+20261129,partner-site.com,referral,(not set),6,3,0
+20261130,google,cpc,brand_search,20,12,0
+20261130,Google,cpc,Competitor-Search,11,5,1
+20261130,google,cpc,remarketing_display,29,15,0
+20261130,Google,cpc,autumn_offer_search,24,12,1
+20261130,meta,paid_social,LEAD_FORM_PROSPECTING,24,13,1
+20261130,facebook,paid_social,Retargeting-Website-Visitors,28,15,0
+20261130,facebook,paid_social,WEBINAR_SIGNUP,30,18,1
+20261130,google,organic,(organic),74,44,2
+20261130,(direct),(none),(not set),56,33,1
+20261130,partner-site.com,referral,(not set),16,9,0
+20261201,google,cpc,Brand-Search,26,15,1
+20261201,google,cpc,COMPETITOR_SEARCH,15,10,1
+20261201,Google,cpc,REMARKETING_DISPLAY,33,18,0
+(not set),Google,cpc,Autumn-Offer-Search,27,14,2
+20261201,fb,paid_social,lead-form-prospecting,32,18,3
+20261201,Facebook,paid_social,retargeting_website_visitors,23,14,1
+20261201,google,organic,(organic),66,39,4
+20261201,(direct),(none),(not set),53,31,1
+20261201,newsletter,email,monthly-newsletter,25,15,0
+20261201,partner-site.com,referral,(not set),11,6,0
+20261202,google,cpc,brand-search,20,11,1
+20261202,Google,cpc,Competitor-Search,13,8,0
+20261202,Google,cpc,remarketing_display,44,22,1
+20261202,Google,cpc,autumn_offer_search,20,13,1
+20261202,fb,paid_social,lead-form-prospecting,27,17,1
+20261202,facebook,paid_social,Retargeting-Website-Visitors,22,13,0
+20261202,google,organic,(organic),31,18,1
+20261202,(direct),(none),(not set),46,27,0
+20261202,partner-site.com,referral,(not set),12,7,0
+20261203,Google,cpc,brand_search,24,14,1
+20261203,google,cpc,competitor_search,9,6,0
+20261203,Google,cpc,Remarketing-Display,37,25,0
+20261203,Google,cpc,AUTUMN_OFFER_SEARCH,20,10,0
+20261203,Facebook,paid_social,Lead-Form-Prospecting,33,22,0
+20261203,meta,paid_social,retargeting_website_visitors,20,13,0
+20261203,google,organic,(organic),35,21,1
+20261203,(direct),(none),(not set),35,21,1
+20261203,partner-site.com,referral,(not set),13,7,0
+20261204,google,cpc,Brand-Search,21,13,0
+20261204,google,cpc,competitor_search,12,6,0
+20261204,google,cpc,remarketing-display,38,24,1
+20261204,google,cpc,AUTUMN_OFFER_SEARCH,15,10,1
+20261204,Facebook,paid_social,LEAD_FORM_PROSPECTING,32,19,0
+20261204,meta,paid_social,retargeting_website_visitors,17,9,0
+20261204,google,organic,(organic),52,31,0
+20261204,(direct),(none),(not set),47,28,1
+20261204,partner-site.com,referral,(not set),10,6,1
+20261205,Google,cpc,brand-search,18,11,1
+20261205,Google,cpc,competitor_search,8,4,0
+20261205,google,cpc,remarketing-display,23,12,1
+20261205,Google,cpc,autumn_offer_search,14,8,0
+20261205,fb,paid_social,LEAD_FORM_PROSPECTING,15,8,0
+20261205,Facebook,paid_social,Retargeting-Website-Visitors,15,8,0
+20261205,google,organic,(organic),44,26,1
+20261205,(direct),(none),(not set),34,20,1
+20261205,partner-site.com,referral,(not set),13,7,0
+20261206,google,cpc,brand_search,14,7,1
+20261206,Google,cpc,competitor_search,6,3,0
+20261206,google,cpc,REMARKETING_DISPLAY,28,15,1
+20261206,google,cpc,AUTUMN_OFFER_SEARCH,12,7,2
+20261206,fb,paid_social,lead-form-prospecting,19,12,2
+20261206,meta,paid_social,Retargeting-Website-Visitors,19,9,0
+20261206,google,organic,(organic),68,40,3
+20261206,(direct),(none),(not set),46,27,0
+20261206,partner-site.com,referral,(not set),17,10,0
+20261207,Google,cpc,BRAND_SEARCH,21,10,1
+20261207,google,cpc,COMPETITOR_SEARCH,14,7,1
+20261207,google,cpc,Remarketing-Display,32,18,0
+20261207,google,cpc,autumn_offer_search,17,10,1
+20261207,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,34,18,0
+20261207,m.facebook.com,paid_social,RETARGETING_WEBSITE_VISITORS,20,13,0
+20261207,google,organic,(organic),73,43,2
+20261207,(direct),(none),(not set),53,31,1
+20261207,partner-site.com,referral,(not set),11,6,0
+20261208,Google,cpc,brand-search,19,10,1
+20261208,google,cpc,COMPETITOR_SEARCH,12,7,0
+20261208,google,cpc,remarketing-display,28,17,0
+20261208,google,cpc,autumn-offer-search,23,11,1
+20261208,meta,paid_social,lead-form-prospecting,22,12,1
+20261208,meta,paid_social,Retargeting-Website-Visitors,27,17,1
+20261208,google,organic,(organic),40,24,1
+20261208,(direct),(none),(not set),45,27,0
+20261208,newsletter,email,monthly-newsletter,27,16,1
+20261208,partner-site.com,referral,(not set),15,9,1
+20261209,google,cpc,brand-search,26,15,0
+20261209,Google,cpc,competitor_search,13,8,0
+20261209,google,cpc,REMARKETING_DISPLAY,39,20,0
+20261209,google,cpc,autumn-offer-search,20,11,0
+20261209,facebook,paid_social,LEAD_FORM_PROSPECTING,22,15,1
+20261209,Facebook,paid_social,retargeting-website-visitors,28,16,1
+20261209,google,organic,(organic),60,36,5
+20261209,(direct),(none),(not set),33,19,0
+20261223,fb,paid_social,LEAD_FORM_PROSPECTING,25,15,1
+20261209,partner-site.com,referral,(not set),9,5,0
+20261210,google,cpc,brand_search,26,15,0
+20261210,Google,cpc,competitor-search,14,8,1
+20261210,Google,cpc,REMARKETING_DISPLAY,44,29,0
+20261210,google,cpc,AUTUMN_OFFER_SEARCH,20,13,0
+20261210,fb,paid_social,Lead-Form-Prospecting,30,16,1
+20261210,meta,paid_social,RETARGETING_WEBSITE_VISITORS,18,10,1
+20261210,google,organic,(organic),36,21,2
+20261210,(direct),(none),(not set),31,18,0
+20261210,partner-site.com,referral,(not set),11,6,0
+20261211,google,cpc,Brand-Search,26,16,3
+20261211,google,cpc,COMPETITOR_SEARCH,9,5,0
+20261211,google,cpc,remarketing_display,29,16,0
+20261211,google,cpc,AUTUMN_OFFER_SEARCH,23,14,2
+20261211,fb,paid_social,Lead-Form-Prospecting,32,17,2
+20261211,fb,paid_social,retargeting_website_visitors,29,19,0
+20261211,google,organic,(organic),73,43,0
+20261211,(direct),(none),(not set),27,16,1
+20261211,partner-site.com,referral,(not set),11,6,0
+20261212,Google,cpc,Brand-Search,17,9,0
+20261212,google,cpc,Competitor-Search,9,6,0
+20261212,google,cpc,remarketing-display,26,16,0
+20261212,google,cpc,autumn-offer-search,12,7,0
+20261212,Facebook,paid_social,Lead-Form-Prospecting,23,12,0
+20261212,meta,paid_social,retargeting_website_visitors,12,7,0
+20261212,google,organic,(organic),48,28,1
+20261212,(direct),(none),(not set),50,30,2
+20261212,partner-site.com,referral,(not set),13,7,1
+20261213,Google,cpc,Brand-Search,13,6,2
+20261213,Google,cpc,Competitor-Search,8,4,0
+20261213,Google,cpc,Remarketing-Display,23,11,0
+20261213,Google,cpc,Autumn-Offer-Search,15,10,0
+20261213,fb,paid_social,lead-form-prospecting,27,18,4
+20261213,meta,paid_social,Retargeting-Website-Visitors,12,6,0
+20261213,google,organic,(organic),57,34,1
+20261213,(direct),(none),(not set),38,22,1
+20261213,partner-site.com,referral,(not set),8,4,0
+20261214,google,cpc,BRAND_SEARCH,21,13,0
+20261214,google,cpc,Competitor-Search,10,6,0
+20261214,Google,cpc,remarketing-display,35,19,0
+20261214,google,cpc,AUTUMN_OFFER_SEARCH,19,13,0
+20261214,m.facebook.com,paid_social,Lead-Form-Prospecting,30,15,3
+20261214,m.facebook.com,paid_social,RETARGETING_WEBSITE_VISITORS,25,16,0
+20261214,google,organic,(organic),49,29,3
+20261214,(direct),(none),(not set),27,16,2
+20261214,partner-site.com,referral,(not set),16,9,1
+20261215,google,cpc,Brand-Search,21,14,0
+20261215,Google,cpc,competitor_search,10,6,0
+20261215,Google,cpc,remarketing_display,36,20,0
+20261215,google,cpc,autumn_offer_search,18,9,2
+20261215,m.facebook.com,paid_social,lead-form-prospecting,40,27,3
+20261215,Facebook,paid_social,Retargeting-Website-Visitors,19,11,0
+20261215,google,organic,(organic),55,33,2
+20261215,(direct),(none),(not set),46,27,1
+20261215,newsletter,email,monthly-newsletter,23,13,1
+20261215,partner-site.com,referral,(not set),10,6,0
+20261216,Google,cpc,Brand-Search,22,14,0
+20261216,Google,cpc,competitor-search,12,7,0
+20261216,Google,cpc,Remarketing-Display,42,26,1
+20261216,Google,cpc,autumn-offer-search,27,18,1
+20261216,m.facebook.com,paid_social,LEAD_FORM_PROSPECTING,29,17,2
+20261216,meta,paid_social,retargeting-website-visitors,22,14,2
+20261216,google,organic,(organic),58,34,3
+20261216,(direct),(none),(not set),32,19,0
+20261216,partner-site.com,referral,(not set),14,8,0
+20261217,google,cpc,brand_search,25,17,1
+20261217,google,cpc,Competitor-Search,10,5,0
+20261217,Google,cpc,REMARKETING_DISPLAY,34,17,0
+20261217,google,cpc,autumn-offer-search,22,13,1
+20261217,fb,paid_social,LEAD_FORM_PROSPECTING,25,14,1
+20261217,facebook,paid_social,Retargeting-Website-Visitors,25,16,0
+20261217,google,organic,(organic),65,39,0
+20261217,(direct),(none),(not set),25,15,2
+20261217,partner-site.com,referral,(not set),11,6,0
+20261218,google,cpc,Brand-Search,22,14,0
+20261218,google,cpc,Competitor-Search,11,6,0
+20261218,Google,cpc,remarketing-display,30,17,0
+20261218,google,cpc,Autumn-Offer-Search,16,9,0
+20261218,Facebook,paid_social,Lead-Form-Prospecting,26,16,1
+20261218,Facebook,paid_social,Retargeting-Website-Visitors,21,14,1
+20261218,google,organic,(organic),28,16,3
+20261218,(direct),(none),(not set),43,25,2
+20261218,partner-site.com,referral,(not set),14,8,0
+20261219,google,cpc,Brand-Search,13,7,1
+20261219,Google,cpc,Competitor-Search,8,5,1
+20261219,Google,cpc,Remarketing-Display,20,11,1
+20261219,google,cpc,autumn_offer_search,18,10,0
+20261219,facebook,paid_social,lead_form_prospecting,17,11,1
+20261219,Facebook,paid_social,Retargeting-Website-Visitors,13,8,0
+20261219,google,organic,(organic),46,27,1
+20261219,(direct),(none),(not set),16,9,2
+20261219,partner-site.com,referral,(not set),10,6,0
+20261220,google,cpc,brand-search,11,6,1
+20261220,Google,cpc,Competitor-Search,8,4,0
+20261220,Google,cpc,Remarketing-Display,22,13,0
+20261220,Google,cpc,autumn-offer-search,14,9,1
+20261220,meta,paid_social,Lead-Form-Prospecting,20,11,0
+20261220,facebook,paid_social,RETARGETING_WEBSITE_VISITORS,12,8,0
+20261220,google,organic,(organic),84,50,1
+20261220,(direct),(none),(not set),49,29,1
+20261220,partner-site.com,referral,(not set),10,6,0
+20261221,google,cpc,brand_search,22,14,0
+20261221,Google,cpc,COMPETITOR_SEARCH,13,8,0
+20261221,Google,cpc,remarketing_display,28,14,0
+20261221,Google,cpc,autumn-offer-search,25,16,1
+20261221,Facebook,paid_social,LEAD_FORM_PROSPECTING,27,18,2
+20261221,facebook,paid_social,Retargeting-Website-Visitors,20,12,0
+20261221,google,organic,(organic),46,27,3
+20261221,(direct),(none),(not set),39,23,1
+20261221,partner-site.com,referral,(not set),11,6,1
+20261222,Google,cpc,brand-search,20,12,2
+20261222,Google,cpc,competitor_search,14,7,0
+20261222,Google,cpc,REMARKETING_DISPLAY,35,22,0
+20261222,google,cpc,AUTUMN_OFFER_SEARCH,22,13,0
+20261222,Facebook,paid_social,LEAD_FORM_PROSPECTING,28,14,1
+20261222,meta,paid_social,retargeting-website-visitors,23,12,1
+20261222,google,organic,(organic),53,31,1
+20261222,(direct),(none),(not set),47,28,4
+20261222,newsletter,email,monthly-newsletter,24,14,2
+20261222,partner-site.com,referral,(not set),8,4,0
+20261223,Google,cpc,brand-search,17,11,1
+20261223,Google,cpc,competitor-search,9,5,0
+20261223,Google,cpc,Remarketing-Display,36,20,0
+20261223,google,cpc,autumn-offer-search,19,12,2
+20261223,fb,paid_social,LEAD_FORM_PROSPECTING,25,15,1
+20261223,m.facebook.com,paid_social,Retargeting-Website-Visitors,26,14,0
+20261223,google,organic,(organic),44,26,0
+20261223,(direct),(none),(not set),34,20,1
+20261223,partner-site.com,referral,(not set),13,7,0
+20261224,Google,cpc,Brand-Search,26,15,2
+20261224,Google,cpc,competitor_search,12,7,0
+20261224,google,cpc,Remarketing-Display,32,19,0
+20261224,google,cpc,AUTUMN_OFFER_SEARCH,21,12,0
+20261224,Facebook,paid_social,lead-form-prospecting,29,14,4
+20261224,meta,paid_social,Retargeting-Website-Visitors,23,14,1
+20261224,google,organic,(organic),78,46,2
+20261224,(direct),(none),(not set),41,24,1
+20261224,partner-site.com,referral,(not set),17,10,0
+20261225,Google,cpc,brand-search,29,14,1
+20261225,Google,cpc,competitor-search,13,8,0
+20261225,Google,cpc,remarketing-display,36,22,0
+20261225,google,cpc,Autumn-Offer-Search,27,17,0
+20261225,fb,paid_social,LEAD_FORM_PROSPECTING,37,21,3
+20261225,Facebook,paid_social,retargeting_website_visitors,27,18,3
+20261225,google,organic,(organic),61,36,3
+20261225,(direct),(none),(not set),38,22,1
+20261225,partner-site.com,referral,(not set),14,8,0
+20261226,google,cpc,brand-search,16,9,2
+20261226,Google,cpc,competitor_search,6,3,0
+20261226,Google,cpc,REMARKETING_DISPLAY,22,12,0
+20261226,google,cpc,Autumn-Offer-Search,13,7,0
+20261226,m.facebook.com,paid_social,lead-form-prospecting,21,11,1
+20261226,fb,paid_social,retargeting-website-visitors,19,11,0
+20261226,google,organic,(organic),44,26,1
+20261226,(direct),(none),(not set),53,31,1
+20261226,partner-site.com,referral,(not set),9,5,0
+20261227,google,cpc,Brand-Search,19,12,0
+20261227,Google,cpc,Competitor-Search,7,4,0
+20261227,Google,cpc,REMARKETING_DISPLAY,23,12,0
+20261227,Google,cpc,AUTUMN_OFFER_SEARCH,14,9,1
+20261227,meta,paid_social,Lead-Form-Prospecting,23,14,1
+20261227,m.facebook.com,paid_social,retargeting-website-visitors,12,6,0
+20261227,google,organic,(organic),54,32,0
+20261227,(direct),(none),(not set),38,22,2
+20261227,partner-site.com,referral,(not set),11,6,2

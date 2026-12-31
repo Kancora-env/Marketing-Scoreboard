@@ -1,0 +1,4 @@
+run 1 KPIs: {"spend": 87170.15, "leads": 3119, "paid_leads": 1749, "paid_cpl": 49.84, "paid_revenue": 157563.24, "paid_won": 124, "platform_conv": 2423.7}
+run 2 KPIs: {"spend": 87170.15, "leads": 3119, "paid_leads": 1749, "paid_cpl": 49.84, "paid_revenue": 157563.24, "paid_won": 124, "platform_conv": 2423.7}
+KPIs identical: True
+loaded tables identical: True

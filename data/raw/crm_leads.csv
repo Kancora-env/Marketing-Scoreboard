@@ -1,0 +1,3162 @@
+lead_id,created_date,source,campaign,status,deal_value,closed_date,email_hash
+L-100001,2026-01-01,google / cpc,Brand-Search,LOST,,,bdad3c2d6d
+L-100002,2026-01-01,google,COMPETITOR_SEARCH,Lost,,,a6b74d0fb1
+L-100003,2026-01-01,fb,LEAD_FORM_PROSPECTING,lost,,,f5371ecd7b
+L-100004,2026-01-01,seo,,SQL,,,9a580d7b71
+L-100005,2026-01-01,bing organic,,SQL,,,ce43b7a3a6
+L-100006,2026-01-01,(direct),,LOST,,,f91ff49b78
+L-100007,2026-01-01,Email,monthly-newsletter,WON,$778.00,2026-02-15,d44b0dbb41
+L-100008,01/02/2026,instagram,LEAD_FORM_PROSPECTING,SQL,,,d75304317f
+L-100009,2026-01-02,Organic Search,,Lost,,,4466b2bc5b
+L-100010,2026-01-02,direct,,Lost,,,e09132b63e
+L-100011,2026-01-02,(direct),,lost,,,50b7c93acf
+L-100012,2026-01-02,Email,monthly-newsletter,LOST,,,eae27a984d
+L-100013,2026-01-02,email campaign,monthly-newsletter,WON,591.66,2026-01-30,75a491f0b2
+L-100014,2026-01-02,Referral,,sql,,,8fbeb79919
+L-100015,2026-01-03,Meta,Lead-Form-Prospecting,won,1385.43,2026-01-22,e2ae849217
+L-100016,2026-01-03,facebook,lead_form_prospecting,LOST,,,c08976e334
+L-100017,01/03/2026,fb,lead_form_prospecting,sql,,,c4444ea7c8
+L-100018,2026-01-03,google organic,,Lost,,,b8f42d47cc
+L-100019,2026-01-03,seo,,Won,360.27,2026-02-17,b8e037e5ed
+L-100020,2026-01-03,direct,,lost,,,812dbc2134
+L-100021,2026-01-03,(direct),,LOST,,,1be9a1fa6f
+L-100022,2026-01-04,google,Brand-Search,LOST,,,9900257ad1
+L-100023,2026-01-05,google,brand-search,MQL,,,3a8dcdcd03
+L-100024,2026-01-05,adwords,BRAND_SEARCH,WON,1485.28,2026-01-26,3896a402f2
+L-100025,2026-01-05,google organic,,MQL,,,dcccf3a171
+L-100026,2026-01-05,bing organic,,won,922.6,2026-02-17,3f1bf90e27
+L-100027,2026-01-05,seo,,SQL,,,30310c0c00
+L-100028,2026-01-05,(direct),,lost,,,472ef91276
+L-100029,2026-01-05,email campaign,monthly-newsletter,lost,,,71134c6c92
+L-100030,2026-01-05,referral,,mql,,,0c19108be5
+L-100031,01/06/2026,GOOGLE,Brand-Search,sql,,,2a3c835dc0
+L-100032,2026-01-06,GOOGLE,Brand-Search,mql,,,7c680ac07a
+L-100033,2026-01-06,adwords,BRAND_SEARCH,MQL,,,367b3a4e3e
+L-100034,2026-01-06,Google Ads,Competitor-Search,lost,,,b26c4a37ea
+L-100035,2026-01-06,instagram,Lead-Form-Prospecting,Lost,,,807a0ecfea
+L-100036,2026-01-06,Organic Search,,won,981.55,2026-01-18,2fd9f195d0
+L-100037,01/06/2026,google organic,,Lost,,,98118a9d29
+L-100038,2026-01-06,(direct),,SQL,,,1e675dd5af
+L-100039,2026-01-06,Website,,lost,,,e3f10c718b
+L-100040,2026-01-06,Partner referral,,mql,,,95a8499b92
+L-100041,2026-01-07,GOOGLE,brand-search,LOST,,,6543ff5011
+L-100042,2026-01-07,facebook,LEAD_FORM_PROSPECTING,mql,,,8bd5704f32
+L-100043,2026-01-07,bing organic,,WON,1159.92,2026-02-06,22e0ccedc5
+L-100044,2026-01-07,google organic,,Lost,,,1d43b409ef
+L-100045,2026-01-07,Website,,Lost,,,4527cb6f2a
+L-100046,2026-01-07,direct,,MQL,,,9a48212ddb
+L-100047,2026-01-07,Email,monthly-newsletter,sql,,,a2afffcfd2
+L-100048,2026-01-07,Partner referral,,MQL,,,43da587e8a
+L-100049,2026-01-08,Google Ads,Brand-Search,MQL,,,46d450281c
+L-100050,01/08/2026,facebook,lead-form-prospecting,Lost,,,eee623a689
+L-100051,01/08/2026,google organic,,lost,,,dfe256a6dc
+L-100052,01/08/2026,google organic,,MQL,,,f96808593f
+L-100053,2026-01-08,bing organic,,mql,,,bf9ee3ac2a
+L-100054,2026-01-08,(direct),,Lost,,,29dd56cc94
+L-100055,2026-01-08,direct,,lost,,,ccf9e8a369
+L-100056,2026-01-08,email campaign,monthly-newsletter,MQL,,,2d0658663a
+L-100057,2026-01-09,GOOGLE,competitor_search,lost,,,d24e20fd1a
+L-100058,2026-01-09,google organic,,Lost,,,f8e08596db
+L-100059,2026-01-09,direct,,LOST,,,43fbc9f87a
+L-100060,2026-01-09,Email,monthly-newsletter,SQL,,,ba587ef344
+L-100061,2026-01-09,newsletter,monthly-newsletter,LOST,,,50c9535b63
+L-100062,2026-01-09,referral,,sql,,,9b6fb78271
+L-100063,2026-01-10,GOOGLE,brand-search,Lost,,,006fa17735
+L-100064,01/10/2026,google / cpc,COMPETITOR_SEARCH,LOST,,,4f81d2c7de
+L-100065,2026-01-10,instagram,Lead-Form-Prospecting,LOST,,,e7bf85bf0e
+L-100066,2026-01-10,facebook,LEAD_FORM_PROSPECTING,won,"$4,179.70",2026-01-28,9d2c8d0e44
+L-100067,2026-01-10,Organic Search,,MQL,,,77527eecfa
+L-100068,2026-01-10,seo,,Won,1094.3,2026-01-28,717118e364
+L-100069,2026-01-10,Email,monthly-newsletter,mql,,,2bbc67f831
+L-100070,2026-01-11,instagram,LEAD_FORM_PROSPECTING,lost,,,e2c521bf2d
+L-100071,2026-01-11,bing organic,,LOST,,,ea3fcb7546
+L-100072,2026-01-11,Website,,MQL,,,76cd29a36f
+L-100073,2026-01-12,Organic Search,,Lost,,,778ae8905b
+L-100074,2026-01-12,Organic Search,,lost,,,0f6a702e2f
+L-100075,2026-01-12,Organic Search,,Lost,,,d534f3193c
+L-100076,2026-01-13,(direct),,lost,,,d4f3821cfd
+L-100077,2026-01-14,google,brand_search,MQL,,,c10a4e5b70
+L-100078,2026-01-14,google,brand-search,MQL,,,f307f194f9
+L-100079,2026-01-14,adwords,Brand-Search,LOST,,,333f4df561
+L-100080,2026-01-14,GOOGLE,Brand-Search,Lost,,,05d6d7b3b8
+L-100081,2026-01-14,GOOGLE,COMPETITOR_SEARCH,Lost,,,2a5e6fea07
+L-100082,01/14/2026,Facebook Ads,lead-form-prospecting,LOST,,,32b70b3420
+L-100083,01/14/2026,facebook,Lead-Form-Prospecting,Won,874.14,2026-02-16,9713748146
+L-100084,2026-01-14,Organic Search,,SQL,,,99af2b99b4
+L-100085,2026-01-14,newsletter,monthly-newsletter,SQL,,,6d8861fe18
+L-100086,2026-01-15,Facebook Ads,LEAD_FORM_PROSPECTING,LOST,,,c03e6dd58b
+L-100087,2026-01-15,Facebook Ads,Lead-Form-Prospecting,LOST,,,9176f72255
+L-100088,2026-01-15,facebook,lead-form-prospecting,MQL,,,ab9c3eb2d5
+L-100089,2026-01-15,google organic,,SQL,,,5a364d7c87
+L-100090,2026-01-15,bing organic,,Lost,,,42cc3ebdde
+L-100091,2026-01-15,bing organic,,lost,,,4757207246
+L-100092,2026-01-15,Email,monthly-newsletter,lost,,,30f2b43abf
+L-100093,2026-01-15,Partner referral,,SQL,,,8e7d137018
+L-100094,2026-01-16,fb,lead-form-prospecting,Lost,,,b0c31edbbc
+L-100095,2026-01-16,instagram,lead_form_prospecting,SQL,,,312f65fafa
+L-100096,2026-01-16,bing organic,,Lost,,,98864e9a13
+L-100097,2026-01-16,seo,,lost,,,fb48729a4d
+L-100098,2026-01-16,seo,,sql,,,d519bc143e
+L-100099,2026-01-16,(direct),,LOST,,,4d2defe193
+L-100100,2026-01-16,newsletter,monthly-newsletter,MQL,,,0b4639447b
+L-100101,2026-01-16,Referral,,WON,$452.70,2026-03-06,f1b289f224
+L-100102,2026-01-17,google,brand_search,won,$768.50,2026-02-03,7a782a65e0
+L-100103,2026-01-17,google / cpc,brand_search,mql,,,5770c2903f
+L-100104,2026-01-17,Meta,lead_form_prospecting,lost,,,9eca6dfda1
+L-100105,2026-01-17,Email,monthly-newsletter,Lost,,,f59c10c572
+L-100106,2026-01-17,email campaign,monthly-newsletter,Lost,,,19bd767e35
+L-100107,2026-01-17,referral,,LOST,,,433605bf54
+L-100108,2026-01-18,Google Ads,Brand-Search,MQL,,,b0735435ea
+L-100109,2026-01-18,facebook,LEAD_FORM_PROSPECTING,lost,,,bf9854ce4e
+L-100110,2026-01-18,Facebook Ads,Lead-Form-Prospecting,SQL,,,91d3016989
+L-100111,2026-01-18,seo,,LOST,,,f1670acc5c
+L-100112,2026-01-18,Organic Search,,lost,,,8045b1ed25
+L-100113,2026-01-18,Website,,sql,,,0a9918ee46
+L-100114,2026-01-19,google,Brand-Search,LOST,,,acc3c75611
+L-100115,2026-01-19,bing organic,,Lost,,,1d52c21221
+L-100116,2026-01-19,Organic Search,,lost,,,c5f85e06a1
+L-100117,2026-01-19,direct,,LOST,,,00fcf56188
+L-100118,2026-01-20,google,Brand-Search,LOST,,,218c99a894
+L-100119,01/20/2026,Meta,lead_form_prospecting,WON,843.39,2026-02-05,824ab7706e
+L-100120,2026-01-20,fb,lead-form-prospecting,LOST,,,45b495db4e
+L-100121,2026-01-20,instagram,lead-form-prospecting,lost,,,d56a5d932b
+L-100122,2026-01-20,seo,,mql,,,eb30cbd755
+L-100123,2026-01-20,bing organic,,MQL,,,829970cf60
+L-100124,2026-01-20,google organic,,MQL,,,e1bf0d073d
+L-100125,2026-01-20,seo,,LOST,,,dd22f235f2
+L-100126,2026-01-20,direct,,lost,,,6adabac50d
+L-100127,01/20/2026,newsletter,monthly-newsletter,SQL,,,d244656d6b
+L-100128,2026-01-20,email campaign,monthly-newsletter,sql,,,4800a81de9
+L-100129,2026-01-21,GOOGLE,brand-search,MQL,,,8d551ac8ea
+L-100130,01/21/2026,Google Ads,Competitor-Search,lost,,,be517400f8
+L-100131,2026-01-21,Referral,,Lost,,,132784378f
+L-100132,2026-01-22,google,summer-sale-test,mql,,,54da0d4a5f
+L-100133,2026-01-22,google / cpc,brand_search,Lost,,,acda330aa1
+L-100134,2026-01-22,facebook,lead_form_prospecting,Lost,,,4cb1aa0f6a
+L-100135,2026-01-22,facebook,lead-form-prospecting,lost,,,07e746ccb9
+L-100136,2026-01-22,Meta,lead_form_prospecting,Lost,,,530bc61066
+L-100137,2026-01-22,(direct),,MQL,,,9c14374509
+L-100138,2026-01-22,email campaign,monthly-newsletter,Lost,,,7f3da70577
+L-100139,2026-01-22,Email,monthly-newsletter,WON,1658.06,2026-03-13,95e9af299d
+L-100140,2026-01-23,Google Ads,BRAND_SEARCH,mql,,,77cdfc6ee0
+L-100141,01/23/2026,google,Brand-Search,LOST,,,49e6b5a92c
+L-100142,2026-01-23,instagram,Lead-Form-Prospecting,lost,,,fa059dd55d
+L-100143,01/23/2026,fb,Lead-Form-Prospecting,LOST,,,a8d47d577b
+L-100144,01/23/2026,instagram,Lead-Form-Prospecting,Lost,,,466553867d
+L-100145,2026-01-23,seo,,Lost,,,5acd4b69a9
+L-100146,2026-01-23,bing organic,,lost,,,a23810ae66
+L-100147,2026-01-23,Website,,lost,,,b8c16d83ed
+L-100148,2026-01-23,Email,monthly-newsletter,mql,,,a02303f6c6
+L-100149,2026-01-24,google / cpc,brand_search,SQL,,,bb5d678bb1
+L-100150,2026-01-24,fb,lead_form_prospecting,Lost,,,241346d1a9
+L-100151,2026-01-24,(direct),,lost,,,5e746cdb77
+L-100152,2026-01-24,direct,,Lost,,,bfac3e7b0d
+L-100153,2026-01-24,seo,,MQL,,,f59c10c572
+L-100154,2026-01-25,Facebook Ads,lead-form-prospecting,LOST,,,b2be3e6e57
+L-100155,2026-01-25,seo,,Lost,,,f3f065c817
+L-100156,2026-01-25,google organic,,lost,,,08479d0cda
+L-100157,2026-01-25,(direct),,sql,,,f371d79665
+L-100158,2026-01-25,Email,monthly-newsletter,lost,,,affb1e143b
+L-100159,2026-01-25,Referral,,Lost,,,8b5e09a9ee
+L-100160,2026-01-26,fb,lead_form_prospecting,SQL,,,00989240ac
+L-100161,2026-01-26,fb,Lead-Form-Prospecting,lost,,,db46fb7bf3
+L-100162,01/26/2026,Organic Search,,SQL,,,ca5bb5c40c
+L-100163,2026-01-26,google organic,,SQL,,,3cc9d6a63b
+L-100164,2026-01-26,(direct),,sql,,,0d43ef2016
+L-100165,2026-01-26,Email,monthly-newsletter,lost,,,be1d181ee9
+L-100166,2026-01-26,referral,,WON,1308.87,2026-03-04,79104556e5
+L-100167,2026-01-27,google / cpc,brand-search,lost,,,0b9d77a45e
+L-100168,2026-01-27,Google Ads,Brand-Search,SQL,,,c8ba2c98ce
+L-100169,01/27/2026,adwords,competitor-search,SQL,,,12718d4d05
+L-100170,2026-01-27,fb,lead_form_prospecting,sql,,,98fe9fecaa
+L-100171,2026-01-27,Meta,lead-form-prospecting,lost,,,4b87d292a6
+L-100172,2026-01-27,instagram,LEAD_FORM_PROSPECTING,LOST,,,817426b193
+L-100173,2026-01-27,bing organic,,MQL,,,6e370bc063
+L-100174,2026-01-27,Organic Search,,SQL,,,e373991a47
+L-100175,2026-01-27,direct,,sql,,,6674188109
+L-100176,01/28/2026,adwords,brand-search,Lost,,,6e17dded81
+L-100177,2026-01-28,Google Ads,brand-search,won,2543.89,2026-03-13,be18b87245
+L-100178,2026-01-28,google / cpc,brand_search,Won,"$1,424.61",2026-02-28,5fbd21bc11
+L-100179,2026-01-28,adwords,competitor-search,Lost,,,b8ea74bb18
+L-100180,2026-01-28,Facebook Ads,Lead-Form-Prospecting,lost,,,1d5e187b24
+L-100181,2026-01-28,Facebook Ads,lead-form-prospecting,Lost,,,47c33a1f6c
+L-100182,2026-01-28,Meta,LEAD_FORM_PROSPECTING,SQL,,,3992f837d4
+L-100183,01/28/2026,google organic,,Lost,,,44b18753e6
+L-100184,2026-01-28,google organic,,WON,$576.65,2026-03-17,2e076979d6
+L-100185,2026-01-28,seo,,SQL,,,b345f50c52
+L-100186,2026-01-28,Email,monthly-newsletter,WON,1864.81,2026-02-17,9024ac2130
+L-100187,2026-01-29,instagram,LEAD_FORM_PROSPECTING,SQL,,,1c6e0ed1e8
+L-100188,2026-01-29,Organic Search,,WON,$905.82,2026-03-08,653873e57f
+L-100189,2026-01-29,direct,,sql,,,4d345512f7
+L-100190,2026-01-29,Referral,,won,1088.65,2026-03-02,011eb74b56
+L-100191,2026-01-30,facebook,Lead-Form-Prospecting,won,,2026-02-09,b0d4ffa666
+L-100192,01/30/2026,newsletter,monthly-newsletter,lost,,,3856ea57b3
+L-100193,2026-01-31,Google Ads,brand-search,LOST,,,f5ba35844e
+L-100194,2026-01-31,Referral,,WON,"$1,254.24",2026-03-01,0e09a0a0f6
+L-100195,02/01/2026,Google Ads,brand_search,Lost,,,8198159d6c
+L-100196,2026-02-01,GOOGLE,competitor-search,SQL,,,70fdb1429e
+L-100197,2026-02-01,fb,lead-form-prospecting,lost,,,a1ca0ac6ac
+L-100198,2026-02-01,facebook,Spring-Promo-Lookalike,lost,,,14555736f8
+L-100199,2026-02-01,Facebook Ads,spring_promo_lookalike,MQL,,,a9952e6abb
+L-100200,2026-02-01,bing organic,,lost,,,e9af77520e
+L-100201,2026-02-01,seo,,lost,,,1786c1b6cb
+L-100202,2026-02-01,Organic Search,,lost,,,aba561e1e9
+L-100203,2026-02-01,Referral,,WON,581.72,2026-03-09,5736d55494
+L-100204,2026-02-02,Google Ads,Brand-Search,LOST,,,c9d82c7565
+L-100205,02/02/2026,fb,Spring-Promo-Lookalike,Lost,,,239acb394a
+L-100206,2026-02-02,facebook,SPRING_PROMO_LOOKALIKE,SQL,,,40df7d0dd7
+L-100207,2026-02-02,instagram,retargeting_website_visitors,Lost,,,83e7c225da
+L-100208,2026-02-02,Organic Search,,MQL,,,e2737d1fb6
+L-100209,2026-02-02,(direct),,SQL,,,650da23e5c
+L-100210,2026-02-02,newsletter,monthly-newsletter,SQL,,,14fe9936a3
+L-100211,2026-02-03,Google Ads,BRAND_SEARCH,SQL,,,ea4970ed9a
+L-100212,2026-02-03,GOOGLE,BRAND_SEARCH,MQL,,,78d46b415d
+L-100213,2026-02-03,Meta,Lead-Form-Prospecting,Lost,,,3d5a5226e6
+L-100214,2026-02-03,facebook,spring_promo_lookalike,Lost,,,78df92a621
+L-100215,2026-02-03,fb,Retargeting-Website-Visitors,sql,,,1aa0d572c8
+L-100216,2026-02-03,bing organic,,MQL,,,afc775e395
+L-100217,2026-02-03,seo,,MQL,,,fb76f186ab
+L-100218,2026-02-03,Email,monthly-newsletter,WON,832.04,2026-02-27,f1c6b469ef
+L-100219,2026-02-04,GOOGLE,brand-search,lost,,,d0fd372539
+L-100220,2026-02-04,google,Brand-Search,MQL,,,798b040f49
+L-100221,2026-02-04,GOOGLE,competitor-search,lost,,,15cd180a82
+L-100222,2026-02-04,facebook,Lead-Form-Prospecting,sql,,,4ba9320094
+L-100223,02/04/2026,bing organic,,LOST,,,f36202bee6
+L-100224,2026-02-04,bing organic,,SQL,,,089136f1f8
+L-100225,02/04/2026,Email,monthly-newsletter,MQL,,,13c359810a
+L-100226,2026-02-05,google,Brand-Search,MQL,,,061d0af7f7
+L-100227,2026-02-05,fb,Lead-Form-Prospecting,MQL,,,cb2c913a7c
+L-100228,2026-02-05,seo,,LOST,,,7773318749
+L-100229,02/06/2026,GOOGLE,brand_search,WON,"$1,301.56",2026-02-27,4d272c0588
+L-100230,2026-02-06,GOOGLE,Brand-Search,lost,,,292a26f770
+L-100231,2026-02-06,GOOGLE,spring_promo_search,sql,,,8df4d375c1
+L-100232,02/06/2026,fb,spring-promo-lookalike,SQL,,,744c24a053
+L-100233,02/06/2026,Meta,spring-promo-lookalike,lost,,,b012ae5c22
+L-100234,2026-02-06,google organic,,sql,,,1f776abf09
+L-100235,2026-02-06,Website,,LOST,,,0c18c8a616
+L-100236,2026-02-06,Referral,,Won,$516.36,2026-02-20,6b9d896047
+L-100237,2026-02-07,adwords,Brand-Search,SQL,,,30500e15c0
+L-100238,2026-02-07,GOOGLE,BRAND_SEARCH,lost,,,28c35bec2c
+L-100239,2026-02-07,GOOGLE,Spring-Promo-Search,mql,,,0c0c74dc0f
+L-100240,2026-02-07,google,Competitor-Search,mql,,,67c38c1dec
+L-100241,2026-02-07,Podcast ad,,LOST,,,9ffd350c5f
+L-100242,2026-02-07,seo,,MQL,,,d7bd44089d
+L-100243,2026-02-07,bing organic,,lost,,,974c9a9f24
+L-100244,2026-02-07,Website,,LOST,,,7d88476c56
+L-100245,02/07/2026,direct,,SQL,,,90b56ff8ce
+L-100246,2026-02-07,email campaign,monthly-newsletter,mql,,,545e4cb287
+L-100247,02/07/2026,email campaign,monthly-newsletter,Lost,,,1cac7e937c
+L-100248,2026-02-07,Partner referral,,SQL,,,e6cbf81f86
+L-100249,2026-02-07,Email,monthly-newsletter,Lost,,,bfac3e7b0d
+L-100250,2026-02-08,google,SPRING_PROMO_SEARCH,mql,,,d225d4a0fc
+L-100251,2026-02-08,Facebook Ads,LEAD_FORM_PROSPECTING,sql,,,2cf4e95734
+L-100252,2026-02-08,Meta,spring-promo-lookalike,lost,,,3ff5141058
+L-100253,2026-02-08,facebook,retargeting-website-visitors,LOST,,,517d2f4e58
+L-100254,2026-02-08,newsletter,monthly-newsletter,lost,,,490ac4de85
+L-100255,2026-02-09,google / cpc,BRAND_SEARCH,Lost,,,3336c7d6fa
+L-100256,2026-02-09,Facebook Ads,lead-form-prospecting,lost,,,3b92fa675f
+L-100257,2026-02-09,fb,lead-form-prospecting,MQL,,,bd88ffbd40
+L-100258,2026-02-09,Facebook Ads,Spring-Promo-Lookalike,SQL,,,7ec9b7c9bc
+L-100259,2026-02-09,instagram,retargeting_website_visitors,LOST,,,e37e710b55
+L-100260,2026-02-09,bing organic,,SQL,,,2954a7b69b
+L-100261,02/09/2026,email campaign,monthly-newsletter,Lost,,,ca564cfbd2
+L-100262,2026-02-10,google,spring_promo_search,LOST,,,723c4b1eec
+L-100263,2026-02-10,Meta,SPRING_PROMO_LOOKALIKE,MQL,,,98c1369c65
+L-100264,2026-02-10,instagram,retargeting_website_visitors,mql,,,81e723ada3
+L-100265,2026-02-10,(direct),,LOST,,,82e61d9cde
+L-100266,2026-02-10,Referral,,lost,,,0e905c7bdd
+L-100267,2026-02-11,google,BRAND_SEARCH,SQL,,,be00c59f30
+L-100268,2026-02-11,GOOGLE,Brand-Search,Won,626.15,2026-03-16,9437c86152
+L-100269,2026-02-11,adwords,spring_promo_search,lost,,,0878d9a88a
+L-100270,2026-02-11,fb,lead_form_prospecting,LOST,,,fe2db0728d
+L-100271,02/11/2026,Meta,lead_form_prospecting,lost,,,648989c5ab
+L-100272,02/11/2026,instagram,Lead-Form-Prospecting,Lost,,,2087623997
+L-100273,2026-02-11,Meta,Retargeting-Website-Visitors,sql,,,c49d6b9b62
+L-100274,2026-02-11,google organic,,lost,,,dfb40a9181
+L-100275,2026-02-11,google organic,,LOST,,,3e0c760d28
+L-100276,02/11/2026,seo,,SQL,,,0bbd9419aa
+L-100277,2026-02-11,newsletter,monthly-newsletter,Won,1854.09,2026-03-31,230e731dd7
+L-100278,02/11/2026,Referral,,SQL,,,fe80ff5173
+L-100279,2026-02-11,Referral,,mql,,,3b4a0d2b73
+L-100280,2026-02-12,Facebook Ads,lead_form_prospecting,WON,492.12,2026-03-25,ea7688d11f
+L-100281,2026-02-12,Meta,Lead-Form-Prospecting,lost,,,8f0ec0713d
+L-100282,2026-02-12,facebook,retargeting-website-visitors,Lost,,,8fabe42e7d
+L-100283,2026-02-12,(direct),,lost,,,1ebdd151b0
+L-100284,2026-02-12,referral,,MQL,,,34b42a2d93
+L-100285,02/13/2026,google,BRAND_SEARCH,mql,,,5ba6129a1c
+L-100286,2026-02-13,adwords,spring_promo_search,LOST,,,5e340029c3
+L-100287,2026-02-13,google,spring_promo_search,LOST,,,69501ba851
+L-100288,2026-02-13,Meta,LEAD_FORM_PROSPECTING,lost,,,a4b93b17fb
+L-100289,2026-02-13,Meta,lead_form_prospecting,LOST,,,7dbd5609c4
+L-100290,2026-02-13,fb,Spring-Promo-Lookalike,WON,2807.35,2026-03-22,d8d6cd3155
+L-100291,2026-02-13,fb,Spring-Promo-Lookalike,lost,,,f113075157
+L-100292,2026-02-13,google organic,,lost,,,047ce40679
+L-100293,2026-02-13,Website,,SQL,,,040308aa5e
+L-100294,2026-02-13,direct,,LOST,,,b88787ea21
+L-100295,2026-02-13,referral,,LOST,,,800463750e
+L-100296,2026-02-13,Partner referral,,Lost,,,b2d02b1243
+L-100297,2026-02-14,Facebook Ads,LEAD_FORM_PROSPECTING,SQL,,,dee6b9d31a
+L-100298,2026-02-14,fb,LEAD_FORM_PROSPECTING,MQL,,,e3b139c476
+L-100299,2026-02-14,facebook,RETARGETING_WEBSITE_VISITORS,LOST,,,913d8f95f4
+L-100300,2026-02-14,google organic,,Lost,,,fdca5e151b
+L-100301,2026-02-14,bing organic,,MQL,,,b9b076a7dc
+L-100302,2026-02-14,Website,,lost,,,0d588a3f87
+L-100303,2026-02-14,newsletter,monthly-newsletter,mql,,,571375ee90
+L-100304,2026-02-14,bing organic,,lost,,,817426b193
+L-100305,2026-02-15,facebook,spring-promo-lookalike,LOST,,,6369ef74e3
+L-100306,2026-02-15,Organic Search,,LOST,,,f1406f64d6
+L-100307,2026-02-15,direct,,LOST,,,9d9803b22e
+L-100308,02/15/2026,newsletter,monthly-newsletter,MQL,,,014dfe1117
+L-100309,2026-02-15,Referral,,Won,1396.04,2026-03-16,65f2e61828
+L-100310,2026-02-16,Google Ads,brand_search,mql,,,d2d0c30018
+L-100311,2026-02-16,google,brand_search,sql,,,a6dc08bf29
+L-100312,2026-02-16,google,brand-search,mql,,,98f966d59f
+L-100313,02/16/2026,Facebook Ads,Lead-Form-Prospecting,MQL,,,cbcbb02a8b
+L-100314,2026-02-16,Meta,retargeting-website-visitors,SQL,,,e5b39e4df2
+L-100315,2026-02-16,Facebook Ads,retargeting-website-visitors,sql,,,89cff2b1c4
+L-100316,2026-02-16,instagram,retargeting_website_visitors,LOST,,,a398049562
+L-100317,2026-02-16,google organic,,mql,,,9ca5a1c825
+L-100318,2026-02-16,google organic,,Lost,,,900b570720
+L-100319,2026-02-16,(direct),,mql,,,f7664d5922
+L-100320,2026-02-17,fb,lead-form-prospecting,LOST,,,1ba5e15b55
+L-100321,2026-02-17,Meta,lead-form-prospecting,lost,,,ccad5900dd
+L-100322,2026-02-17,fb,Lead-Form-Prospecting,LOST,,,ee2a131c1f
+L-100323,2026-02-17,(direct),,MQL,,,dcabb316a7
+L-100324,2026-02-18,GOOGLE,spring_promo_search,sql,,,82243012da
+L-100325,2026-02-18,fb,lead-form-prospecting,sql,,,d031f3f0c0
+L-100326,2026-02-18,Meta,lead_form_prospecting,sql,,,f6624a2a50
+L-100327,2026-02-18,instagram,Spring-Promo-Lookalike,MQL,,,084ac66780
+L-100328,2026-02-18,Facebook Ads,spring_promo_lookalike,lost,,,39465cc2cb
+L-100329,2026-02-18,Meta,spring_promo_lookalike,WON,668.55,2026-04-04,4989a0b7eb
+L-100330,02/18/2026,instagram,RETARGETING_WEBSITE_VISITORS,Won,468.13,2026-03-07,8a5deaa737
+L-100331,2026-02-18,google organic,,Lost,,,3fc0582da5
+L-100332,2026-02-18,bing organic,,mql,,,df4c36a70c
+L-100333,2026-02-18,bing organic,,Lost,,,08ffd2f491
+L-100334,2026-02-18,bing organic,,MQL,,,437321a8b2
+L-100335,2026-02-18,Partner referral,,MQL,,,cfc68fcba5
+L-100336,2026-02-19,adwords,BRAND_SEARCH,lost,,,6da1fd4187
+L-100337,2026-02-19,adwords,brand-search,Lost,,,9d2a7dc57c
+L-100338,2026-02-19,google / cpc,brand_search,SQL,,,c823a4e70e
+L-100339,2026-02-19,Google Ads,competitor-search,mql,,,b3207bbe21
+L-100340,2026-02-19,Facebook Ads,LEAD_FORM_PROSPECTING,lost,,,606a0aa7d5
+L-100341,2026-02-19,Meta,spring_promo_lookalike,LOST,,,9453c93ae7
+L-100342,2026-02-19,instagram,Retargeting-Website-Visitors,lost,,,447ea5a387
+L-100343,2026-02-19,fb,Retargeting-Website-Visitors,LOST,,,d452a74a41
+L-100344,2026-02-19,seo,,LOST,,,e457ff51d9
+L-100345,2026-02-19,(direct),,WON,"$1,436.39",2026-03-29,a0197dbae1
+L-100346,2026-02-19,Partner referral,,Lost,,,7470f81dba
+L-100347,2026-02-20,Google Ads,Brand-Search,lost,,,4da6663769
+L-100348,2026-02-20,Facebook Ads,spring_promo_lookalike,lost,,,11249204c7
+L-100349,2026-02-20,instagram,SPRING_PROMO_LOOKALIKE,SQL,,,9087cf63fd
+L-100350,2026-02-20,facebook,SPRING_PROMO_LOOKALIKE,Lost,,,9c022b6683
+L-100351,2026-02-20,instagram,retargeting-website-visitors,Lost,,,37dc268108
+L-100352,2026-02-20,instagram,RETARGETING_WEBSITE_VISITORS,mql,,,e516312fc6
+L-100353,2026-02-20,bing organic,,won,654.96,2026-03-27,15a505da9c
+L-100354,2026-02-20,Organic Search,,lost,,,8d3f87dfc2
+L-100355,2026-02-20,Partner referral,,SQL,,,d906ddf6ca
+L-100356,2026-02-20,Referral,,WON,4558.1,2026-03-26,a8d8d994b8
+L-100357,02/21/2026,GOOGLE,springpromo-search,sql,,,2151045a16
+L-100358,2026-02-21,fb,lead-form-prospecting,LOST,,,b36c6f6d2e
+L-100359,2026-02-21,Facebook Ads,Retargeting-Website-Visitors,lost,,,9b9cbf7b8c
+L-100360,02/21/2026,seo,,Lost,,,2902e7df89
+L-100361,2026-02-21,direct,,lost,,,c88468b74d
+L-100362,2026-02-22,google / cpc,brand_search,lost,,,456de8370a
+L-100363,2026-02-22,google,brand_search,WON,921.14,2026-03-22,10861b4f5b
+L-100364,2026-02-22,Meta,lead-form-prospecting,lost,,,5f92502e59
+L-100365,2026-02-22,Meta,Spring-Promo-Lookalike,LOST,,,534f89e3b2
+L-100366,2026-02-22,bing organic,,mql,,,68eeb19ad2
+L-101383,2026-06-18,seo,,lost,,,b4f8b03457
+L-100367,2026-02-22,google organic,,sql,,,3b061efb95
+L-100368,2026-02-22,newsletter,monthly-newsletter,mql,,,0055c3b2db
+L-100369,2026-02-23,adwords,SPRING_PROMO_SEARCH,lost,,,b369be173a
+L-100370,02/23/2026,Google Ads,Competitor-Search,LOST,,,6f0ff1c51f
+L-100371,2026-02-23,Facebook Ads,Lead-Form-Prospecting,LOST,,,133bcdf203
+L-100372,2026-02-23,Facebook Ads,spring-promo-lookalike,Lost,,,c5f6f24d1c
+L-100373,2026-02-23,Meta,spring-promo-lookalike,lost,,,733527a5c8
+L-100374,2026-02-23,facebook,retargeting-website-visitors,MQL,,,1725f88c74
+L-100375,2026-02-23,seo,,MQL,,,d1429a4a7c
+L-100376,2026-02-23,google organic,,LOST,,,2cfd9cfbb0
+L-100377,2026-02-23,seo,,sql,,,f307f4fee5
+L-100378,2026-02-23,google organic,,Lost,,,da67863fb3
+L-100379,2026-02-23,direct,,MQL,,,183ff6579e
+L-100380,2026-02-23,Email,monthly-newsletter,won,"$3,908.94",2026-03-17,1f23c97a1e
+L-100381,2026-02-23,Referral,,lost,,,38fb8986c8
+L-100382,2026-02-23,Partner referral,,Won,1677.19,2026-04-07,3221768dd7
+L-100383,2026-02-24,instagram,LEAD_FORM_PROSPECTING,mql,,,9d9e825aae
+L-100384,2026-02-24,facebook,lead_form_prospecting,MQL,,,a53eebc04a
+L-100385,2026-02-24,google organic,,LOST,,,47c74e48ff
+L-100386,2026-02-24,bing organic,,lost,,,cf0effd5bd
+L-100387,2026-02-24,Website,,won,441.03,2026-03-04,95c44fc4b8
+L-100388,2026-02-24,(direct),,lost,,,3bffe62994
+L-100389,2026-02-24,newsletter,monthly-newsletter,LOST,,,3da8284442
+L-100390,2026-02-25,google / cpc,brand-search,LOST,,,63cc21cbdb
+L-100391,2026-02-25,adwords,brand_search,won,2163.57,2026-03-10,ef5ad479ef
+L-100392,2026-02-25,adwords,springpromo-search,MQL,,,b3b4157cea
+L-100393,2026-02-25,adwords,springpromo-search,Won,1217.17,2026-03-04,f25a07d758
+L-100394,2026-02-25,adwords,springpromo-search,lost,,,9091519998
+L-100395,2026-02-25,GOOGLE,competitor-search,sql,,,ea54ec84ce
+L-100396,2026-02-25,Facebook Ads,lead-form-prospecting,SQL,,,b4962c04dd
+L-100397,2026-02-25,Facebook Ads,lead_form_prospecting,LOST,,,24eacf33a9
+L-100398,2026-02-25,Meta,SPRING_PROMO_LOOKALIKE,WON,1022.56,2026-03-07,bb28522ca2
+L-100399,2026-02-25,Meta,Retargeting-Website-Visitors,SQL,,,aa392612e9
+L-100400,2026-02-25,google organic,,MQL,,,b3f2e3c6f0
+L-100401,2026-02-25,Organic Search,,lost,,,92f2dde1f5
+L-100402,02/25/2026,google organic,,sql,,,d9643ffdae
+L-100403,02/25/2026,Website,,LOST,,,2e084a3c4b
+L-100404,2026-02-25,(direct),,MQL,,,519a3624d6
+L-100405,2026-02-25,Website,,sql,,,cfebc92914
+L-100406,2026-02-25,newsletter,monthly-newsletter,Won,3770.01,2026-03-09,1a90c7e6ac
+L-100407,2026-02-26,adwords,brand_search,Lost,,,a22afaab7b
+L-100408,2026-02-26,adwords,SPRING_PROMO_SEARCH,MQL,,,7062ccc604
+L-100409,2026-02-26,Facebook Ads,lead_form_prospecting,SQL,,,60e34f76b4
+L-100410,2026-02-26,fb,LEAD_FORM_PROSPECTING,lost,,,bb29310971
+L-100411,2026-02-26,instagram,spring-promo-lookalike,lost,,,9b2a3d418d
+L-100412,2026-02-26,google organic,,LOST,,,7dd700b461
+L-100413,02/26/2026,direct,,LOST,,,166d779595
+L-100414,2026-02-26,Email,monthly-newsletter,WON,606.04,2026-03-15,7a99a7b99b
+L-100415,2026-02-26,email campaign,monthly-newsletter,Lost,,,18331de35c
+L-100416,2026-02-26,Referral,,SQL,,,fa4ab427e3
+L-100417,2026-02-27,adwords,spring-promo-search,LOST,,,43770e09db
+L-100418,2026-02-27,fb,lead-form-prospecting,lost,,,3ce1b41171
+L-100419,2026-02-27,fb,LEAD_FORM_PROSPECTING,LOST,,,4c79ec533c
+L-100420,2026-02-27,fb,lead-form-prospecting,MQL,,,65143665f5
+L-100421,2026-02-27,fb,spring-promo-lookalike,Lost,,,146c624c2c
+L-100422,2026-02-27,bing organic,,LOST,,,ea7549c9f9
+L-100423,2026-02-27,(direct),,mql,,,969f80b96b
+L-100424,2026-02-27,Website,,Lost,,,c885c69fbf
+L-100425,2026-02-27,referral,,MQL,,,9125f06b0a
+L-100426,2026-02-28,google / cpc,springpromo-search,won,"$1,802.55",2026-03-16,9b9e45455e
+L-100427,2026-02-28,bing organic,,MQL,,,d63362d476
+L-100428,2026-02-28,seo,,LOST,,,3f0ec0ad4b
+L-100429,2026-02-28,seo,,Lost,,,7408775804
+L-100430,2026-02-28,Website,,mql,,,4632f8dbab
+L-100431,2026-02-28,Email,monthly-newsletter,LOST,,,a2659e0258
+L-100432,2026-02-28,Partner referral,,LOST,,,5f3defa7ba
+L-100433,03/01/2026,google,springpromo-search,lost,,,38db6ba39b
+L-100434,03/01/2026,instagram,LEAD_FORM_PROSPECTING,MQL,,,a9ffda9a93
+L-100435,2026-03-01,Meta,SPRING_PROMO_LOOKALIKE,sql,,,46dc8ab6a7
+L-100436,2026-03-01,bing organic,,Lost,,,676b271eff
+L-100437,2026-03-01,(direct),,MQL,,,feb54401cb
+L-100438,2026-03-02,adwords,BRAND_SEARCH,Lost,,,2bd86d655d
+L-100439,2026-03-02,google / cpc,REMARKETING_DISPLAY,SQL,,,8031cd9f6e
+L-100440,2026-03-02,fb,lead-form-prospecting,LOST,,,75fc950bba
+L-100441,2026-03-02,Meta,lead_form_prospecting,lost,,,5024aa5685
+L-100442,2026-03-02,fb,lead_form_prospecting,Lost,,,b7dcc5d975
+L-100443,2026-03-02,fb,LEAD_FORM_PROSPECTING,MQL,,,c72e2bdc6c
+L-100444,2026-03-02,instagram,Spring-Promo-Lookalike,Lost,,,c3938703c9
+L-100445,03/02/2026,facebook,Retargeting-Website-Visitors,MQL,,,f35f8392d5
+L-100446,2026-03-02,Organic Search,,MQL,,,3fbbcd6c18
+L-100447,2026-03-02,Organic Search,,Lost,,,b139ec8ca1
+L-100448,2026-03-02,newsletter,monthly-newsletter,SQL,,,2a4e5d8f12
+L-100449,2026-03-02,referral,,lost,,,4af2ce7eeb
+L-100450,2026-03-03,Google Ads,spring_promo_search,sql,,,ba396d1ffb
+L-100451,2026-03-03,google,spring-promo-search,Lost,,,21fc21109b
+L-100452,03/03/2026,instagram,Spring-Promo-Lookalike,lost,,,339be78aec
+L-100453,2026-03-03,newsletter,monthly-newsletter,SQL,,,b9b93b770c
+L-100454,2026-03-03,Referral,,LOST,,,743b2d520b
+L-100455,2026-03-04,adwords,BRAND_SEARCH,LOST,,,da0a190939
+L-100456,2026-03-04,Google Ads,REMARKETING_DISPLAY,LOST,,,f1fb481ded
+L-100457,2026-03-04,instagram,lead_form_prospecting,LOST,,,5bc7774fae
+L-100458,2026-03-04,instagram,lead-form-prospecting,Won,480.41,2026-03-20,079c81fc46
+L-100459,2026-03-04,instagram,LEAD_FORM_PROSPECTING,LOST,,,afdcd1c413
+L-100460,03/04/2026,Meta,Retargeting-Website-Visitors,sql,,,6e1861c9f3
+L-100461,2026-03-04,Meta,retargeting_website_visitors,LOST,,,baa9660a5a
+L-100462,03/04/2026,bing organic,,LOST,,,a402fb2869
+L-100463,2026-03-04,bing organic,,lost,,,28ef32f72a
+L-100464,2026-03-04,Organic Search,,MQL,,,d9816ce054
+L-100465,2026-03-04,newsletter,monthly-newsletter,LOST,,,3d52150ed8
+L-100466,2026-03-04,referral,,Lost,,,f854b58635
+L-100467,2026-03-04,referral,,sql,,,0c47354e4f
+L-100468,2026-03-05,Google Ads,brand-search,Lost,,,cd71b65ca1
+L-100469,2026-03-05,google / cpc,competitor_search,sql,,,0dd34794cc
+L-100470,2026-03-05,GOOGLE,remarketing_display,SQL,,,0038c46b38
+L-100471,2026-03-05,Meta,LEAD_FORM_PROSPECTING,LOST,,,68b8b818cf
+L-100472,2026-03-05,instagram,lead_form_prospecting,LOST,,,411b61d453
+L-100473,2026-03-05,instagram,SPRING_PROMO_LOOKALIKE,mql,,,a2ed376567
+L-100474,2026-03-05,Meta,Spring-Promo-Lookalike,sql,,,acd6642fe8
+L-100475,2026-03-05,Facebook Ads,RETARGETING_WEBSITE_VISITORS,lost,,,8d0c6f3051
+L-100476,2026-03-05,seo,,sql,,,bb2c745800
+L-100477,2026-03-05,Organic Search,,sql,,,20d0b3d752
+L-100478,2026-03-05,google organic,,WON,497.09,2026-03-30,631a82833c
+L-100479,2026-03-05,Partner referral,,lost,,,fa6b2d9ccc
+L-100480,2026-03-05,Partner referral,,SQL,,,ea9be702ab
+L-100481,2026-03-06,Google Ads,competitor_search,mql,,,a6b5dc8a9a
+L-100482,2026-03-06,google organic,,lost,,,0d8d5809b7
+L-100483,2026-03-06,Organic Search,,Lost,,,be0351b09d
+L-100484,2026-03-06,bing organic,,LOST,,,334057e470
+L-100485,2026-03-06,Email,monthly-newsletter,Lost,,,a2e9572bc2
+L-100486,2026-03-06,email campaign,monthly-newsletter,lost,,,b5b4629214
+L-100487,2026-03-07,fb,Lead-Form-Prospecting,MQL,,,38597278c5
+L-100488,2026-03-07,instagram,Spring-Promo-Lookalike,mql,,,1d0240f59a
+L-100489,2026-03-07,facebook,spring-promo-lookalike,MQL,,,58ab3f8d22
+L-100490,03/07/2026,google organic,,Lost,,,72823c7ef9
+L-100491,2026-03-07,Organic Search,,SQL,,,0b7c9f3bc3
+L-100492,03/07/2026,Email,monthly-newsletter,SQL,,,2a189099c9
+L-100493,03/07/2026,Partner referral,,mql,,,f4f8bca9ac
+L-100494,2026-03-08,Google Ads,springpromo-search,Lost,,,27afa08cbe
+L-100495,2026-03-08,instagram,Lead-Form-Prospecting,SQL,,,c3481186e9
+L-100496,2026-03-08,Meta,spring-promo-lookalike,Lost,,,f54b83b570
+L-100497,2026-03-08,seo,,lost,,,e769a3b991
+L-100498,2026-03-08,Organic Search,,lost,,,d9a55bc44f
+L-100499,2026-03-08,bing organic,,MQL,,,248336a758
+L-100500,2026-03-08,Website,,SQL,,,40d5b211a9
+L-100501,2026-03-08,Email,monthly-newsletter,MQL,,,91ccb68571
+L-100502,2026-03-08,Partner referral,,lost,,,0dda2d2156
+L-100503,2026-03-09,adwords,spring_promo_search,SQL,,,119e98961d
+L-100504,2026-03-09,instagram,lead_form_prospecting,Lost,,,149b4bf377
+L-100505,2026-03-09,instagram,LEAD_FORM_PROSPECTING,lost,,,47d77fbeeb
+L-100506,2026-03-09,instagram,Retargeting-Website-Visitors,SQL,,,26c6735380
+L-100507,2026-03-09,Organic Search,,MQL,,,a902b622e9
+L-100508,2026-03-09,seo,,LOST,,,d93d274ad5
+L-100509,2026-03-09,bing organic,,lost,,,cef6c8b8b9
+L-100510,2026-03-09,Website,,LOST,,,83c1d841d3
+L-100511,03/09/2026,(direct),,WON,649.83,2026-04-02,7223ef5561
+L-100512,2026-03-09,email campaign,monthly-newsletter,lost,,,a890d9170c
+L-100513,03/09/2026,referral,,Won,1760.79,2026-04-18,f7df482e7c
+L-100514,2026-03-10,Google Ads,BRAND_SEARCH,Lost,,,103b53f64b
+L-100515,2026-03-10,google,Brand-Search,mql,,,5e43ace875
+L-100516,2026-03-10,GOOGLE,Brand-Search,lost,,,0a3be8a5df
+L-100517,2026-03-10,Meta,Lead-Form-Prospecting,SQL,,,6a3af7fa21
+L-100518,2026-03-10,instagram,Spring-Promo-Lookalike,LOST,,,2997a418b8
+L-100519,2026-03-10,instagram,retargeting_website_visitors,SQL,,,9967cbfc39
+L-100520,2026-03-10,newsletter,monthly-newsletter,LOST,,,f7df482e7c
+L-100521,2026-03-11,Meta,Lead-Form-Prospecting,SQL,,,e83b85f6e1
+L-100522,2026-03-11,Meta,LEAD_FORM_PROSPECTING,LOST,,,15dbeae9f8
+L-100523,2026-03-11,instagram,spring_promo_lookalike,lost,,,01850f1cdc
+L-100524,2026-03-11,Facebook Ads,Spring-Promo-Lookalike,MQL,,,a76001f54d
+L-100525,2026-03-11,google organic,,Lost,,,2d7b8301cf
+L-100526,03/11/2026,google organic,,lost,,,8f5ec646eb
+L-100527,2026-03-11,Website,,LOST,,,934e80d10b
+L-100528,2026-03-11,newsletter,monthly-newsletter,lost,,,23bc5c3cd8
+L-100529,2026-03-11,newsletter,monthly-newsletter,Won,1646.67,2026-04-18,dddae13586
+L-100530,2026-03-12,google / cpc,Brand-Search,Lost,,,cd56a3dccc
+L-100531,2026-03-12,Google Ads,brand_search,SQL,,,9d8cf29000
+L-100532,2026-03-12,Google Ads,spring-promo-search,lost,,,6f99a9af6a
+L-100533,2026-03-12,google,spring-promo-search,lost,,,101690636b
+L-100534,2026-03-12,Podcast ad,,LOST,,,c8089a9f4f
+L-100535,2026-03-12,adwords,remarketing-display,lost,,,829979cf26
+L-100536,2026-03-12,instagram,lead-form-prospecting,LOST,,,65ab6ef8dd
+L-100537,2026-03-12,facebook,SPRING_PROMO_LOOKALIKE,sql,,,95ea3e072a
+L-100538,2026-03-12,Facebook Ads,SPRING_PROMO_LOOKALIKE,MQL,,,58591cc524
+L-100539,2026-03-12,bing organic,,Lost,,,41f4eae769
+L-100540,2026-03-12,bing organic,,LOST,,,89e048f1de
+L-100541,2026-03-13,Google Ads,spring-promo-search,SQL,,,6950d3ba03
+L-100542,2026-03-13,GOOGLE,competitor_search,LOST,,,375a81762a
+L-100543,2026-03-13,Meta,lead-form-prospecting,lost,,,a9f4adfa22
+L-100544,2026-03-13,Meta,lead_form_prospecting,MQL,,,9d7e1f48c4
+L-100545,2026-03-13,facebook,spring-promo-lookalike,LOST,,,de9313b3a7
+L-100546,2026-03-13,facebook,RETARGETING_WEBSITE_VISITORS,Lost,,,6458e7edf8
+L-100547,2026-03-13,Organic Search,,LOST,,,5075c72fb6
+L-100548,2026-03-13,(direct),,won,974.02,2026-04-26,6135f3de4a
+L-100549,2026-03-14,Meta,lead-form-prospecting,lost,,,a1d6c6d997
+L-100550,2026-03-14,instagram,SPRING_PROMO_LOOKALIKE,MQL,,,591f096b9d
+L-100551,2026-03-14,bing organic,,lost,,,f4a1b7e3d8
+L-100552,03/14/2026,Organic Search,,SQL,,,de2514c7ce
+L-100553,2026-03-14,bing organic,,LOST,,,a32ae63af6
+L-100554,2026-03-14,Podcast ad,,WON,$599.48,2026-04-14,572978cc73
+L-100555,2026-03-15,google / cpc,Brand-Search,lost,,,e3457083e4
+L-100556,2026-03-15,GOOGLE,Spring-Promo-Search,lost,,,bef0c0804b
+L-100557,2026-03-15,GOOGLE,competitor-search,mql,,,fec3d6cd54
+L-100558,2026-03-15,Facebook Ads,Lead-Form-Prospecting,LOST,,,8adef3306a
+L-100559,2026-03-15,facebook,retargeting_website_visitors,LOST,,,695da3f9cf
+L-100560,2026-03-15,Email,monthly-newsletter,sql,,,7dec0dfc3a
+L-100561,2026-03-15,Referral,,won,"$2,280.55",2026-04-08,c402568389
+L-100562,2026-03-16,google / cpc,summer-sale-test,LOST,,,e169678586
+L-100563,2026-03-16,google,BRAND_SEARCH,SQL,,,6f8f807d8b
+L-100564,2026-03-16,Google Ads,springpromo-search,SQL,,,e8ccca1e14
+L-100565,2026-03-16,instagram,spring_promo_lookalike,lost,,,440e588770
+L-100566,2026-03-16,Meta,RETARGETING_WEBSITE_VISITORS,sql,,,c562821d61
+L-100567,2026-03-16,fb,retargeting-website-visitors,LOST,,,71f997c779
+L-100568,2026-03-16,seo,,SQL,,,aa85695f97
+L-100569,2026-03-16,Website,,lost,,,f6ae7300eb
+L-100570,2026-03-16,newsletter,monthly-newsletter,SQL,,,baa110e887
+L-100571,2026-03-16,referral,,lost,,,1f855b6c5b
+L-100572,2026-03-16,referral,,WON,974.43,2026-04-26,7b40d91a8e
+L-100573,2026-03-17,GOOGLE,Brand-Search,MQL,,,3c1ce8e12f
+L-100574,2026-03-17,google,brand_search,Lost,,,6fa206527c
+L-100575,2026-03-17,Google Ads,COMPETITOR_SEARCH,LOST,,,0f0f5f9707
+L-100576,2026-03-17,facebook,Lead-Form-Prospecting,Lost,,,b28af09ec3
+L-100577,2026-03-17,instagram,retargeting-website-visitors,Won,965.86,2026-03-29,2fbbd0fe6c
+L-100578,2026-03-18,adwords,Brand-Search,MQL,,,a885f0786a
+L-100579,2026-03-18,GOOGLE,spring_promo_search,Lost,,,9f869c3a8e
+L-100580,2026-03-18,facebook,LEAD_FORM_PROSPECTING,LOST,,,b919e9e3a4
+L-100581,2026-03-18,fb,LEAD_FORM_PROSPECTING,SQL,,,883b23feed
+L-100582,2026-03-18,Meta,spring_promo_lookalike,MQL,,,75acab8b69
+L-100583,2026-03-18,seo,,lost,,,c3698f546d
+L-100584,2026-03-18,bing organic,,LOST,,,6ea21c1209
+L-100585,2026-03-18,bing organic,,Won,2210.65,2026-04-19,b9d37ee471
+L-100586,03/18/2026,google organic,,lost,,,9b52cdadef
+L-100587,2026-03-18,(direct),,SQL,,,c460042231
+L-100588,2026-03-19,adwords,brand-search,LOST,,,9848d3d2ce
+L-100589,03/19/2026,google / cpc,Brand-Search,MQL,,,84042c65ad
+L-100590,2026-03-19,Google Ads,spring_promo_search,lost,,,828dbcde5a
+L-100591,2026-03-19,fb,lead-form-prospecting,Lost,,,59559a8f54
+L-100592,2026-03-19,Meta,Spring-Promo-Lookalike,Lost,,,61a1d770ea
+L-100593,2026-03-19,fb,spring-promo-lookalike,LOST,,,4e0ddb545b
+L-100594,2026-03-19,instagram,Spring-Promo-Lookalike,lost,,,0a863dfcd6
+L-100595,2026-03-19,Organic Search,,SQL,,,791521ad35
+L-100596,2026-03-19,Website,,SQL,,,43663166a7
+L-100597,2026-03-19,Email,monthly-newsletter,lost,,,b2c6196773
+L-100598,2026-03-19,Email,monthly-newsletter,lost,,,c32160446e
+L-100599,2026-03-19,referral,,won,1138.61,2026-04-06,7b2286e3f8
+L-100600,2026-03-20,GOOGLE,Brand-Search,SQL,,,86bc54b8c1
+L-100601,2026-03-20,instagram,Lead-Form-Prospecting,mql,,,89bd717da3
+L-100602,2026-03-20,fb,Lead-Form-Prospecting,lost,,,34363d75f1
+L-100603,03/20/2026,instagram,Lead-Form-Prospecting,lost,,,858be27516
+L-100604,03/20/2026,Facebook Ads,spring_promo_lookalike,SQL,,,2b4165964c
+L-100605,2026-03-20,fb,SPRING_PROMO_LOOKALIKE,lost,,,480f635f4a
+L-100606,2026-03-20,Organic Search,,lost,,,826175a257
+L-100607,2026-03-20,direct,,Lost,,,7c50c1b8f7
+L-100608,2026-03-20,email campaign,monthly-newsletter,SQL,,,322fb90ccf
+L-100609,2026-03-21,adwords,BRAND_SEARCH,Lost,,,4e8787c3f4
+L-100610,2026-03-21,Google Ads,Spring-Promo-Search,WON,1632.13,2026-05-05,a00fdfde19
+L-100611,2026-03-21,Facebook Ads,lead-form-prospecting,lost,,,c5f9cc83ed
+L-100612,2026-03-21,fb,Spring-Promo-Lookalike,Lost,,,51c3f38c8c
+L-100613,03/21/2026,Meta,spring_promo_lookalike,Lost,,,f9e15052f3
+L-100614,2026-03-21,seo,,sql,,,9c9129bc75
+L-100615,2026-03-21,Website,,LOST,,,06aff7ff5d
+L-100616,2026-03-21,Referral,,WON,"$1,573.62",2026-04-02,227a029a6d
+L-100617,2026-03-22,Google Ads,brand-search,Lost,,,797dcf60fd
+L-100618,03/22/2026,facebook,retargeting_website_visitors,Lost,,,1773a27c7b
+L-100619,2026-03-22,seo,,LOST,,,5269df05c7
+L-100620,03/22/2026,Organic Search,,LOST,,,26c6735380
+L-100621,2026-03-23,GOOGLE,BRAND_SEARCH,mql,,,29cbe68571
+L-100622,2026-03-23,Google Ads,Brand-Search,LOST,,,bbb7e767d4
+L-100623,2026-03-23,google / cpc,remarketing_display,Lost,,,9f00e78824
+L-100624,2026-03-23,google organic,,MQL,,,48ac0e1f71
+L-100625,2026-03-24,Google Ads,brand_search,SQL,,,524c9e903a
+L-100626,2026-03-24,adwords,Brand-Search,Lost,,,e55e5a90c1
+L-100627,2026-03-24,Google Ads,Brand-Search,MQL,,,d161022b56
+L-100628,2026-03-24,instagram,lead-form-prospecting,LOST,,,bc1e30614f
+L-100629,03/24/2026,Facebook Ads,spring-promo-lookalike,Lost,,,11ca4a40bc
+L-100630,2026-03-24,instagram,Retargeting-Website-Visitors,LOST,,,07f5c9f459
+L-100631,2026-03-24,Website,,lost,,,a027c7655a
+L-100632,2026-03-24,referral,,LOST,,,69d06d3943
+L-100633,2026-03-25,fb,lead-form-prospecting,LOST,,,2780038f26
+L-100634,2026-03-25,instagram,lead_form_prospecting,LOST,,,5730b1b67b
+L-100635,2026-03-25,fb,lead-form-prospecting,MQL,,,7bec737598
+L-100636,2026-03-25,fb,spring_promo_lookalike,won,1279.36,2026-04-27,fead3d581e
+L-100637,2026-03-25,Facebook Ads,RETARGETING_WEBSITE_VISITORS,WON,1127.57,2026-04-04,7755527a3c
+L-100638,2026-03-25,Email,monthly-newsletter,LOST,,,5188433a38
+L-100639,2026-03-25,Referral,,SQL,,,2645ccaa93
+L-100640,2026-03-26,google,brand_search,SQL,,,598ae3297e
+L-100641,2026-03-26,google / cpc,springpromo-search,SQL,,,56e46a0b42
+L-100642,2026-03-26,google,REMARKETING_DISPLAY,LOST,,,ecf943375e
+L-100643,2026-03-26,seo,,LOST,,,531b63205f
+L-100644,2026-03-26,seo,,lost,,,a68e5fd65f
+L-100645,03/26/2026,seo,,MQL,,,ca1228130b
+L-100646,2026-03-26,direct,,mql,,,69972d5d57
+L-100647,2026-03-26,Website,,MQL,,,9e3d134526
+L-100648,03/26/2026,newsletter,monthly-newsletter,WON,916.28,2026-04-23,627b7ce7cc
+L-100649,2026-03-26,Referral,,SQL,,,97b1ade82a
+L-100650,03/27/2026,google,spring_promo_search,MQL,,,f44edb6dc8
+L-100651,2026-03-27,GOOGLE,SPRING_PROMO_SEARCH,Lost,,,1167e2189b
+L-100652,2026-03-27,google / cpc,competitor-search,Lost,,,c1000c14a5
+L-100653,2026-03-27,Meta,spring-promo-lookalike,MQL,,,dc1c153057
+L-100654,2026-03-27,seo,,LOST,,,d75c3bd3b5
+L-100655,2026-03-27,seo,,MQL,,,276acff20f
+L-100656,03/27/2026,direct,,LOST,,,222023fd4b
+L-100657,2026-03-27,(direct),,LOST,,,1202f865f8
+L-100658,2026-03-27,(direct),,LOST,,,04a5fcd671
+L-100659,2026-03-27,newsletter,monthly-newsletter,mql,,,6fa86de251
+L-100660,2026-03-27,newsletter,monthly-newsletter,mql,,,fdf997f697
+L-100661,2026-03-27,referral,,mql,,,6ace52309d
+L-100662,2026-03-28,google,BRAND_SEARCH,won,1422.49,2026-04-16,8274533044
+L-100663,2026-03-28,google,brand_search,mql,,,8d6c936f69
+L-100664,2026-03-28,google,Remarketing-Display,Lost,,,148456ce4f
+L-100665,2026-03-28,facebook,Lead-Form-Prospecting,lost,,,e70d829d52
+L-100666,2026-03-28,google organic,,SQL,,,9fbcc4f0db
+L-100667,2026-03-28,Organic Search,,LOST,,,4906fd01e6
+L-100668,2026-03-28,google organic,,SQL,,,157c193e6f
+L-100669,2026-03-28,(direct),,Lost,,,47c8a4ae21
+L-100670,2026-03-28,Email,monthly-newsletter,lost,,,db4674a0eb
+L-100671,2026-03-28,email campaign,monthly-newsletter,Won,5130.94,2026-04-04,0341c7d9b3
+L-100672,2026-03-29,google,brand_search,LOST,,,b3c853bc55
+L-100673,2026-03-29,GOOGLE,spring-promo-search,LOST,,,c07ef6775b
+L-100674,2026-03-29,Meta,SPRING_PROMO_LOOKALIKE,LOST,,,45dbbd3290
+L-100675,2026-03-29,direct,,lost,,,861902c93b
+L-100676,2026-03-29,email campaign,monthly-newsletter,SQL,,,b9382bab11
+L-100677,2026-03-30,GOOGLE,COMPETITOR_SEARCH,MQL,,,b16d4ec8a4
+L-100678,2026-03-30,Meta,Lead-Form-Prospecting,SQL,,,6ec4ca00d7
+L-100679,2026-03-30,instagram,spring_promo_lookalike,SQL,,,047225539d
+L-100680,2026-03-30,bing organic,,LOST,,,cfc7eb7d43
+L-100681,2026-03-30,email campaign,monthly-newsletter,Lost,,,c7d166eb08
+L-100682,2026-03-31,adwords,SPRING_PROMO_SEARCH,LOST,,,33a5d5bbf9
+L-100683,2026-03-31,instagram,lead_form_prospecting,mql,,,670af5e4a9
+L-100684,03/31/2026,facebook,Lead-Form-Prospecting,LOST,,,361e4182bb
+L-100685,03/31/2026,instagram,lead_form_prospecting,mql,,,a7ce9e5929
+L-100686,2026-03-31,fb,spring_promo_lookalike,LOST,,,7804e1502a
+L-100687,2026-03-31,Meta,RETARGETING_WEBSITE_VISITORS,MQL,,,2b9c794cdb
+L-100688,2026-03-31,seo,,SQL,,,389d99d4c5
+L-100689,2026-03-31,(direct),,lost,,,cf565c1e3f
+L-100690,2026-03-31,Partner referral,,lost,,,93af206a9d
+L-100691,04/01/2026,GOOGLE,brand-search,MQL,,,552c6710bd
+L-100692,2026-04-01,instagram,lead_form_prospecting,lost,,,594d1b6d80
+L-100693,2026-04-01,Facebook Ads,lead_form_prospecting,lost,,,016b358d15
+L-100694,2026-04-01,Organic Search,,lost,,,ce9de7df7b
+L-100695,04/01/2026,Organic Search,,Lost,,,c2e3dc419d
+L-100696,2026-04-01,newsletter,monthly-newsletter,mql,,,c92875ad5d
+L-100697,04/01/2026,newsletter,monthly-newsletter,lost,,,7c0770d18f
+L-100698,2026-04-01,referral,,LOST,,,1d83d0bae7
+L-100699,2026-04-02,adwords,Brand-Search,Lost,,,adbf4113cb
+L-100700,2026-04-02,GOOGLE,Brand-Search,WON,1702.5,2026-04-25,53e5fbc1c0
+L-100701,2026-04-02,google / cpc,SPRING_PROMO_SEARCH,lost,,,e30de92f1b
+L-100702,2026-04-02,google,Spring-Promo-Search,lost,,,256f94da50
+L-100703,2026-04-02,GOOGLE,COMPETITOR_SEARCH,SQL,,,5533c417d5
+L-100704,2026-04-02,adwords,Remarketing-Display,LOST,,,cbca1fbff2
+L-100705,2026-04-02,Facebook Ads,SPRING_PROMO_LOOKALIKE,LOST,,,e92622e0d6
+L-100706,2026-04-02,Meta,Spring-Promo-Lookalike,SQL,,,e592de0df8
+L-100707,2026-04-02,Organic Search,,LOST,,,f368181f5b
+L-100708,2026-04-02,bing organic,,SQL,,,2137cf45f6
+L-100709,2026-04-02,Email,monthly-newsletter,Lost,,,4eab45eaf0
+L-100710,2026-04-03,adwords,brand-search,sql,,,c576b90472
+L-100711,2026-04-03,google,Brand-Search,mql,,,df237cdb55
+L-100712,2026-04-03,Facebook Ads,Lead-Form-Prospecting,sql,,,df9482b42f
+L-100713,2026-04-03,instagram,retargeting-website-visitors,MQL,,,acccc67ffd
+L-100714,2026-04-03,Organic Search,,lost,,,f549d2cac0
+L-100715,2026-04-03,bing organic,,LOST,,,13f4e580aa
+L-100716,2026-04-03,Organic Search,,LOST,,,2a1bff56f4
+L-100717,2026-04-03,google organic,,Lost,,,1c46a42ee1
+L-100718,2026-04-03,email campaign,monthly-newsletter,SQL,,,05a0952c4d
+L-100719,2026-04-04,GOOGLE,brand-search,won,1247.6,2026-05-13,bc71a0cff8
+L-100720,2026-04-04,google / cpc,BRAND_SEARCH,WON,232.48,2026-04-28,05a50a0a29
+L-100721,2026-04-04,GOOGLE,brand-search,LOST,,,304aa0d842
+L-100722,04/04/2026,Meta,lead-form-prospecting,LOST,,,342f3b2b18
+L-100723,2026-04-04,instagram,lead_form_prospecting,SQL,,,b58fff29f7
+L-100724,2026-04-04,Meta,Lead-Form-Prospecting,Lost,,,aa08e1624e
+L-100725,2026-04-04,facebook,retargeting_website_visitors,MQL,,,794ba99d78
+L-100726,2026-04-04,bing organic,,SQL,,,bb1cc0b764
+L-100727,2026-04-04,google organic,,LOST,,,e67a9e8394
+L-100728,2026-04-04,Organic Search,,SQL,,,230a42be3f
+L-100729,2026-04-04,direct,,SQL,,,660659010a
+L-100730,2026-04-05,Google Ads,BRAND_SEARCH,LOST,,,efc8022f8e
+L-100731,2026-04-05,facebook,retargeting_website_visitors,MQL,,,d54d4f6814
+L-100732,2026-04-05,google organic,,WON,2274.78,2026-05-08,d5a3fb6d0b
+L-100733,2026-04-05,seo,,MQL,,,78a2f5a68b
+L-100734,2026-04-05,direct,,LOST,,,6a49a5fd0d
+L-100735,2026-04-05,Website,,Lost,,,7d2deb57f9
+L-100736,2026-04-05,Email,monthly-newsletter,MQL,,,1e07480379
+L-100737,04/05/2026,Email,monthly-newsletter,lost,,,46c3c49506
+L-100738,2026-04-06,adwords,BRAND_SEARCH,lost,,,de6fa22f92
+L-100739,2026-04-06,GOOGLE,spring_promo_search,WON,"$1,279.36",2026-05-12,22b17aff6d
+L-100740,2026-04-06,Google Ads,competitor_search,Lost,,,efa391ffdb
+L-100741,04/06/2026,adwords,Remarketing-Display,WON,$791.65,2026-05-06,af457e55cb
+L-100742,2026-04-06,facebook,SPRING_PROMO_LOOKALIKE,MQL,,,d4b08d1676
+L-100743,2026-04-06,newsletter,monthly-newsletter,SQL,,,2038ec71aa
+L-100744,2026-04-06,Email,monthly-newsletter,won,383.25,2026-04-30,b1db583dd9
+L-100745,2026-04-06,Partner referral,,lost,,,b02471a957
+L-100746,2026-04-07,google,Brand-Search,Won,270.78,2026-04-16,1cc8b62c18
+L-100747,2026-04-07,google,spring-promo-search,Lost,,,4d10f59651
+L-100748,2026-04-07,google / cpc,remarketing_display,MQL,,,03c363f61f
+L-100749,2026-04-07,Facebook Ads,lead-form-prospecting,sql,,,81eba46463
+L-100750,2026-04-07,fb,lead_form_prospecting,Lost,,,b5d9ee9678
+L-100751,2026-04-07,Meta,SPRING_PROMO_LOOKALIKE,Won,1601.77,2026-05-18,c21ce370ed
+L-100752,2026-04-07,facebook,Retargeting-Website-Visitors,Lost,,,150a6552a5
+L-100753,2026-04-07,Partner referral,,lost,,,cdd74f9844
+L-100754,04/08/2026,Google Ads,brand_search,sql,,,651aec8b70
+L-100755,2026-04-08,GOOGLE,brand-search,lost,,,8570249792
+L-100756,2026-04-08,adwords,brand-search,mql,,,ada8969e70
+L-100757,2026-04-08,google,Spring-Promo-Search,MQL,,,5d1090dc9d
+L-100758,2026-04-08,Google Ads,remarketing_display,lost,,,c425ba4f03
+L-100759,2026-04-08,facebook,Lead-Form-Prospecting,sql,,,f806d903c0
+L-100760,2026-04-08,Meta,lead_form_prospecting,sql,,,612dd93719
+L-100761,2026-04-08,seo,,WON,708.37,2026-05-22,71605797cf
+L-100762,04/08/2026,seo,,LOST,,,0975ac0819
+L-100763,2026-04-08,(direct),,Lost,,,c7dc409942
+L-100764,2026-04-08,Email,monthly-newsletter,lost,,,6e7dd19b8f
+L-100765,2026-04-08,Email,monthly-newsletter,MQL,,,4f226dd24f
+L-100766,2026-04-09,GOOGLE,brand_search,LOST,,,8f79d54e9f
+L-100767,2026-04-09,fb,LEAD_FORM_PROSPECTING,lost,,,e683c74cbe
+L-100768,2026-04-09,google organic,,SQL,,,92ff08c739
+L-100769,04/09/2026,Organic Search,,mql,,,cd66eb43b0
+L-100770,2026-04-09,google organic,,LOST,,,9f39d3a9cf
+L-100771,2026-04-10,google,brand-search,mql,,,814d45d885
+L-100772,2026-04-10,Google Ads,BRAND_SEARCH,lost,,,4ccddb3f9e
+L-100773,2026-04-10,instagram,Lead-Form-Prospecting,Lost,,,af41a67c90
+L-100774,2026-04-10,facebook,LEAD_FORM_PROSPECTING,Lost,,,3c99ea5bbd
+L-100775,2026-04-10,Meta,RETARGETING_WEBSITE_VISITORS,lost,,,b8f6babccc
+L-100776,2026-04-10,bing organic,,Won,"$1,573.39",2026-05-29,4c9a0270da
+L-100777,2026-04-10,bing organic,,Won,"$1,218.54",2026-05-29,10ddfef849
+L-100778,2026-04-10,seo,,sql,,,f4e68c1348
+L-100779,2026-04-10,bing organic,,Lost,,,e5683199c6
+L-100780,2026-04-10,Website,,LOST,,,65171e5028
+L-100781,2026-04-10,Website,,lost,,,d6f17312f4
+L-100782,2026-04-10,Referral,,Lost,,,1eeed4db89
+L-100783,2026-04-11,Google Ads,BRAND_SEARCH,won,2362.5,2026-04-25,17e272d7ca
+L-100784,2026-04-11,google / cpc,brand-search,LOST,,,993cf29ade
+L-100785,2026-04-11,Meta,Lead-Form-Prospecting,sql,,,3dabede2b6
+L-100786,2026-04-11,Meta,lead_form_prospecting,Lost,,,8d40c37cbc
+L-100787,2026-04-11,facebook,LEAD_FORM_PROSPECTING,LOST,,,4f627b0edd
+L-100788,2026-04-11,fb,SPRING_PROMO_LOOKALIKE,Lost,,,faed711fe9
+L-100789,2026-04-11,seo,,MQL,,,f0c78a7900
+L-100790,2026-04-11,Organic Search,,sql,,,787ddf8484
+L-100791,2026-04-11,Email,monthly-newsletter,Lost,,,d1eb25d7e7
+L-100792,2026-04-11,referral,,sql,,,8142ceef41
+L-100793,2026-04-12,GOOGLE,Competitor-Search,sql,,,f0caea9ae5
+L-100794,2026-04-12,Meta,LEAD_FORM_PROSPECTING,SQL,,,3aa06aa68a
+L-100795,2026-04-12,instagram,lead_form_prospecting,Lost,,,16e826fac7
+L-100796,2026-04-12,Organic Search,,Lost,,,494425dea7
+L-100797,2026-04-12,bing organic,,Lost,,,7ebf16e3e9
+L-100798,2026-04-12,Website,,mql,,,9934e420bf
+L-100799,2026-04-12,email campaign,monthly-newsletter,LOST,,,adba098a27
+L-100800,2026-04-12,Email,monthly-newsletter,SQL,,,6b307a1acb
+L-100801,2026-04-12,referral,,sql,,,4a075dacd4
+L-100802,2026-04-13,adwords,BRAND_SEARCH,lost,,,75a5b13afd
+L-100803,2026-04-13,Google Ads,spring_promo_search,sql,,,bc6c5ccba7
+L-100804,2026-04-13,google / cpc,Spring-Promo-Search,Lost,,,4198e1d54c
+L-100805,2026-04-13,Google Ads,competitor_search,Lost,,,cfbf8cc6f9
+L-100806,2026-04-13,Meta,LEAD_FORM_PROSPECTING,SQL,,,501de95c72
+L-100807,2026-04-13,instagram,Spring-Promo-Lookalike,LOST,,,43e07ee721
+L-100808,2026-04-13,google organic,,MQL,,,092ee25989
+L-100809,2026-04-13,Website,,lost,,,6f7796048f
+L-100810,2026-04-13,email campaign,monthly-newsletter,won,1367.97,2026-05-09,0a7eb27900
+L-100811,2026-04-13,newsletter,monthly-newsletter,LOST,,,5b71076f2e
+L-100812,2026-04-13,referral,,MQL,,,7e752fbd7e
+L-100813,2026-04-14,GOOGLE,brand_search,LOST,,,2e48bbdb12
+L-100814,2026-04-14,Google Ads,SPRING_PROMO_SEARCH,LOST,,,3f13ab7d2c
+L-100815,2026-04-14,google / cpc,COMPETITOR_SEARCH,lost,,,07275dd459
+L-100816,2026-04-14,Facebook Ads,lead-form-prospecting,MQL,,,52486fac8f
+L-100817,2026-04-14,Meta,lead-form-prospecting,lost,,,0ecc535c3e
+L-100818,2026-04-14,facebook,LEAD_FORM_PROSPECTING,MQL,,,12be69ad39
+L-100819,2026-04-14,seo,,SQL,,,835e11a680
+L-100820,2026-04-14,bing organic,,WON,1038.86,2026-04-25,7d332ac35a
+L-100821,2026-04-14,Organic Search,,Lost,,,e27208838e
+L-100822,2026-04-14,google organic,,sql,,,796359d5ce
+L-100823,2026-04-14,(direct),,lost,,,c11718cfde
+L-100824,04/14/2026,direct,,lost,,,cf6c2b5781
+L-100825,2026-04-14,Email,monthly-newsletter,LOST,,,6da174a785
+L-100826,2026-04-14,referral,,Won,1382.57,2026-05-10,76f9285706
+L-100827,2026-04-15,GOOGLE,Spring-Promo-Search,lost,,,853fa7c199
+L-100828,2026-04-15,Facebook Ads,Lead-Form-Prospecting,SQL,,,ce9fb209b1
+L-100097,2026-01-16,seo,,lost,,,fb48729a4d
+L-100829,04/15/2026,fb,LEAD_FORM_PROSPECTING,Lost,,,5743dbea42
+L-100830,2026-04-15,facebook,spring_promo_lookalike,LOST,,,031ddea07d
+L-100831,2026-04-15,instagram,retargeting_website_visitors,Lost,,,d09e55f98d
+L-100832,2026-04-15,google organic,,Lost,,,04d0e34b2b
+L-100833,2026-04-15,Organic Search,,Lost,,,f8b22f2e91
+L-100834,04/15/2026,Website,,sql,,,a67b2a7f10
+L-100835,2026-04-15,Email,monthly-newsletter,Lost,,,a0d79330f1
+L-100836,2026-04-15,referral,,Lost,,,cadbb24c33
+L-100837,2026-04-16,adwords,brand-search,lost,,,2a1dd03ecd
+L-100838,2026-04-16,google / cpc,spring-promo-search,LOST,,,1a02040c81
+L-100839,2026-04-16,fb,lead-form-prospecting,SQL,,,31b9e8d781
+L-100840,2026-04-16,Facebook Ads,Lead-Form-Prospecting,LOST,,,5878202426
+L-100841,2026-04-16,facebook,LEAD_FORM_PROSPECTING,mql,,,3b702805af
+L-100842,2026-04-16,fb,spring-promo-lookalike,MQL,,,d56ab76840
+L-100843,2026-04-16,Organic Search,,SQL,,,7efe678797
+L-100844,2026-04-16,seo,,MQL,,,3c4dbc217c
+L-100845,04/16/2026,seo,,sql,,,8e359d65ae
+L-100846,2026-04-16,direct,,LOST,,,42e1831003
+L-100847,2026-04-16,Partner referral,,LOST,,,dcd3f471e7
+L-100848,2026-04-17,google,Brand-Search,lost,,,8f1ee56930
+L-100849,2026-04-17,google,Spring-Promo-Search,SQL,,,ab9ab2b735
+L-100850,2026-04-17,Google Ads,spring-promo-search,Lost,,,b41aa90d26
+L-100851,2026-04-17,facebook,Spring-Promo-Lookalike,lost,,,aaa1230193
+L-100852,2026-04-17,seo,,LOST,,,f18470f6c8
+L-100853,2026-04-17,google organic,,SQL,,,1511d012a7
+L-100854,2026-04-17,Email,monthly-newsletter,LOST,,,c264ad1905
+L-100855,2026-04-18,adwords,brand_search,LOST,,,b6fae45d7c
+L-100856,2026-04-18,GOOGLE,Spring-Promo-Search,Lost,,,e6479fb5f3
+L-100857,2026-04-18,google,remarketing-display,Lost,,,488a713a73
+L-100858,2026-04-18,instagram,Retargeting-Website-Visitors,SQL,,,94fd2f1be9
+L-100859,2026-04-18,bing organic,,lost,,,23ac249f30
+L-100860,2026-04-18,google organic,,SQL,,,60b6dfb4a6
+L-100861,2026-04-18,Referral,,mql,,,c7d2a5d216
+L-101830,08/04/2026,referral,,sql,,,850e2ddf52
+L-100862,04/19/2026,google / cpc,brand-search,MQL,,,6c0febecad
+L-100863,04/19/2026,instagram,lead-form-prospecting,LOST,,,1e273ef6f4
+L-100864,2026-04-19,Facebook Ads,spring-promo-lookalike,SQL,,,3748924bd6
+L-100865,2026-04-19,referral,,lost,,,baddc8d27b
+L-100866,2026-04-20,Google Ads,brand_search,SQL,,,566538bf11
+L-100867,2026-04-20,adwords,brand_search,Lost,,,0b8a7e9cce
+L-100868,04/20/2026,adwords,Brand-Search,SQL,,,abf544b28c
+L-100869,2026-04-20,Google Ads,Remarketing-Display,LOST,,,665207c6cc
+L-100870,04/20/2026,facebook,lead_form_prospecting,Lost,,,1d174d6b87
+L-100871,2026-04-20,Meta,lead-form-prospecting,Won,513.84,2026-05-05,19fad34352
+L-100872,2026-04-20,Facebook Ads,spring_promo_lookalike,mql,,,062e740569
+L-100873,2026-04-20,instagram,SPRING_PROMO_LOOKALIKE,LOST,,,0eb69adeac
+L-100874,2026-04-20,Meta,Spring-Promo-Lookalike,lost,,,634c4b52aa
+L-100875,2026-04-20,Meta,RETARGETING_WEBSITE_VISITORS,Lost,,,c03d57ee27
+L-100876,2026-04-20,facebook,retargeting-website-visitors,Won,489.18,2026-06-07,9698d54b7e
+L-100877,2026-04-20,seo,,Lost,,,7b10c1de9c
+L-100878,2026-04-20,(direct),,LOST,,,e2e9ea8b10
+L-100879,2026-04-20,direct,,LOST,,,4404c47757
+L-100880,2026-04-21,Google Ads,Brand-Search,LOST,,,15722be4aa
+L-100881,2026-04-21,google,BRAND_SEARCH,mql,,,a2d8a5aa52
+L-100882,2026-04-21,adwords,spring_promo_search,LOST,,,76d0096b2a
+L-100883,2026-04-21,Meta,lead_form_prospecting,LOST,,,57f2064a1c
+L-100884,2026-04-21,Facebook Ads,lead-form-prospecting,Lost,,,42a29a7e5f
+L-100885,04/21/2026,instagram,lead_form_prospecting,lost,,,c0fac9b5b6
+L-100886,2026-04-21,Facebook Ads,SPRING_PROMO_LOOKALIKE,SQL,,,00ec191606
+L-100887,2026-04-21,bing organic,,lost,,,d0f8d78cbc
+L-100888,2026-04-21,Partner referral,,Lost,,,761ff0864c
+L-100889,2026-04-22,GOOGLE,brand_search,mql,,,ebae38cf46
+L-100890,2026-04-22,instagram,lead_form_prospecting,Lost,,,fd05eb074d
+L-100891,2026-04-22,instagram,spring_promo_lookalike,lost,,,0da6685e80
+L-100892,2026-04-22,Facebook Ads,Spring-Promo-Lookalike,sql,,,f0da968e7d
+L-100893,2026-04-22,seo,,won,1073.58,2026-04-29,1455af47da
+L-100894,2026-04-22,Email,monthly-newsletter,LOST,,,6cb08647e1
+L-100895,2026-04-22,Referral,,MQL,,,2a326684ff
+L-100896,2026-04-22,Partner referral,,WON,754.03,2026-05-03,4f544810de
+L-100897,2026-04-23,Google Ads,Brand-Search,LOST,,,a0cc16ab4e
+L-100898,2026-04-23,Google Ads,spring-promo-search,sql,,,3ccb4addc6
+L-100899,2026-04-23,google / cpc,remarketing-display,SQL,,,0ead74dd43
+L-100900,2026-04-23,seo,,lost,,,0f0b483935
+L-100901,2026-04-23,direct,,LOST,,,f5835c3541
+L-100902,2026-04-23,Website,,Lost,,,c1a6d62330
+L-100903,2026-04-23,Email,monthly-newsletter,LOST,,,c68a8864c7
+L-100904,04/23/2026,newsletter,monthly-newsletter,LOST,,,252547a8dc
+L-100905,2026-04-24,google / cpc,brand-search,LOST,,,813cc56af3
+L-100906,2026-04-24,Facebook Ads,lead_form_prospecting,Lost,,,704a6333e3
+L-100907,2026-04-24,Meta,LEAD_FORM_PROSPECTING,MQL,,,a131c46c9e
+L-100908,2026-04-24,Facebook Ads,spring_promo_lookalike,lost,,,562c9de90a
+L-100909,2026-04-24,instagram,retargeting-website-visitors,sql,,,1ce2901d96
+L-100910,2026-04-24,Organic Search,,LOST,,,a95f5258ab
+L-100911,2026-04-24,seo,,Lost,,,f02bde3c78
+L-100912,2026-04-24,bing organic,,Won,"$1,003.67",2026-05-11,fa86e4abac
+L-100913,2026-04-24,newsletter,monthly-newsletter,WON,1101.86,2026-05-20,241e559419
+L-100914,2026-04-24,Referral,,lost,,,31308c523d
+L-100915,2026-04-25,google,spring_promo_search,lost,,,82d9fc13b8
+L-100916,2026-04-25,google,remarketing_display,SQL,,,7ef4ac27ef
+L-100917,2026-04-25,fb,spring-promo-lookalike,Lost,,,0a957e8c66
+L-100918,2026-04-25,Organic Search,,sql,,,838073aa66
+L-100919,2026-04-25,google organic,,SQL,,,a48bf160df
+L-100920,2026-04-25,Website,,lost,,,193a4d45fd
+L-100921,2026-04-25,email campaign,monthly-newsletter,lost,,,338bc85d37
+L-100922,2026-04-26,google,Brand-Search,sql,,,ff9aa1f98b
+L-100923,2026-04-26,facebook,lead_form_prospecting,Lost,,,d5a8aa454e
+L-100924,2026-04-26,seo,,SQL,,,3062ed5403
+L-100925,2026-04-26,direct,,SQL,,,73f6419405
+L-100926,2026-04-26,referral,,Won,363.03,2026-05-29,082d798f3e
+L-100927,2026-04-27,GOOGLE,Brand-Search,Won,851.42,2026-05-22,4862c9f4fc
+L-100928,2026-04-27,Google Ads,brand_search,LOST,,,3b34b55b86
+L-100929,2026-04-27,GOOGLE,spring_promo_search,MQL,,,fd283379b8
+L-100930,2026-04-27,google,SPRING_PROMO_SEARCH,MQL,,,211c59b736
+L-100931,04/27/2026,GOOGLE,springpromo-search,Lost,,,6b8954fc3d
+L-100932,2026-04-27,Meta,LEAD_FORM_PROSPECTING,SQL,,,ebe188d3d7
+L-100933,2026-04-27,instagram,retargeting-website-visitors,lost,,,e1461633bc
+L-100934,2026-04-27,bing organic,,SQL,,,e8379e03dd
+L-100935,2026-04-27,seo,,WON,1069.44,2026-06-05,697e5533ba
+L-100936,04/27/2026,bing organic,,Lost,,,c3fe0d40b4
+L-100937,2026-04-27,bing organic,,Lost,,,1f8d85ddf1
+L-100938,2026-04-27,(direct),,mql,,,811aefff21
+L-100939,2026-04-27,google organic,,Won,2280.76,2026-06-10,faed711fe9
+L-100940,2026-04-28,GOOGLE,Brand-Search,mql,,,5761936947
+L-100941,2026-04-28,instagram,retargeting-website-visitors,sql,,,38102c01a3
+L-100942,2026-04-28,direct,,lost,,,8f529b20e0
+L-100943,2026-04-29,google / cpc,Brand-Search,sql,,,50a76c11cb
+L-100944,2026-04-29,Google Ads,spring_promo_search,sql,,,99c47dd678
+L-100945,04/29/2026,fb,lead-form-prospecting,Lost,,,9d056e3d78
+L-100946,2026-04-29,Meta,RETARGETING_WEBSITE_VISITORS,Lost,,,5147334b73
+L-100947,2026-04-29,google organic,,Lost,,,5754ce20ea
+L-100948,2026-04-29,seo,,mql,,,343e040782
+L-100949,2026-04-29,seo,,LOST,,,0d8a1055c5
+L-100950,2026-04-29,Organic Search,,LOST,,,eae81909ce
+L-100951,2026-04-30,facebook,LEAD_FORM_PROSPECTING,mql,,,15daa282b4
+L-100952,2026-04-30,Meta,LEAD_FORM_PROSPECTING,lost,,,e8c24489e1
+L-100953,04/30/2026,email campaign,monthly-newsletter,lost,,,ee6283f50f
+L-100954,2026-04-30,newsletter,monthly-newsletter,lost,,,2990cbb982
+L-100955,2026-04-30,newsletter,monthly-newsletter,SQL,,,c331b8f079
+L-100956,2026-04-30,Partner referral,,lost,,,f56fb138c2
+L-100957,2026-05-01,google / cpc,brand-search,lost,,,5eb040d75a
+L-100958,2026-05-01,google,brand-search,SQL,,,0eb24ae6e3
+L-100959,2026-05-01,GOOGLE,Brand-Search,mql,,,62a6a1cc2b
+L-100960,05/01/2026,google / cpc,brand-search,Lost,,,6ced305556
+L-100961,2026-05-01,google / cpc,REMARKETING_DISPLAY,Lost,,,4db11c377f
+L-100962,2026-05-01,fb,Lead-Form-Prospecting,LOST,,,c69296ae08
+L-100963,2026-05-01,fb,Lead-Form-Prospecting,SQL,,,58cc2b2f49
+L-100964,2026-05-01,fb,LEAD_FORM_PROSPECTING,SQL,,,24d0713f73
+L-100965,2026-05-01,facebook,SPRING_PROMO_LOOKALIKE,Lost,,,a76ab62dbf
+L-100966,2026-05-01,Organic Search,,SQL,,,fb4264e318
+L-100967,2026-05-01,seo,,Lost,,,dfe6fb61d3
+L-100968,2026-05-02,Google Ads,Brand-Search,mql,,,3c95ecec2c
+L-100969,2026-05-02,adwords,SPRING_PROMO_SEARCH,MQL,,,6001dbeb73
+L-100970,2026-05-02,facebook,lead_form_prospecting,Lost,,,735e516bf8
+L-100971,2026-05-02,Organic Search,,SQL,,,e08522496a
+L-100972,2026-05-02,bing organic,,lost,,,c892678e10
+L-100973,2026-05-02,(direct),,LOST,,,7f20bb859a
+L-100974,2026-05-02,email campaign,monthly-newsletter,MQL,,,ffac4dcd33
+L-100975,2026-05-03,adwords,REMARKETING_DISPLAY,Won,1335.46,2026-06-12,b7e900b66f
+L-100976,2026-05-03,fb,Lead-Form-Prospecting,SQL,,,97bd96bb0a
+L-100977,2026-05-03,google organic,,Won,637.02,2026-05-17,d64bfca0ca
+L-100978,05/03/2026,direct,,SQL,,,9925bdab14
+L-100979,2026-05-03,Referral,,SQL,,,cdd9606af0
+L-100980,2026-05-03,Referral,,Lost,,,b3d3e78237
+L-100981,2026-05-03,seo,,Lost,,,1455af47da
+L-100982,2026-05-04,Google Ads,brand_search,SQL,,,b4d900da4b
+L-100983,2026-05-04,google,brand-search,SQL,,,7a92efd363
+L-100984,2026-05-04,facebook,LEAD_FORM_PROSPECTING,Lost,,,b5ef4055dd
+L-100985,2026-05-04,Meta,lead_form_prospecting,SQL,,,754dd7cb5c
+L-100986,2026-05-04,Facebook Ads,lead_form_prospecting,mql,,,29a79617c4
+L-100987,2026-05-04,Facebook Ads,SPRING_PROMO_LOOKALIKE,MQL,,,1a935fe6e2
+L-100988,2026-05-04,Facebook Ads,Spring-Promo-Lookalike,lost,,,c9ada63c4b
+L-100989,2026-05-04,Facebook Ads,Retargeting-Website-Visitors,SQL,,,79f96277e5
+L-100990,2026-05-04,Email,monthly-newsletter,sql,,,4d7d169638
+L-100991,2026-05-04,Referral,,sql,,,98b01fb9f3
+L-100992,2026-05-05,Google Ads,BRAND_SEARCH,SQL,,,16a894b11e
+L-100993,2026-05-05,fb,Lead-Form-Prospecting,LOST,,,35c0c3d59e
+L-100994,2026-05-05,Facebook Ads,SPRING_PROMO_LOOKALIKE,lost,,,29a71372ab
+L-100995,2026-05-05,fb,spring-promo-lookalike,LOST,,,8f167b6ea0
+L-100996,05/05/2026,instagram,Retargeting-Website-Visitors,Lost,,,a8f1fa7e6a
+L-100997,2026-05-05,Organic Search,,lost,,,2371e64bce
+L-100998,2026-05-05,Organic Search,,mql,,,7d93baf4a3
+L-100999,2026-05-05,newsletter,monthly-newsletter,Won,3185.75,2026-05-25,8289c818d7
+L-101000,2026-05-05,Partner referral,,LOST,,,0bd1dc01e5
+L-101001,2026-05-06,adwords,brand-search,lost,,,8d9a262279
+L-101002,2026-05-06,Google Ads,Brand-Search,LOST,,,97374e6538
+L-101003,2026-05-06,fb,lead_form_prospecting,lost,,,de2575dbd1
+L-101004,2026-05-06,Meta,LEAD_FORM_PROSPECTING,LOST,,,39cc501bea
+L-101005,2026-05-06,fb,lead_form_prospecting,LOST,,,02460db751
+L-101006,2026-05-06,facebook,retargeting-website-visitors,SQL,,,c0f24e7fd6
+L-101007,2026-05-06,Organic Search,,lost,,,af026e6d11
+L-101008,2026-05-06,(direct),,MQL,,,242059ad46
+L-101009,2026-05-06,newsletter,monthly-newsletter,lost,,,eb0d888933
+L-101010,2026-05-06,email campaign,monthly-newsletter,sql,,,a3b9b513c7
+L-101011,2026-05-06,Referral,,Lost,,,ad3fc5c786
+L-101012,2026-05-06,referral,,MQL,,,6b9bd3f580
+L-101013,2026-05-07,google / cpc,brand_search,WON,1800.54,2026-05-24,f3469c558b
+L-101014,2026-05-07,google / cpc,BRAND_SEARCH,WON,401.88,2026-06-22,856d820335
+L-101015,2026-05-07,fb,lead-form-prospecting,LOST,,,f1e15d6e51
+L-101016,2026-05-07,Meta,lead-form-prospecting,SQL,,,af87324f52
+L-101017,2026-05-07,Facebook Ads,Lead-Form-Prospecting,sql,,,0a9bf41cc6
+L-101018,05/07/2026,instagram,Retargeting-Website-Visitors,Lost,,,4b7bae0f3b
+L-101019,2026-05-07,seo,,MQL,,,f5eee06433
+L-101020,2026-05-07,Email,monthly-newsletter,MQL,,,d99e24c724
+L-101021,05/08/2026,google / cpc,Brand-Search,LOST,,,662fa80808
+L-101022,2026-05-08,google / cpc,Brand-Search,lost,,,025ac2a176
+L-101023,2026-05-08,google,brand_search,MQL,,,6e19f145cc
+L-101024,2026-05-08,GOOGLE,Brand-Search,lost,,,327df6bc1d
+L-101025,2026-05-08,GOOGLE,springpromo-search,Lost,,,5f65363c77
+L-101026,2026-05-08,google / cpc,competitor-search,lost,,,5b017cc74e
+L-101027,2026-05-08,GOOGLE,remarketing_display,Lost,,,aa290a3d67
+L-101028,2026-05-08,fb,lead-form-prospecting,LOST,,,80665e467f
+L-101029,2026-05-08,seo,,LOST,,,c447f8b6f1
+L-101030,2026-05-08,seo,,MQL,,,dd1d71f339
+L-101031,2026-05-08,Organic Search,,Lost,,,fe4376bff9
+L-101032,2026-05-08,Email,monthly-newsletter,Lost,,,cfc86022c4
+L-101033,2026-05-08,referral,,lost,,,2e9c711439
+L-101034,2026-05-09,GOOGLE,Brand-Search,SQL,,,0966ba7e51
+L-101035,2026-05-09,Google Ads,spring_promo_search,LOST,,,b34e733dcc
+L-101036,2026-05-09,fb,lead_form_prospecting,Lost,,,ae037f5347
+L-101037,05/09/2026,fb,spring_promo_lookalike,MQL,,,a63cfe18e9
+L-101038,2026-05-09,Meta,retargeting_website_visitors,Lost,,,30d141b9e4
+L-101039,2026-05-09,instagram,retargeting_website_visitors,lost,,,b43163b274
+L-101040,2026-05-09,google organic,,LOST,,,b94d2d8efd
+L-101041,2026-05-09,direct,,SQL,,,b888973a4a
+L-101042,2026-05-09,newsletter,monthly-newsletter,MQL,,,8c6b0ffa79
+L-101043,05/10/2026,google / cpc,springpromo-search,lost,,,4699622263
+L-101044,2026-05-10,GOOGLE,Remarketing-Display,LOST,,,2f34f902b7
+L-101045,2026-05-10,fb,LEAD_FORM_PROSPECTING,SQL,,,44b5502e2b
+L-101046,2026-05-10,facebook,spring_promo_lookalike,MQL,,,22ed601f49
+L-101047,2026-05-10,instagram,Retargeting-Website-Visitors,sql,,,b4f2491816
+L-101048,2026-05-10,Organic Search,,SQL,,,fc531b49d8
+L-101049,2026-05-10,direct,,SQL,,,5bd2ed3196
+L-101050,05/10/2026,Email,monthly-newsletter,lost,,,412d3e854b
+L-101051,2026-05-10,Email,monthly-newsletter,SQL,,,04f8bb1616
+L-101052,2026-05-10,Email,monthly-newsletter,LOST,,,a889924e2d
+L-101053,2026-05-10,Referral,,MQL,,,95c7cfb659
+L-101054,2026-05-10,Referral,,sql,,,b81b3fd4b0
+L-101055,2026-05-10,(direct),,Won,$509.41,2026-05-26,f3469c558b
+L-101056,2026-05-11,google / cpc,Brand-Search,lost,,,348d0653e2
+L-101057,2026-05-11,google / cpc,BRAND_SEARCH,Lost,,,71d11ce313
+L-101058,2026-05-11,google,Remarketing-Display,sql,,,1224bde1a8
+L-101059,2026-05-11,Meta,Lead-Form-Prospecting,LOST,,,03d399956c
+L-101060,2026-05-11,instagram,spring-promo-lookalike,Lost,,,02f7636b4d
+L-101061,2026-05-11,Meta,retargeting-website-visitors,Won,1127.91,2026-06-22,277a99bd76
+L-101062,2026-05-11,google organic,,mql,,,0bd32e4757
+L-101063,05/11/2026,direct,,SQL,,,e282f47196
+L-101064,2026-05-11,Referral,,SQL,,,626d58bf63
+L-101065,2026-05-12,adwords,BRAND_SEARCH,lost,,,b7e25c7f9c
+L-101066,2026-05-12,google,Brand-Search,Lost,,,e6d2a20765
+L-101067,2026-05-12,google,Competitor-Search,MQL,,,9f4d334878
+L-101068,2026-05-12,Google Ads,REMARKETING_DISPLAY,SQL,,,13cc76864a
+L-101069,2026-05-12,Facebook Ads,LEAD_FORM_PROSPECTING,LOST,,,baf5a7620d
+L-101070,2026-05-12,facebook,lead-form-prospecting,lost,,,25474a3674
+L-101071,2026-05-12,fb,lead_form_prospecting,SQL,,,5217278924
+L-101072,2026-05-12,fb,spring-promo-lookalike,lost,,,55a2f87dea
+L-101073,2026-05-12,Meta,spring_promo_lookalike,SQL,,,cd23627835
+L-101074,05/12/2026,Organic Search,,sql,,,3400bbd543
+L-101075,2026-05-12,seo,,lost,,,d9fe709416
+L-101076,2026-05-12,bing organic,,Lost,,,5c04643f52
+L-101077,2026-05-12,email campaign,monthly-newsletter,mql,,,5c596ed71c
+L-101078,2026-05-13,adwords,Spring-Promo-Search,MQL,,,6cf7048d14
+L-101079,2026-05-13,facebook,lead-form-prospecting,mql,,,02290c9e51
+L-101080,2026-05-13,Meta,LEAD_FORM_PROSPECTING,LOST,,,d56579dc22
+L-101081,2026-05-13,facebook,LEAD_FORM_PROSPECTING,mql,,,ae6c726915
+L-101082,2026-05-13,instagram,Spring-Promo-Lookalike,LOST,,,f3fa59607b
+L-101083,2026-05-13,facebook,SPRING_PROMO_LOOKALIKE,won,821.15,2026-05-30,be2008bd4c
+L-101084,05/13/2026,Organic Search,,LOST,,,5fcda7a451
+L-101085,2026-05-13,bing organic,,LOST,,,6ca58aabb5
+L-101086,2026-05-13,Website,,mql,,,5c13eb4358
+L-101087,2026-05-14,GOOGLE,Brand-Search,lost,,,e8c1ab6398
+L-101088,2026-05-14,fb,LEAD_FORM_PROSPECTING,Lost,,,a0e29cb897
+L-101089,2026-05-14,Organic Search,,Lost,,,fea0b6d265
+L-101090,2026-05-14,Organic Search,,Lost,,,187f5da7f8
+L-101091,2026-05-14,Website,,LOST,,,4fded64d2a
+L-101092,05/15/2026,GOOGLE,brand_search,MQL,,,11295642c6
+L-101093,2026-05-15,google,spring-promo-search,LOST,,,eca6798ab0
+L-101094,2026-05-15,adwords,Competitor-Search,Lost,,,7021051c60
+L-101095,2026-05-15,Google Ads,Remarketing-Display,MQL,,,bd0e9b65bb
+L-101096,2026-05-15,google,remarketing-display,MQL,,,3eca6425fc
+L-101097,2026-05-15,instagram,lead_form_prospecting,lost,,,df63629509
+L-101098,2026-05-15,Facebook Ads,LEAD_FORM_PROSPECTING,won,289.63,2026-06-04,ab7657e37c
+L-101099,2026-05-15,Meta,Spring-Promo-Lookalike,lost,,,6ec4a9d8ac
+L-101100,2026-05-15,Meta,SPRING_PROMO_LOOKALIKE,Lost,,,663310880a
+L-101101,2026-05-15,facebook,SPRING_PROMO_LOOKALIKE,LOST,,,1054270925
+L-101102,2026-05-15,bing organic,,SQL,,,ceefbbd216
+L-101103,2026-05-15,referral,,Lost,,,05de36992f
+L-101104,2026-05-16,google / cpc,springpromo-search,lost,,,e517aa3aee
+L-101105,2026-05-16,google / cpc,Competitor-Search,lost,,,f72922ecb0
+L-101106,2026-05-16,Meta,lead_form_prospecting,lost,,,acf8505ae9
+L-101107,05/16/2026,Facebook Ads,spring-promo-lookalike,LOST,,,fabee6b06e
+L-101108,2026-05-16,Partner referral,,lost,,,d45a2a83bd
+L-101109,2026-05-17,google / cpc,BRAND_SEARCH,sql,,,5f6daa8c7e
+L-101110,2026-05-17,instagram,RETARGETING_WEBSITE_VISITORS,SQL,,,84d113b5ff
+L-101111,2026-05-17,seo,,sql,,,64f936a968
+L-101112,2026-05-17,bing organic,,WON,1973.25,2026-05-30,9d31523136
+L-101113,2026-05-17,Organic Search,,Lost,,,64a4f9a67f
+L-101114,2026-05-17,(direct),,sql,,,6d93ee36ee
+L-101115,2026-05-17,(direct),,Lost,,,f020fda784
+L-101116,2026-05-18,Google Ads,brand-search,won,1384.59,2026-06-30,20cd199b5e
+L-101117,2026-05-18,google / cpc,BRAND_SEARCH,SQL,,,1e8116fd6c
+L-101118,2026-05-18,GOOGLE,BRAND_SEARCH,WON,443.14,2026-07-06,93a1a61f32
+L-101119,2026-05-18,Facebook Ads,lead-form-prospecting,LOST,,,241b696031
+L-101120,2026-05-18,fb,Spring-Promo-Lookalike,LOST,,,f57c8c65ab
+L-101121,05/18/2026,(direct),,LOST,,,bd85915036
+L-101122,2026-05-18,Email,monthly-newsletter,LOST,,,079b2a1376
+L-101123,2026-05-18,Partner referral,,SQL,,,0589344b06
+L-101124,2026-05-19,google / cpc,brand_search,WON,507.4,2026-06-17,53078d27e5
+L-101125,2026-05-19,google,COMPETITOR_SEARCH,LOST,,,951a574cee
+L-101126,2026-05-19,instagram,SPRING_PROMO_LOOKALIKE,lost,,,cf2e0e343d
+L-101127,2026-05-19,Meta,retargeting_website_visitors,LOST,,,5102774ef3
+L-101128,2026-05-19,Organic Search,,LOST,,,4862b61594
+L-101129,2026-05-19,Organic Search,,won,945.53,2026-06-30,369a0fb0b8
+L-101130,2026-05-19,bing organic,,SQL,,,3786faaa83
+L-101131,2026-05-19,Website,,won,1570.93,2026-06-19,f29b9f9efe
+L-101132,2026-05-19,newsletter,monthly-newsletter,won,1538.56,2026-06-05,921327adb9
+L-101133,2026-05-19,email campaign,monthly-newsletter,SQL,,,a5e485a118
+L-101134,2026-05-20,google,brand-search,SQL,,,46fd81a925
+L-101135,2026-05-20,adwords,Competitor-Search,LOST,,,7811c7beb2
+L-101136,2026-05-20,instagram,Spring-Promo-Lookalike,MQL,,,3016884399
+L-101137,2026-05-20,Facebook Ads,Spring-Promo-Lookalike,mql,,,e6b95f22d5
+L-101138,2026-05-20,fb,retargeting-website-visitors,MQL,,,b0544ee743
+L-101139,2026-05-20,seo,,lost,,,75955d3078
+L-101140,2026-05-20,direct,,LOST,,,c025e36ccd
+L-101141,2026-05-20,Referral,,lost,,,1fab117736
+L-101142,2026-05-21,google,spring_promo_search,MQL,,,a83e0c5ec5
+L-101143,05/21/2026,adwords,REMARKETING_DISPLAY,Lost,,,5deaacabb4
+L-101144,2026-05-21,Facebook Ads,Lead-Form-Prospecting,lost,,,7625b4c7aa
+L-101145,2026-05-21,fb,lead-form-prospecting,lost,,,1be04e6585
+L-101146,05/21/2026,seo,,LOST,,,982d389d1f
+L-101147,2026-05-21,google organic,,lost,,,8746a3110a
+L-101148,2026-05-21,newsletter,monthly-newsletter,lost,,,f53fbacf5f
+L-101149,2026-05-21,Partner referral,,sql,,,09e5228d31
+L-101150,2026-05-22,GOOGLE,BRAND_SEARCH,SQL,,,b7b3133c8e
+L-101151,2026-05-22,GOOGLE,Spring-Promo-Search,lost,,,58341d85cd
+L-101152,05/22/2026,google,SPRING_PROMO_SEARCH,LOST,,,49a30bd3b5
+L-101153,2026-05-22,GOOGLE,spring-promo-search,SQL,,,98b4b2ce14
+L-101154,2026-05-22,Meta,lead-form-prospecting,SQL,,,1c78fa3b84
+L-101155,2026-05-22,instagram,Lead-Form-Prospecting,lost,,,d10b90b03d
+L-101156,2026-05-22,Facebook Ads,lead-form-prospecting,lost,,,910473b982
+L-101157,2026-05-22,facebook,spring_promo_lookalike,LOST,,,55bc76b752
+L-101158,2026-05-22,google organic,,LOST,,,a3ba6c557c
+L-101159,2026-05-22,bing organic,,LOST,,,25054e6210
+L-101160,2026-05-22,seo,,Lost,,,69fa87fba5
+L-101161,2026-05-22,newsletter,monthly-newsletter,SQL,,,933e8ee36a
+L-101162,05/23/2026,Google Ads,brand_search,MQL,,,46f727ee90
+L-101163,2026-05-23,GOOGLE,brand_search,Won,485.99,2026-06-08,a0e08c82ea
+L-101164,2026-05-23,google,remarketing_display,LOST,,,4af777c816
+L-101165,2026-05-23,instagram,Lead-Form-Prospecting,MQL,,,4e7d05955b
+L-101166,2026-05-23,facebook,retargeting_website_visitors,lost,,,79083a1c27
+L-101167,2026-05-23,seo,,SQL,,,e4191f9e05
+L-101168,2026-05-23,(direct),,mql,,,2c4f8c61b9
+L-101169,2026-05-23,direct,,lost,,,6f905c3fd9
+L-101170,2026-05-24,adwords,BRAND_SEARCH,LOST,,,ed9110f698
+L-101171,2026-05-24,google / cpc,springpromo-search,sql,,,ef80fa07e3
+L-101172,2026-05-24,Google Ads,Competitor-Search,Won,428.89,2026-06-30,c116a34833
+L-101173,2026-05-24,Meta,LEAD_FORM_PROSPECTING,Lost,,,fcd473f3b5
+L-101174,2026-05-24,fb,Spring-Promo-Lookalike,LOST,,,ac95a97dd7
+L-101175,2026-05-24,Organic Search,,Won,982.08,2026-06-08,00113038f5
+L-101176,2026-05-24,direct,,MQL,,,188513176c
+L-101177,2026-05-24,direct,,mql,,,343f48e5f0
+L-101178,2026-05-24,newsletter,monthly-newsletter,sql,,,71817c6779
+L-101179,2026-05-25,Google Ads,Brand-Search,lost,,,d242a1279b
+L-101180,2026-05-25,google,spring_promo_search,Won,"$2,267.44",2026-06-09,822bb7f146
+L-101181,2026-05-25,adwords,spring-promo-search,LOST,,,b3bdddbd36
+L-101182,2026-05-25,adwords,Remarketing-Display,LOST,,,a508b9b2e9
+L-101183,2026-05-25,Meta,lead_form_prospecting,lost,,,db8029d633
+L-101184,2026-05-25,Facebook Ads,lead-form-prospecting,SQL,,,80dc6bf2c8
+L-101185,05/25/2026,facebook,spring_promo_lookalike,LOST,,,b775a09875
+L-101186,2026-05-25,seo,,lost,,,94f487a21f
+L-101187,2026-05-25,seo,,Lost,,,95591cc4b6
+L-101188,2026-05-25,newsletter,monthly-newsletter,lost,,,3b28bfffdd
+L-101189,2026-05-25,Referral,,Won,794.75,2026-06-12,adef29f413
+L-101920,2026-08-15,GOOGLE,Brand-Search,lost,,,b484c84c23
+L-101190,2026-05-26,google / cpc,brand_search,Lost,,,1a3c92f1ab
+L-101191,2026-05-26,google / cpc,Brand-Search,MQL,,,e1e658eb6a
+L-101192,2026-05-26,instagram,LEAD_FORM_PROSPECTING,LOST,,,ae2f701b32
+L-101193,2026-05-26,facebook,spring-promo-lookalike,SQL,,,8fe65664ac
+L-101194,2026-05-26,bing organic,,sql,,,ec4a36a7c0
+L-101195,2026-05-26,Organic Search,,SQL,,,40d4018a45
+L-101196,05/26/2026,(direct),,LOST,,,dfdf5864d5
+L-101197,2026-05-26,Email,monthly-newsletter,Lost,,,9388cfffa2
+L-101198,2026-05-26,referral,,Won,303.0,2026-06-15,809c7ab4e3
+L-101199,2026-05-27,GOOGLE,brand_search,Lost,,,eaefda70bf
+L-101200,05/27/2026,GOOGLE,BRAND_SEARCH,MQL,,,43fc24a159
+L-101201,2026-05-27,google / cpc,BRAND_SEARCH,SQL,,,07a73a366e
+L-101202,2026-05-27,google / cpc,COMPETITOR_SEARCH,Lost,,,09ceb7803e
+L-101203,2026-05-27,Meta,lead_form_prospecting,mql,,,060e2bd8c9
+L-101204,2026-05-27,Meta,Lead-Form-Prospecting,mql,,,c8c60b846e
+L-101205,05/27/2026,instagram,Spring-Promo-Lookalike,MQL,,,8c6d44f723
+L-101206,2026-05-27,bing organic,,MQL,,,89cb0de65c
+L-101207,2026-05-27,seo,,SQL,,,0b916ba250
+L-101208,2026-05-27,direct,,lost,,,3fb8469295
+L-101209,2026-05-27,email campaign,monthly-newsletter,MQL,,,70207073f0
+L-101210,2026-05-28,GOOGLE,Brand-Search,mql,,,214adb8f79
+L-101211,2026-05-28,adwords,BRAND_SEARCH,MQL,,,659b2aeea6
+L-101212,2026-05-28,google / cpc,spring_promo_search,won,$766.96,2026-07-14,b6718bf53a
+L-101213,2026-05-28,google / cpc,spring_promo_search,sql,,,f14d7efc8e
+L-101214,2026-05-28,Facebook Ads,Lead-Form-Prospecting,SQL,,,d67fb866b2
+L-101215,2026-05-28,Meta,Spring-Promo-Lookalike,MQL,,,0b71ab4711
+L-101216,2026-05-28,Facebook Ads,spring_promo_lookalike,LOST,,,3439757433
+L-101217,2026-05-28,instagram,RETARGETING_WEBSITE_VISITORS,WON,888.13,2026-06-08,e4c125798e
+L-101218,2026-05-28,Organic Search,,sql,,,c86d73dd1d
+L-101219,2026-05-28,seo,,Lost,,,edbaae905c
+L-101220,2026-05-28,(direct),,MQL,,,8d1bf53332
+L-101221,2026-05-28,Referral,,won,$946.37,2026-07-14,49ad8f6932
+L-101222,2026-05-28,Organic Search,,MQL,,,6f905c3fd9
+L-101223,2026-05-29,GOOGLE,Spring-Promo-Search,Lost,,,3fffb1c192
+L-101224,2026-05-29,Meta,lead_form_prospecting,lost,,,9ce5a4b1b4
+L-101225,2026-05-29,Meta,SPRING_PROMO_LOOKALIKE,mql,,,a79e31ecfd
+L-101226,2026-05-29,bing organic,,won,1106.14,2026-07-03,990b73a040
+L-101227,2026-05-29,Organic Search,,mql,,,593c1517fc
+L-101228,2026-05-29,seo,,LOST,,,131bf2235c
+L-101229,2026-05-29,email campaign,monthly-newsletter,lost,,,5f92037fc2
+L-101230,2026-05-29,Referral,,Won,891.74,2026-06-25,d2d44260d2
+L-101231,2026-05-30,adwords,springpromo-search,MQL,,,ee4a76a0ea
+L-101232,2026-05-30,Facebook Ads,SPRING_PROMO_LOOKALIKE,MQL,,,743b1ba723
+L-101233,2026-05-30,Meta,spring_promo_lookalike,Lost,,,bf5097ce46
+L-101234,2026-05-30,Website,,Lost,,,e8c6c55054
+L-101235,2026-05-30,(direct),,lost,,,ac68599dc4
+L-101236,2026-05-31,GOOGLE,BRAND_SEARCH,SQL,,,25fbb61ff7
+L-101237,2026-05-31,google / cpc,SPRING_PROMO_SEARCH,MQL,,,de205b9db8
+L-101238,2026-05-31,adwords,REMARKETING_DISPLAY,lost,,,1b9ddb6fea
+L-101239,2026-05-31,Referral,,sql,,,c1518e58fd
+L-101240,2026-06-01,GOOGLE,brand_search,LOST,,,6e35ef2b60
+L-101241,2026-06-01,google / cpc,brand-search,lost,,,4784e6078f
+L-101242,2026-06-01,adwords,Competitor-Search,LOST,,,fd4269f091
+L-101243,2026-06-01,google / cpc,REMARKETING_DISPLAY,Lost,,,9907006af3
+L-101244,2026-06-01,fb,retargeting-website-visitors,lost,,,437e45fee4
+L-101245,2026-06-01,Facebook Ads,webinar-signup,sql,,,5581ceb20e
+L-101246,2026-06-02,GOOGLE,BRAND_SEARCH,won,"$1,213.00",2026-07-04,96230a37e5
+L-101247,06/02/2026,Facebook Ads,LEAD_FORM_PROSPECTING,lost,,,ab4ac81bda
+L-101248,2026-06-02,Facebook Ads,retargeting-website-visitors,lost,,,537279ec9e
+L-101249,06/02/2026,Organic Search,,Lost,,,e3371132b7
+L-101250,2026-06-02,seo,,Won,468.91,2026-06-22,c8d9da5f47
+L-101251,2026-06-02,bing organic,,sql,,,0f68b49b00
+L-101252,2026-06-02,Partner referral,,won,1164.0,2026-06-13,e942bd31c4
+L-101253,2026-06-03,GOOGLE,BRAND_SEARCH,Lost,,,6872984bb6
+L-101254,2026-06-03,fb,webinar-signup,SQL,,,1fbffa749e
+L-101255,2026-06-03,google organic,,Won,1073.56,2026-07-09,8112ea7890
+L-101256,06/03/2026,google organic,,LOST,,,b4b8dc6390
+L-101257,2026-06-03,direct,,Lost,,,be03c61e18
+L-101258,2026-06-03,Email,monthly-newsletter,LOST,,,1826df7b57
+L-101259,2026-06-04,instagram,LEAD_FORM_PROSPECTING,Lost,,,554f842010
+L-101260,2026-06-04,Meta,Retargeting-Website-Visitors,MQL,,,9d6737cac9
+L-101261,2026-06-04,facebook,WEBINAR_SIGNUP,SQL,,,689946601e
+L-101262,2026-06-04,Facebook Ads,webinar-signup,SQL,,,01df15e667
+L-101263,2026-06-04,Facebook Ads,webinar-signup,sql,,,b044a524d9
+L-101264,2026-06-04,Organic Search,,lost,,,3ca6ea0997
+L-101265,2026-06-04,google organic,,Lost,,,765263f8e0
+L-101266,2026-06-04,Referral,,Won,794.1,2026-07-05,13b30269aa
+L-101267,2026-06-05,Google Ads,Brand-Search,LOST,,,de7006a2c6
+L-101268,2026-06-05,fb,lead_form_prospecting,MQL,,,409ac1ad69
+L-101269,2026-06-05,facebook,lead_form_prospecting,LOST,,,7678dc340b
+L-101270,2026-06-05,fb,Lead-Form-Prospecting,lost,,,ef35eb0106
+L-101271,2026-06-05,Meta,LEAD_FORM_PROSPECTING,SQL,,,ed54867db3
+L-101272,2026-06-05,facebook,RETARGETING_WEBSITE_VISITORS,Lost,,,b34fd4c793
+L-101273,2026-06-05,Meta,RETARGETING_WEBSITE_VISITORS,sql,,,33300b6e7b
+L-101274,2026-06-05,Facebook Ads,webinar-signup,Lost,,,e28f24da7e
+L-101275,2026-06-05,instagram,WEBINAR_SIGNUP,MQL,,,5839dd11e1
+L-101276,2026-06-05,Facebook Ads,webinar-signup,Lost,,,03a0fa7665
+L-101277,2026-06-05,seo,,lost,,,c49fdf4b1b
+L-101278,2026-06-06,google / cpc,brand_search,Lost,,,201a31c87e
+L-101279,2026-06-06,facebook,Retargeting-Website-Visitors,SQL,,,1487db0168
+L-101280,2026-06-06,seo,,Lost,,,5dddbb3fa4
+L-101281,2026-06-06,google organic,,LOST,,,77daf9ae1b
+L-101282,2026-06-06,Email,monthly-newsletter,Won,1099.07,2026-06-29,ffe054dba1
+L-101283,2026-06-06,Referral,,won,1105.09,2026-07-14,2d5fcbf482
+L-101284,2026-06-07,Google Ads,brand-search,LOST,,,4f96107189
+L-101285,2026-06-07,google / cpc,remarketing-display,mql,,,2c7d845537
+L-101286,2026-06-07,fb,lead-form-prospecting,SQL,,,21d9d76878
+L-101287,2026-06-07,Meta,RETARGETING_WEBSITE_VISITORS,mql,,,04bcc9c2e6
+L-101288,2026-06-07,Organic Search,,SQL,,,712c2e8ba0
+L-101289,2026-06-07,Organic Search,,LOST,,,460b64e782
+L-101290,2026-06-07,referral,,WON,2375.57,2026-06-24,d6d79570be
+L-101291,2026-06-08,google,BRAND_SEARCH,WON,$550.69,2026-07-04,b2d60b04a9
+L-101292,2026-06-08,google,COMPETITOR_SEARCH,LOST,,,02c9eaa5b9
+L-101293,2026-06-08,fb,RETARGETING_WEBSITE_VISITORS,sql,,,595d15c129
+L-101294,2026-06-08,Facebook Ads,webinar-signup,LOST,,,b3fe66c4fa
+L-101295,2026-06-08,Meta,webinar-signup,LOST,,,586f110436
+L-101296,06/08/2026,google organic,,lost,,,d48d366459
+L-101297,2026-06-08,google organic,,Lost,,,cbbe3de265
+L-101298,2026-06-08,bing organic,,WON,1802.58,2026-07-02,1744d9ea2d
+L-101299,2026-06-08,direct,,MQL,,,7737df8dfb
+L-101300,2026-06-08,email campaign,monthly-newsletter,SQL,,,a8845c10ea
+L-101301,2026-06-08,Email,monthly-newsletter,WON,1532.62,2026-06-17,2fa190aa44
+L-101302,2026-06-08,Email,monthly-newsletter,Lost,,,2379a759de
+L-101303,2026-06-08,Organic Search,,sql,,,43fc24a159
+L-101304,2026-06-09,adwords,brand_search,WON,2159.28,2026-07-08,de5bdfd4ce
+L-101305,2026-06-09,Facebook Ads,lead-form-prospecting,LOST,,,ede69f1f78
+L-101306,2026-06-09,Facebook Ads,Lead-Form-Prospecting,lost,,,1b81c82e2b
+L-101307,2026-06-09,Organic Search,,mql,,,4d2c0cad5c
+L-101308,06/09/2026,Website,,lost,,,34db964db1
+L-101309,2026-06-09,referral,,mql,,,5fc68e47b0
+L-101310,2026-06-10,Meta,lead-form-prospecting,MQL,,,9c00684d9c
+L-101311,2026-06-10,Meta,webinar_signup,WON,643.58,2026-07-26,6529ddf229
+L-101312,2026-06-10,fb,Webinar-Signup,lost,,,84aeadd1dc
+L-101313,2026-06-10,instagram,webinar_signup,LOST,,,1bd59042df
+L-101314,2026-06-10,seo,,Lost,,,29032124e8
+L-101315,2026-06-10,bing organic,,LOST,,,2051abac77
+L-101316,2026-06-10,Organic Search,,SQL,,,81931e5f89
+L-101317,2026-06-10,referral,,LOST,,,6c66d6089e
+L-101318,2026-06-11,GOOGLE,competitor_search,Lost,,,62c275da34
+L-101319,2026-06-11,Google Ads,remarketing_display,MQL,,,ba9d5130ae
+L-101320,2026-06-11,Facebook Ads,lead-form-prospecting,sql,,,566cfad76f
+L-101321,06/11/2026,fb,webinar_signup,SQL,,,46e489149f
+L-101322,2026-06-11,Facebook Ads,WEBINAR_SIGNUP,SQL,,,f8586b3c22
+L-101323,2026-06-11,bing organic,,SQL,,,bbeea90156
+L-101324,2026-06-11,seo,,SQL,,,86d20b58cf
+L-101325,2026-06-11,seo,,LOST,,,7591ae757c
+L-101326,2026-06-11,direct,,LOST,,,2509cd33a6
+L-101327,2026-06-11,Referral,,sql,,,fa833bde78
+L-101328,2026-06-12,google / cpc,brand_search,SQL,,,f32f160f3d
+L-101329,2026-06-12,adwords,Competitor-Search,lost,,,da8a063bf5
+L-101330,2026-06-12,GOOGLE,remarketing_display,LOST,,,9a0bb5c276
+L-101331,2026-06-12,instagram,lead-form-prospecting,SQL,,,76445d9a87
+L-101332,06/12/2026,Meta,lead_form_prospecting,mql,,,ca995d455b
+L-101333,2026-06-12,Organic Search,,mql,,,4163db0dea
+L-101334,2026-06-13,Google Ads,Brand-Search,Lost,,,4a4dd516c8
+L-101335,2026-06-13,instagram,RETARGETING_WEBSITE_VISITORS,mql,,,a2c30240d5
+L-101336,2026-06-13,facebook,Webinar-Signup,Lost,,,496669f679
+L-101337,2026-06-13,fb,webinar-signup,sql,,,8800dab7f8
+L-101338,06/13/2026,Organic Search,,Won,$735.97,2026-07-23,a794853923
+L-101339,2026-06-13,bing organic,,mql,,,f96b08984b
+L-101340,2026-06-13,seo,,SQL,,,696b13b71d
+L-101341,06/13/2026,seo,,WON,625.79,2026-07-22,a2305a1bef
+L-101342,2026-06-13,(direct),,LOST,,,9e9c15b25e
+L-101343,2026-06-13,Email,monthly-newsletter,Lost,,,bb9211d6cc
+L-101344,2026-06-14,facebook,Retargeting-Website-Visitors,Lost,,,f56ac66272
+L-101345,2026-06-14,instagram,WEBINAR_SIGNUP,Lost,,,b9d3e7acd9
+L-101346,2026-06-14,email campaign,monthly-newsletter,MQL,,,94d3422e50
+L-101347,2026-06-14,Partner referral,,Lost,,,cac0ea7a67
+L-101348,2026-06-15,google,BRAND_SEARCH,lost,,,7bcba95e23
+L-101349,2026-06-15,GOOGLE,Brand-Search,Lost,,,4335c82133
+L-101350,2026-06-15,fb,LEAD_FORM_PROSPECTING,lost,,,20b1f0ed9b
+L-101351,2026-06-15,Facebook Ads,retargeting_website_visitors,WON,2007.55,2026-06-28,420316cde5
+L-101352,2026-06-15,Facebook Ads,RETARGETING_WEBSITE_VISITORS,lost,,,b85d39b505
+L-101353,2026-06-15,Organic Search,,Lost,,,e57be75206
+L-101354,2026-06-15,google organic,,Lost,,,03613f50db
+L-101355,2026-06-15,(direct),,SQL,,,4f398e2497
+L-101356,2026-06-15,newsletter,monthly-newsletter,sql,,,c79bcfe969
+L-101357,2026-06-16,GOOGLE,BRAND_SEARCH,MQL,,,d8bf0aabdf
+L-101358,2026-06-16,google,remarketing-display,SQL,,,b03a747c44
+L-101359,2026-06-16,Facebook Ads,Webinar-Signup,lost,,,7c9929c7c7
+L-101360,2026-06-16,bing organic,,mql,,,9631de54f6
+L-101361,2026-06-16,bing organic,,LOST,,,a2ce46abf3
+L-101362,2026-06-16,Organic Search,,LOST,,,c19d4a305f
+L-101363,2026-06-16,(direct),,LOST,,,68c12adc55
+L-101364,2026-06-16,Partner referral,,mql,,,4883a2a06f
+L-101365,2026-06-17,GOOGLE,brand_search,MQL,,,808faf04ba
+L-101366,2026-06-17,GOOGLE,COMPETITOR_SEARCH,mql,,,7e78731a4e
+L-101367,2026-06-17,instagram,lead_form_prospecting,LOST,,,9ced7403c6
+L-101368,2026-06-17,fb,retargeting_website_visitors,won,1410.08,2026-07-13,79fb2cef68
+L-101369,2026-06-17,facebook,Retargeting-Website-Visitors,SQL,,,98a74b2973
+L-101370,06/17/2026,Facebook Ads,Webinar-Signup,LOST,,,ba556ed0d1
+L-101371,2026-06-17,Facebook Ads,Webinar-Signup,lost,,,d45a9b63f8
+L-101372,2026-06-17,Meta,WEBINAR_SIGNUP,mql,,,50bec6573b
+L-101373,2026-06-17,fb,Webinar-Signup,MQL,,,4e73200e30
+L-101374,2026-06-17,Organic Search,,WON,902.94,2026-07-25,cea552abc6
+L-101375,2026-06-17,Organic Search,,SQL,,,f923d2789d
+L-101376,06/17/2026,seo,,mql,,,c474f6b97e
+L-101377,2026-06-17,Website,,won,1914.96,2026-07-02,3533c43cd1
+L-101378,2026-06-18,google / cpc,BRAND_SEARCH,LOST,,,33bd303739
+L-101379,2026-06-18,fb,lead_form_prospecting,SQL,,,df26da916c
+L-101380,2026-06-18,instagram,Webinar-Signup,LOST,,,72c5cfdce6
+L-101381,2026-06-18,Meta,Webinar-Signup,LOST,,,e2bf4d4bd8
+L-101382,2026-06-18,Facebook Ads,WEBINAR_SIGNUP,LOST,,,2f36fdf910
+L-101383,2026-06-18,seo,,lost,,,b4f8b03457
+L-101384,2026-06-18,direct,,SQL,,,05eec432d0
+L-101385,2026-06-18,(direct),,LOST,,,1e23e8bb05
+L-101386,2026-06-18,Referral,,SQL,,,87d4e89dd0
+L-101387,2026-06-19,GOOGLE,Remarketing-Display,SQL,,,afc461aac1
+L-101388,2026-06-19,instagram,lead_form_prospecting,lost,,,93a5d8d541
+L-101389,2026-06-19,Meta,Retargeting-Website-Visitors,Lost,,,422686d5c6
+L-101390,2026-06-19,Meta,WEBINAR_SIGNUP,lost,,,e1e4ab9bae
+L-101391,2026-06-19,instagram,webinar-signup,Lost,,,deb703fa9f
+L-101392,2026-06-19,seo,,LOST,,,0ad83e262a
+L-101393,06/19/2026,google organic,,WON,838.11,2026-07-31,20c78ae6ce
+L-101394,2026-06-19,seo,,LOST,,,598a426ff0
+L-101395,2026-06-19,(direct),,SQL,,,ed50b9e04a
+L-101396,2026-06-19,direct,,lost,,,a83ae8160a
+L-101397,2026-06-19,Email,monthly-newsletter,LOST,,,fd6c9dda26
+L-101398,2026-06-19,Referral,,WON,968.86,2026-07-14,3b45655d2d
+L-101399,2026-06-20,Facebook Ads,retargeting_website_visitors,Won,593.39,2026-07-19,4ff21b7a7f
+L-101400,2026-06-20,Meta,WEBINAR_SIGNUP,Lost,,,a5bac8f92f
+L-101401,06/20/2026,Meta,Webinar-Signup,Lost,,,52e5b77f49
+L-101402,2026-06-20,instagram,webinar-signup,lost,,,240b9d55cd
+L-101403,2026-06-20,facebook,WEBINAR_SIGNUP,LOST,,,3fd8f02d41
+L-101404,2026-06-20,seo,,won,1646.3,2026-07-12,c37845a524
+L-101405,2026-06-20,bing organic,,MQL,,,0f09fb4d4b
+L-101406,2026-06-21,Google Ads,brand-search,won,"$1,795.38",2026-07-09,2eab2dd056
+L-101407,06/21/2026,adwords,brand_search,won,1343.62,2026-07-08,e15d7518d4
+L-101408,2026-06-21,GOOGLE,COMPETITOR_SEARCH,LOST,,,075231d2a5
+L-101409,2026-06-21,Meta,Lead-Form-Prospecting,SQL,,,7679c6c757
+L-101410,2026-06-21,fb,Lead-Form-Prospecting,mql,,,6afbbe0e9d
+L-101411,2026-06-21,Facebook Ads,Retargeting-Website-Visitors,lost,,,8aa80824f2
+L-101412,2026-06-21,fb,Webinar-Signup,sql,,,ce213b1241
+L-101413,06/21/2026,google organic,,Lost,,,393ff180d2
+L-101414,2026-06-21,direct,,MQL,,,544d156c62
+L-101415,2026-06-22,google,brand_search,SQL,,,6c53f42383
+L-101416,2026-06-22,google,competitor_search,sql,,,cbd5db677f
+L-101417,2026-06-22,fb,Webinar-Signup,Lost,,,1e1c7378e6
+L-101418,2026-06-22,Facebook Ads,WEBINAR_SIGNUP,LOST,,,b68ceb424f
+L-101419,2026-06-22,bing organic,,SQL,,,15f086424a
+L-101420,2026-06-22,google organic,,SQL,,,ddf75ef2cf
+L-101421,2026-06-22,seo,,lost,,,81f8c00141
+L-101422,2026-06-22,direct,,LOST,,,ffe2b845b7
+L-101423,06/22/2026,(direct),,lost,,,3182caa526
+L-101424,2026-06-22,email campaign,monthly-newsletter,lost,,,04c6a22085
+L-101425,2026-06-22,email campaign,monthly-newsletter,Lost,,,bb32dc80ee
+L-101426,2026-06-22,Email,monthly-newsletter,sql,,,3fd8f02d41
+L-101427,2026-06-23,GOOGLE,brand_search,sql,,,3a8a19de1f
+L-101428,2026-06-23,google / cpc,brand_search,Won,3295.35,2026-07-14,f2b195fa9f
+L-101429,2026-06-23,Google Ads,Brand-Search,mql,,,87ff46d9d3
+L-101430,2026-06-23,google,Remarketing-Display,LOST,,,5277cf1eb6
+L-101431,2026-06-23,Meta,Lead-Form-Prospecting,Lost,,,f5980f6560
+L-101432,2026-06-23,instagram,Retargeting-Website-Visitors,LOST,,,6ba565cd41
+L-101433,2026-06-23,fb,Webinar-Signup,LOST,,,b91f9bd2b4
+L-101434,2026-06-23,instagram,webinar-signup,SQL,,,95bd5a0760
+L-101435,2026-06-23,Facebook Ads,Webinar-Signup,lost,,,acf1c056ba
+L-101436,2026-06-23,Meta,Webinar-Signup,LOST,,,3426df6494
+L-101437,2026-06-23,google organic,,LOST,,,99a0e85f89
+L-101438,2026-06-23,email campaign,monthly-newsletter,Lost,,,9cbe2f7685
+L-101439,2026-06-24,google,brand_search,won,755.29,2026-08-13,d661aa189d
+L-101440,06/24/2026,google,competitor_search,lost,,,394a85fbd1
+L-101441,2026-06-24,google,COMPETITOR_SEARCH,WON,1506.16,2026-07-20,1a85d8cc08
+L-101442,2026-06-24,facebook,RETARGETING_WEBSITE_VISITORS,WON,1059.81,2026-07-16,d69b4cccb0
+L-101443,2026-06-24,Website,,lost,,,c9a5a79705
+L-101444,2026-06-24,referral,,WON,2107.91,2026-08-02,85dd088545
+L-101445,06/25/2026,adwords,Brand-Search,MQL,,,06e8780458
+L-101446,2026-06-25,GOOGLE,BRAND_SEARCH,lost,,,91374e5dff
+L-101447,2026-06-25,google / cpc,REMARKETING_DISPLAY,SQL,,,29cb2c0efb
+L-101448,2026-06-25,Meta,RETARGETING_WEBSITE_VISITORS,MQL,,,a37f480536
+L-101449,06/25/2026,instagram,Webinar-Signup,mql,,,0452a0628b
+L-101450,2026-06-25,Facebook Ads,WEBINAR_SIGNUP,sql,,,301c89fe3c
+L-101451,2026-06-25,(direct),,Won,"$1,946.41",2026-08-07,1732d8bc29
+L-101452,2026-06-25,(direct),,SQL,,,b6172dc647
+L-101453,06/26/2026,google / cpc,Brand-Search,sql,,,bcf4c1540b
+L-101454,2026-06-26,GOOGLE,BRAND_SEARCH,SQL,,,e0d087dc98
+L-101455,06/26/2026,Facebook Ads,LEAD_FORM_PROSPECTING,SQL,,,84d910498c
+L-101456,2026-06-26,fb,WEBINAR_SIGNUP,lost,,,89cba9a0f0
+L-101457,2026-06-26,Meta,WEBINAR_SIGNUP,MQL,,,2094369f5d
+L-101458,2026-06-26,Facebook Ads,webinar-signup,LOST,,,fb18bc2e3b
+L-101459,2026-06-26,fb,webinar_signup,Lost,,,c8eadfeef6
+L-101460,2026-06-26,seo,,sql,,,a5b3bfbdab
+L-101461,2026-06-26,bing organic,,Won,515.38,2026-07-19,8df9fb722d
+L-101462,2026-06-26,Website,,SQL,,,9344e5eddd
+L-101463,2026-06-26,newsletter,monthly-newsletter,lost,,,7f70184f95
+L-101464,2026-06-26,Organic Search,,lost,,,ba9d5130ae
+L-101465,2026-06-27,adwords,Brand-Search,Lost,,,0ea6789753
+L-101466,2026-06-27,facebook,LEAD_FORM_PROSPECTING,Lost,,,1e9662f883
+L-101467,2026-06-27,Meta,lead_form_prospecting,SQL,,,fac64d8e70
+L-101468,2026-06-27,fb,LEAD_FORM_PROSPECTING,SQL,,,9d122def06
+L-101469,2026-06-27,fb,retargeting_website_visitors,lost,,,072e659eb1
+L-101470,2026-06-27,facebook,webinar-signup,MQL,,,237972c629
+L-101471,2026-06-27,(direct),,lost,,,2f173a603d
+L-101472,2026-06-27,newsletter,monthly-newsletter,SQL,,,fc59e849b6
+L-101473,2026-06-28,adwords,brand_search,SQL,,,0f8e9ff74a
+L-101474,2026-06-28,Meta,lead_form_prospecting,LOST,,,71d1a9af91
+L-101475,2026-06-28,Facebook Ads,Lead-Form-Prospecting,SQL,,,9f07c478ba
+L-101476,2026-06-28,instagram,lead_form_prospecting,SQL,,,ef09ed1c7c
+L-101477,2026-06-28,instagram,retargeting-website-visitors,LOST,,,ff27bea2b2
+L-101478,2026-06-28,instagram,Webinar-Signup,LOST,,,108df1363a
+L-101479,2026-06-28,google organic,,Lost,,,0f5bbaf3ac
+L-101480,2026-06-28,google organic,,Lost,,,fbeaa6fc45
+L-101481,2026-06-28,direct,,Lost,,,a8e8e00199
+L-101482,2026-06-28,(direct),,Lost,,,c1b527ba0a
+L-101483,2026-06-28,Email,monthly-newsletter,Lost,,,1785147bc9
+L-101484,TBD,instagram,Lead-Form-Prospecting,mql,,,880c46d8be
+L-101485,2026-06-29,Facebook Ads,lead_form_prospecting,SQL,,,0c07289719
+L-101486,2026-06-29,fb,Retargeting-Website-Visitors,Lost,,,868224da50
+L-101487,2026-06-29,Meta,webinar-signup,lost,,,34b6caf840
+L-101488,2026-06-29,fb,webinar-signup,LOST,,,347eca5b2d
+L-101489,2026-06-29,seo,,MQL,,,b0e67b6ad3
+L-101490,2026-06-29,google organic,,Lost,,,ec1dc7deab
+L-101491,2026-06-29,seo,,lost,,,014a5a62d3
+L-101492,2026-06-29,Referral,,SQL,,,5f3a769378
+L-101493,2026-06-30,instagram,Retargeting-Website-Visitors,lost,,,91db029414
+L-101494,2026-06-30,fb,WEBINAR_SIGNUP,mql,,,84208a9c4f
+L-101495,2026-06-30,facebook,webinar_signup,SQL,,,09fedceb65
+L-101496,2026-06-30,fb,Webinar-Signup,mql,,,7a780d90b6
+L-101497,2026-06-30,Organic Search,,Won,$309.65,2026-07-29,6f3de372e9
+L-101498,2026-06-30,google organic,,LOST,,,5e9d85aa72
+L-101499,2026-06-30,Email,monthly-newsletter,LOST,,,80ef016e79
+L-101500,2026-06-30,referral,,MQL,,,b935ded447
+L-101501,2026-07-01,google / cpc,COMPETITOR_SEARCH,MQL,,,39104b5372
+L-101502,2026-07-01,Facebook Ads,lead_form_prospecting,SQL,,,eeb95d43d6
+L-101503,2026-07-01,instagram,Webinar-Signup,sql,,,9daf8422cc
+L-101504,2026-07-01,facebook,webinar_signup,lost,,,7363032bd4
+L-101505,2026-07-01,instagram,Webinar-Signup,lost,,,bfe9058f29
+L-101506,2026-07-01,(direct),,LOST,,,395c31d125
+L-101507,2026-07-01,Email,monthly-newsletter,MQL,,,f62ca26887
+L-101508,07/01/2026,referral,,lost,,,63f7a58f8d
+L-101509,2026-07-02,google / cpc,Brand-Search,lost,,,0a24dc1ee5
+L-101510,2026-07-02,facebook,lead-form-prospecting,lost,,,8a1bd07f9b
+L-101511,2026-07-02,Meta,LEAD_FORM_PROSPECTING,MQL,,,73a6f90864
+L-101512,07/02/2026,instagram,Retargeting-Website-Visitors,lost,,,6e847aefa5
+L-101513,07/02/2026,Meta,webinar-signup,lost,,,9366e1608e
+L-101514,2026-07-02,google organic,,LOST,,,bdde373877
+L-101515,2026-07-02,(direct),,WON,1478.56,2026-08-02,9c50f370af
+L-101516,2026-07-02,(direct),,SQL,,,c3eeda69bc
+L-101517,2026-07-02,Referral,,lost,,,10c9765bdf
+L-101518,07/03/2026,GOOGLE,BRAND_SEARCH,Won,1261.19,2026-07-14,ee50340715
+L-101519,2026-07-03,GOOGLE,brand_search,SQL,,,5be6dc9c76
+L-101520,2026-07-03,GOOGLE,Brand-Search,MQL,,,be33f8457c
+L-101521,2026-07-03,google,competitor-search,lost,,,56799f52c0
+L-101522,2026-07-03,Meta,Lead-Form-Prospecting,Lost,,,1871e538a4
+L-101523,2026-07-03,Meta,WEBINAR_SIGNUP,LOST,,,5ee2f10e16
+L-101524,2026-07-03,Meta,webinar_signup,MQL,,,2d11a2c64d
+L-101525,2026-07-03,instagram,webinar-signup,mql,,,9f228ba68a
+L-101526,07/03/2026,seo,,lost,,,52a25c6c5c
+L-101527,2026-07-03,bing organic,,Lost,,,b64ad76a0d
+L-101528,2026-07-03,direct,,lost,,,9a5ace6550
+L-101529,2026-07-03,Email,monthly-newsletter,Lost,,,e49f325c4c
+L-101530,2026-07-03,Email,monthly-newsletter,Lost,,,6a971f640d
+L-101531,2026-07-04,GOOGLE,brand_search,won,"$1,874.45",2026-08-17,eae77ee2a9
+L-101532,2026-07-04,google,Competitor-Search,LOST,,,a8c27ff69e
+L-101533,2026-07-04,fb,RETARGETING_WEBSITE_VISITORS,Won,1752.45,2026-07-16,444819a23a
+L-101534,07/04/2026,instagram,webinar-signup,SQL,,,133e32b1b4
+L-101535,2026-07-04,instagram,Webinar-Signup,LOST,,,5f2d56e616
+L-101536,2026-07-04,Facebook Ads,Webinar-Signup,LOST,,,2710a12a0b
+L-101537,2026-07-04,bing organic,,SQL,,,bc037146f7
+L-101538,2026-07-04,google organic,,LOST,,,57ce96a698
+L-101539,2026-07-04,google organic,,SQL,,,e8dec2c775
+L-101540,2026-07-05,GOOGLE,BRAND_SEARCH,Lost,,,edbefe0e22
+L-101541,2026-07-05,Facebook Ads,retargeting-website-visitors,SQL,,,4b97a182a2
+L-101542,2026-07-05,instagram,Webinar-Signup,lost,,,f7e3fb7b87
+L-101543,2026-07-05,facebook,webinar-signup,sql,,,40aefbe3b3
+L-101544,2026-07-05,Organic Search,,lost,,,d1c172494f
+L-101545,2026-07-05,google organic,,MQL,,,146e1ab11a
+L-101546,2026-07-05,Partner referral,,Lost,,,16acac1b18
+L-101547,2026-07-06,GOOGLE,brand-search,SQL,,,10f5946de4
+L-101548,2026-07-06,Google Ads,brand_search,lost,,,4391b72a5c
+L-101549,2026-07-06,GOOGLE,BRAND_SEARCH,MQL,,,d6ba266e87
+L-101550,2026-07-06,adwords,Remarketing-Display,Won,$954.27,2026-08-22,e6de61f70d
+L-101551,2026-07-06,fb,retargeting-website-visitors,lost,,,18378ce7b7
+L-101552,2026-07-06,Meta,retargeting_website_visitors,LOST,,,64043217e4
+L-101553,2026-07-06,Facebook Ads,webinar-signup,mql,,,b99b58e20a
+L-101554,2026-07-06,Organic Search,,sql,,,f65a766ac4
+L-101555,2026-07-06,bing organic,,Lost,,,111b2391f0
+L-101556,2026-07-07,GOOGLE,remarketing_display,MQL,,,eaa24565d4
+L-101557,2026-07-07,fb,Retargeting-Website-Visitors,mql,,,18e17766b1
+L-101558,2026-07-07,Facebook Ads,webinar_signup,MQL,,,1144190e59
+L-101559,2026-07-07,bing organic,,WON,1107.88,2026-08-13,a2392c5f42
+L-101560,07/07/2026,Organic Search,,lost,,,5300c818ba
+L-101561,2026-07-07,Referral,,MQL,,,9a506d5518
+L-101562,2026-07-08,google,brand_search,LOST,,,1e9ae69d97
+L-101563,2026-07-08,GOOGLE,summer-sale-test,sql,,,bb4badb973
+L-101564,2026-07-08,Google Ads,competitor_search,Lost,,,2434491318
+L-101565,2026-07-08,facebook,LEAD_FORM_PROSPECTING,sql,,,f452a343b8
+L-101566,2026-07-08,Organic Search,,lost,,,b6f0abe316
+L-101567,2026-07-08,Organic Search,,MQL,,,173c29d9ed
+L-101568,2026-07-08,Website,,LOST,,,14569186b9
+L-101569,2026-07-08,Partner referral,,SQL,,,667e1193ab
+L-101570,2026-07-09,google,Brand-Search,LOST,,,16d2a60853
+L-101571,2026-07-09,Facebook Ads,Webinar-Signup,MQL,,,28636f7abf
+L-101572,2026-07-09,seo,,lost,,,6442a5c37c
+L-101573,2026-07-09,seo,,LOST,,,a61e81c599
+L-101574,2026-07-09,google organic,,lost,,,73490ec6f3
+L-101575,2026-07-09,direct,,MQL,,,aba6c2b716
+L-101576,2026-07-09,Email,monthly-newsletter,LOST,,,1c2f51270f
+L-101577,2026-07-09,referral,,LOST,,,eebe2904f8
+L-101578,07/09/2026,Partner referral,,Won,827.63,2026-08-14,34dfcdd21a
+L-101579,2026-07-09,(direct),,lost,,,d69b4cccb0
+L-101580,07/10/2026,adwords,brand_search,lost,,,97e2fba2a1
+L-101581,2026-07-10,GOOGLE,Brand-Search,SQL,,,4dd15f4acd
+L-101582,2026-07-10,fb,LEAD_FORM_PROSPECTING,lost,,,f202dec88f
+L-101583,2026-07-10,seo,,sql,,,eee15ab8f3
+L-101584,2026-07-10,Organic Search,,sql,,,79ee9a61b5
+L-101585,2026-07-10,seo,,SQL,,,032cb15c02
+L-101586,2026-07-10,seo,,SQL,,,161cd27c9f
+L-101587,2026-07-10,(direct),,won,5219.68,2026-08-07,94e2edbb63
+L-101588,2026-07-11,google / cpc,brand_search,won,759.59,2026-08-27,ad65c51c9a
+L-101589,2026-07-11,Meta,lead_form_prospecting,lost,,,490c1b7e93
+L-101590,07/11/2026,Meta,RETARGETING_WEBSITE_VISITORS,LOST,,,8a8d0fe9b5
+L-101591,2026-07-11,Facebook Ads,webinar_signup,Lost,,,ac7e984064
+L-101592,2026-07-11,instagram,Webinar-Signup,SQL,,,688ad21d5d
+L-101593,2026-07-11,Website,,lost,,,73777028e6
+L-101594,2026-07-11,(direct),,SQL,,,8ac0f2b34e
+L-101595,2026-07-11,Referral,,lost,,,fbdc160e3d
+L-101596,2026-07-12,google / cpc,brand-search,lost,,,92cc79eeca
+L-101597,2026-07-12,Facebook Ads,lead_form_prospecting,lost,,,fcc06698e4
+L-101598,2026-07-12,instagram,Webinar-Signup,won,715.94,2026-08-13,30d082b3b4
+L-101599,2026-07-12,seo,,MQL,,,7340e10b51
+L-101600,2026-07-12,Organic Search,,lost,,,1ef37590d3
+L-101601,2026-07-12,referral,,Lost,,,574cdaebf4
+L-101602,2026-07-13,Google Ads,brand_search,Won,895.24,2026-08-03,979d63bda6
+L-101603,2026-07-13,google / cpc,brand-search,SQL,,,ad0ab84fe2
+L-101604,2026-07-13,instagram,RETARGETING_WEBSITE_VISITORS,Lost,,,20af0f134e
+L-101605,2026-07-13,bing organic,,MQL,,,29da8295a0
+L-101606,2026-07-13,(direct),,SQL,,,1c6d3e4848
+L-101607,2026-07-13,referral,,MQL,,,013fc1428a
+L-101608,2026-07-14,google / cpc,BRAND_SEARCH,lost,,,2e4d620050
+L-101609,2026-07-14,GOOGLE,BRAND_SEARCH,sql,,,5739323a07
+L-101610,2026-07-14,adwords,competitor_search,lost,,,bd21caafcd
+L-101611,2026-07-14,fb,LEAD_FORM_PROSPECTING,sql,,,5baa29ee4c
+L-101612,2026-07-14,fb,LEAD_FORM_PROSPECTING,lost,,,6679810edf
+L-101613,2026-07-14,Facebook Ads,retargeting-website-visitors,SQL,,,7a435467e1
+L-101614,2026-07-14,Meta,webinar_signup,Won,$878.46,2026-08-25,0264058e04
+L-101615,2026-07-14,google organic,,Lost,,,cfe160e35b
+L-101616,2026-07-14,Website,,Lost,,,7adc4f57fe
+L-101617,2026-07-14,Website,,lost,,,36cd1d19da
+L-101618,2026-07-14,email campaign,monthly-newsletter,MQL,,,367a8e55a9
+L-101619,2026-07-14,referral,,sql,,,a0a22646f5
+L-101620,07/15/2026,google,brand_search,Lost,,,c2dc76a6a8
+L-101621,2026-07-15,google,BRAND_SEARCH,LOST,,,7a11680e55
+L-101622,2026-07-15,Google Ads,Competitor-Search,MQL,,,68433121ff
+L-101623,2026-07-15,fb,lead-form-prospecting,MQL,,,3d2843d696
+L-101624,2026-07-15,Meta,lead_form_prospecting,lost,,,859956ad9b
+L-101625,2026-07-15,facebook,lead-form-prospecting,mql,,,7f49a1f7a1
+L-101626,2026-07-15,facebook,RETARGETING_WEBSITE_VISITORS,MQL,,,7647e4b3f3
+L-101627,2026-07-15,facebook,webinar_signup,Lost,,,627cdfa469
+L-101628,2026-07-15,instagram,webinar-signup,MQL,,,dfc1e62068
+L-101629,2026-07-15,email campaign,monthly-newsletter,sql,,,df4570b7fe
+L-101630,2026-07-15,Referral,,lost,,,9849f86d9d
+L-101631,2026-07-16,Google Ads,Brand-Search,MQL,,,f859382971
+L-101632,2026-07-16,GOOGLE,Brand-Search,MQL,,,314e6ccc79
+L-101633,07/16/2026,Google Ads,competitor_search,LOST,,,304b861f69
+L-101634,2026-07-16,Google Ads,Remarketing-Display,MQL,,,a34a9d3213
+L-101635,2026-07-16,instagram,lead_form_prospecting,lost,,,255765f418
+L-101636,2026-07-16,facebook,LEAD_FORM_PROSPECTING,MQL,,,9b4135b443
+L-101637,2026-07-16,facebook,WEBINAR_SIGNUP,lost,,,636fea84f5
+L-101638,2026-07-16,google organic,,lost,,,0dfe833c05
+L-101639,2026-07-16,seo,,lost,,,d80a813e88
+L-101640,2026-07-16,(direct),,won,"$1,017.06",2026-08-19,44890459d7
+L-101641,2026-07-16,newsletter,monthly-newsletter,SQL,,,afbe36c36d
+L-101642,2026-07-17,adwords,Brand-Search,sql,,,6e48c08d33
+L-101643,2026-07-17,Google Ads,brand_search,lost,,,3b3d9d38e3
+L-101644,2026-07-17,google,brand_search,sql,,,9e386e995d
+L-101645,2026-07-17,google,Remarketing-Display,Lost,,,181fe36111
+L-101646,2026-07-17,Facebook Ads,lead-form-prospecting,won,"$3,486.63",2026-08-30,3d00cfa44d
+L-101647,2026-07-17,fb,retargeting-website-visitors,WON,944.06,2026-08-03,9dd9c0076f
+L-101648,2026-07-17,Facebook Ads,Retargeting-Website-Visitors,lost,,,61c02d7e7f
+L-101649,2026-07-17,instagram,Webinar-Signup,SQL,,,817fc0922e
+L-101650,2026-07-17,Facebook Ads,Webinar-Signup,Lost,,,639d9a70e1
+L-101651,2026-07-17,instagram,WEBINAR_SIGNUP,Lost,,,71d695847a
+L-101652,2026-07-17,instagram,Webinar-Signup,lost,,,349b471e77
+L-101653,2026-07-17,bing organic,,LOST,,,3f462e27af
+L-101654,2026-07-17,seo,,sql,,,4ab705e692
+L-101655,2026-07-17,Website,,Lost,,,78e0b2f356
+L-101656,2026-07-17,direct,,sql,,,06f5ed7ddf
+L-101657,2026-07-17,direct,,SQL,,,edbefe0e22
+L-101658,2026-07-18,Google Ads,brand-search,Lost,,,615c098a5c
+L-101659,07/18/2026,google,Competitor-Search,mql,,,382b258bdf
+L-101660,2026-07-18,facebook,Retargeting-Website-Visitors,LOST,,,dfc8c574fa
+L-101661,2026-07-18,Facebook Ads,webinar_signup,SQL,,,c5113ff40f
+L-101662,2026-07-18,instagram,webinar-signup,SQL,,,4419fc9448
+L-101663,2026-07-18,Organic Search,,sql,,,b95e723c24
+L-101664,2026-07-18,google organic,,WON,1073.4,2026-08-01,272dcdf65d
+L-101665,07/18/2026,seo,,mql,,,ee889dc47e
+L-101666,07/18/2026,(direct),,MQL,,,da53528440
+L-101667,2026-07-18,Website,,LOST,,,c42bfaba2d
+L-101668,2026-07-18,newsletter,monthly-newsletter,MQL,,,81803bd70b
+L-101669,2026-07-18,email campaign,monthly-newsletter,MQL,,,0ee5141d91
+L-101670,2026-07-19,Meta,Lead-Form-Prospecting,Lost,,,09ce09e92a
+L-101671,2026-07-19,instagram,retargeting-website-visitors,lost,,,04c0146804
+L-101672,2026-07-19,instagram,webinar_signup,Lost,,,243e97037d
+L-101673,2026-07-19,seo,,Lost,,,763466b8f9
+L-101674,2026-07-19,Website,,Lost,,,f23ed04e68
+L-101675,2026-07-19,(direct),,SQL,,,e52541f181
+L-101676,2026-07-20,GOOGLE,Brand-Search,MQL,,,9913ffe66e
+L-101677,2026-07-20,google / cpc,brand-search,mql,,,5a4b40601a
+L-101678,2026-07-20,Meta,Retargeting-Website-Visitors,won,$884.42,2026-08-08,b8bb404bc8
+L-101679,2026-07-20,fb,webinar_signup,SQL,,,3122087d01
+L-101680,2026-07-20,instagram,webinar_signup,SQL,,,916b1aae6a
+L-101681,2026-07-20,seo,,WON,1671.36,2026-09-04,35ea83a56b
+L-101682,2026-07-20,Organic Search,,WON,1162.91,2026-09-06,fd00252855
+L-101683,2026-07-20,Website,,Lost,,,ba43f84fcf
+L-101684,2026-07-20,Website,,sql,,,c97b8fe7cf
+L-101685,2026-07-20,email campaign,monthly-newsletter,MQL,,,2afb2fbe8c
+L-101686,2026-07-20,Partner referral,,sql,,,ab1478e20e
+L-101687,2026-07-21,GOOGLE,brand-search,mql,,,f4f4a6af9d
+L-101688,2026-07-21,google,BRAND_SEARCH,Lost,,,934211c052
+L-101689,07/21/2026,google / cpc,BRAND_SEARCH,LOST,,,8c8efe59c3
+L-101690,2026-07-21,GOOGLE,brand_search,Lost,,,e6e3a0aa3c
+L-101691,2026-07-21,google,remarketing_display,LOST,,,f30d211dc4
+L-101692,07/21/2026,adwords,remarketing-display,won,1454.32,2026-08-27,4c97792ead
+L-101693,2026-07-21,fb,LEAD_FORM_PROSPECTING,Won,1670.68,2026-08-04,e776df7b9a
+L-101694,2026-07-21,Email,monthly-newsletter,won,"$1,112.34",2026-08-07,cd9c4e7e7f
+L-101695,2026-07-21,Referral,,LOST,,,9753bfa311
+L-101696,2026-07-22,GOOGLE,brand_search,SQL,,,6d8a55b7c4
+L-101697,2026-07-22,google,remarketing-display,mql,,,ecd24938d2
+L-101698,2026-07-22,Meta,LEAD_FORM_PROSPECTING,Lost,,,d41259d654
+L-101699,2026-07-22,Meta,Webinar-Signup,won,,2026-08-01,a74b2cdc4e
+L-101700,2026-07-22,facebook,webinar_signup,sql,,,d0b4a5f712
+L-101701,2026-07-22,direct,,lost,,,1ee0094827
+L-101702,2026-07-22,email campaign,monthly-newsletter,lost,,,262048ba6e
+L-101703,07/22/2026,email campaign,monthly-newsletter,sql,,,12b9076ff3
+L-101704,2026-07-22,referral,,won,388.36,2026-08-23,c548504c6b
+L-101705,2026-07-22,Partner referral,,lost,,,b0552dad08
+L-101706,2026-07-22,Partner referral,,Won,$572.80,2026-08-15,9451e844c9
+L-101707,2026-07-23,google,BRAND_SEARCH,MQL,,,8dabf0a4f1
+L-101708,2026-07-23,google,Brand-Search,SQL,,,96bab8ad70
+L-101709,2026-07-23,GOOGLE,brand-search,Won,464.29,2026-08-16,ef4d73a782
+L-101710,07/23/2026,Meta,Lead-Form-Prospecting,SQL,,,23e25c2f4a
+L-101711,2026-07-23,instagram,LEAD_FORM_PROSPECTING,LOST,,,833d722c0e
+L-101712,2026-07-23,Facebook Ads,retargeting_website_visitors,lost,,,9dccda78e2
+L-101713,2026-07-23,Email,monthly-newsletter,LOST,,,0accdf1d3e
+L-101714,2026-07-23,newsletter,monthly-newsletter,SQL,,,f67477c444
+L-101715,2026-07-24,GOOGLE,brand_search,LOST,,,f7a085df47
+L-101716,2026-07-24,adwords,COMPETITOR_SEARCH,SQL,,,399744ceb0
+L-101717,2026-07-24,fb,Lead-Form-Prospecting,MQL,,,8be6453b43
+L-101718,07/24/2026,Meta,lead_form_prospecting,LOST,,,6af09e64ef
+L-101719,2026-07-24,facebook,Retargeting-Website-Visitors,lost,,,8f63973de4
+L-101720,2026-07-24,Facebook Ads,Retargeting-Website-Visitors,lost,,,54b9c8ddd8
+L-101721,2026-07-24,direct,,WON,1626.58,2026-08-27,c318fc9899
+L-101722,2026-07-24,newsletter,monthly-newsletter,Won,620.43,2026-09-09,b18ad57402
+L-101723,2026-07-25,google,brand-search,MQL,,,f400da1e3f
+L-101724,2026-07-25,Meta,LEAD_FORM_PROSPECTING,LOST,,,a1c1df5a89
+L-101725,2026-07-25,Meta,lead-form-prospecting,MQL,,,0759f43595
+L-101726,2026-07-25,instagram,RETARGETING_WEBSITE_VISITORS,LOST,,,7ba3327e99
+L-101727,2026-07-25,fb,retargeting-website-visitors,SQL,,,96c601b22f
+L-101728,2026-07-25,Meta,webinar_signup,sql,,,0ae6647803
+L-101729,2026-07-25,seo,,lost,,,efaa21ee30
+L-101730,07/25/2026,bing organic,,LOST,,,a65f5e9c52
+L-101731,07/25/2026,Organic Search,,MQL,,,6a56b6b8cc
+L-101732,2026-07-25,Website,,lost,,,dc50aefe0d
+L-101733,07/25/2026,newsletter,monthly-newsletter,MQL,,,981891f8cf
+L-101734,2026-07-26,Google Ads,remarketing-display,LOST,,,4e7f8fbd67
+L-101735,2026-07-26,fb,LEAD_FORM_PROSPECTING,LOST,,,9a8663686e
+L-101073,2026-05-12,Meta,spring_promo_lookalike,SQL,,,cd23627835
+L-101736,2026-07-26,fb,WEBINAR_SIGNUP,sql,,,8cb67af865
+L-101737,2026-07-26,google organic,,SQL,,,0aee481499
+L-101738,2026-07-26,bing organic,,Lost,,,eb4fd82aba
+L-101739,2026-07-26,seo,,MQL,,,6be0c2442e
+L-101740,2026-07-26,direct,,MQL,,,0dbdb85b97
+L-101741,2026-07-26,Email,monthly-newsletter,Lost,,,96f1d799af
+L-101742,07/26/2026,Partner referral,,Won,967.92,2026-09-14,1b0106c378
+L-101743,2026-07-27,Google Ads,Brand-Search,sql,,,9728a79260
+L-101744,2026-07-27,Meta,Lead-Form-Prospecting,SQL,,,6722deb12c
+L-101745,07/27/2026,instagram,LEAD_FORM_PROSPECTING,LOST,,,97f945cfd4
+L-101746,2026-07-27,facebook,Webinar-Signup,Lost,,,3fabc836cf
+L-101747,07/27/2026,google organic,,SQL,,,12bb335cf7
+L-101748,2026-07-27,newsletter,monthly-newsletter,SQL,,,009317545d
+L-101749,2026-07-27,email campaign,monthly-newsletter,LOST,,,35a6dfd693
+L-101750,2026-07-27,Email,monthly-newsletter,MQL,,,1cb79ccfc9
+L-101751,2026-07-27,referral,,sql,,,571b61508e
+L-101752,2026-07-28,google / cpc,BRAND_SEARCH,MQL,,,fa533a83b3
+L-101753,2026-07-28,google / cpc,remarketing-display,lost,,,bf0f417135
+L-101754,2026-07-28,fb,Lead-Form-Prospecting,Lost,,,7903864649
+L-101755,2026-07-28,instagram,LEAD_FORM_PROSPECTING,MQL,,,c3c923527f
+L-101756,2026-07-28,instagram,webinar_signup,Lost,,,8df2d1e6c1
+L-101757,2026-07-28,facebook,webinar-signup,MQL,,,a4827b8c89
+L-101758,2026-07-28,seo,,MQL,,,84a885f19e
+L-101759,2026-07-28,(direct),,LOST,,,1005325a3e
+L-101760,2026-07-28,Partner referral,,lost,,,3ecf492a27
+L-101761,2026-07-29,instagram,Retargeting-Website-Visitors,SQL,,,693b36c46e
+L-101762,2026-07-29,fb,Retargeting-Website-Visitors,Won,1034.23,2026-08-16,0bddd652a8
+L-101763,2026-07-29,Meta,WEBINAR_SIGNUP,Lost,,,3736ebaef4
+L-101764,2026-07-29,fb,WEBINAR_SIGNUP,SQL,,,185ef1cb5b
+L-101765,2026-07-29,Meta,webinar-signup,mql,,,41095fa845
+L-101766,2026-07-29,Website,,Lost,,,9c3c98fe89
+L-101767,2026-07-29,newsletter,monthly-newsletter,sql,,,99ca857fe4
+L-101768,2026-07-29,Email,monthly-newsletter,lost,,,bf8971b1bb
+L-101769,2026-07-29,referral,,mql,,,f0a10d27dc
+L-101770,2026-07-30,Google Ads,BRAND_SEARCH,lost,,,bab2247627
+L-101771,2026-07-30,facebook,Lead-Form-Prospecting,LOST,,,a90fafba84
+L-101772,2026-07-30,facebook,retargeting_website_visitors,lost,,,4cc2d6f712
+L-101773,2026-07-30,instagram,webinar_signup,SQL,,,e4d7c8ccb8
+L-101774,2026-07-30,facebook,Webinar-Signup,lost,,,1b6b9c7e6b
+L-101775,2026-07-30,google organic,,lost,,,3a6f4327cc
+L-101776,2026-07-30,google organic,,LOST,,,d0b31eb8f5
+L-101777,07/30/2026,Website,,won,272.37,2026-08-19,8eb6b6815c
+L-103151,2026-12-27,Referral,,new,,,cecf320d68
+L-101778,2026-07-30,(direct),,SQL,,,ade24297fc
+L-101779,07/31/2026,Google Ads,Brand-Search,mql,,,91a9179e02
+L-101780,2026-07-31,GOOGLE,brand-search,Lost,,,f43730bf79
+L-101781,2026-07-31,facebook,webinar-signup,LOST,,,34d680b541
+L-101782,2026-07-31,bing organic,,Lost,,,148bf640ea
+L-101783,2026-07-31,google organic,,LOST,,,c2bcdc99ef
+L-101784,2026-07-31,bing organic,,LOST,,,75526443ba
+L-101785,2026-07-31,direct,,sql,,,56d8e3cb62
+L-101786,2026-07-31,Email,monthly-newsletter,Lost,,,06c7b13265
+L-101787,2026-07-31,newsletter,monthly-newsletter,MQL,,,aac67a56e3
+L-101788,2026-07-31,Referral,,MQL,,,06b0ddbe62
+L-101789,2026-08-01,fb,lead-form-prospecting,LOST,,,13c49acd85
+L-101790,2026-08-01,facebook,Retargeting-Website-Visitors,won,679.37,2026-09-14,000c81a3cc
+L-101791,2026-08-01,google organic,,MQL,,,a95e9be593
+L-101792,2026-08-01,google organic,,MQL,,,5d0c8b2089
+L-101793,2026-08-01,seo,,LOST,,,d24f64710a
+L-101794,2026-08-01,(direct),,SQL,,,0abac70b9c
+L-101795,2026-08-01,direct,,MQL,,,b68d737aa2
+L-101796,2026-08-01,email campaign,monthly-newsletter,Won,290.74,2026-09-01,35681f9515
+L-101797,2026-08-01,referral,,Lost,,,8e9d3cc9ca
+L-101798,2026-08-02,adwords,BRAND_SEARCH,Lost,,,f0f3feb7de
+L-101799,2026-08-02,Meta,lead-form-prospecting,lost,,,10ac49b6e2
+L-101800,2026-08-02,fb,Webinar-Signup,LOST,,,1540793ca3
+L-101801,2026-08-02,google organic,,Lost,,,5fc0133339
+L-101802,2026-08-02,(direct),,Lost,,,2f0ad56e56
+L-101803,2026-08-02,referral,,SQL,,,5eacfe02ea
+L-101804,2026-08-03,google / cpc,brand_search,SQL,,,ab05f4a2d0
+L-101805,2026-08-03,google / cpc,brand-search,MQL,,,7815a8cb98
+L-101806,2026-08-03,GOOGLE,Brand-Search,MQL,,,4e6094d74c
+L-101807,2026-08-03,adwords,REMARKETING_DISPLAY,SQL,,,57b031a179
+L-101808,2026-08-03,Facebook Ads,lead_form_prospecting,lost,,,e250a8ad59
+L-101809,2026-08-03,Facebook Ads,LEAD_FORM_PROSPECTING,SQL,,,1fb5790849
+L-101810,08/03/2026,Facebook Ads,Webinar-Signup,sql,,,ff52b1731b
+L-101811,2026-08-03,instagram,webinar-signup,Lost,,,0a39c8a117
+L-101812,2026-08-03,google organic,,LOST,,,c29ca3d9d1
+L-101813,2026-08-03,google organic,,lost,,,7f81403ce5
+L-101814,2026-08-03,google organic,,SQL,,,f6c22664f4
+L-101815,2026-08-03,(direct),,LOST,,,f57632d4d4
+L-101816,2026-08-03,Website,,SQL,,,db802ccb52
+L-101817,2026-08-03,newsletter,monthly-newsletter,Won,813.99,2026-09-20,86dd3024fc
+L-101818,2026-08-03,referral,,LOST,,,352f50f0fb
+L-101819,2026-08-04,GOOGLE,BRAND_SEARCH,lost,,,8c1cacfd9f
+L-101820,2026-08-04,google / cpc,BRAND_SEARCH,Won,938.0,2026-09-07,d620be8394
+L-101821,2026-08-04,google,brand-search,Lost,,,8698e1e160
+L-101822,2026-08-04,adwords,competitor_search,MQL,,,1e98982e99
+L-101823,2026-08-04,instagram,lead_form_prospecting,Lost,,,9606c0965d
+L-101824,2026-08-04,Meta,RETARGETING_WEBSITE_VISITORS,lost,,,5655cf185a
+L-101825,2026-08-04,Facebook Ads,webinar_signup,lost,,,f06841667c
+L-101826,2026-08-04,Facebook Ads,webinar_signup,lost,,,0abf44ea67
+L-101827,2026-08-04,(direct),,SQL,,,1d18927ebd
+L-101828,2026-08-04,Email,monthly-newsletter,SQL,,,04d8b6a5b0
+L-101829,2026-08-04,Partner referral,,mql,,,fddff4cc91
+L-101830,08/04/2026,referral,,sql,,,850e2ddf52
+L-101831,2026-08-05,instagram,Lead-Form-Prospecting,Lost,,,e54dd35982
+L-101832,2026-08-05,fb,Lead-Form-Prospecting,Lost,,,018df5b9a0
+L-101833,2026-08-05,Meta,webinar_signup,sql,,,810c286323
+L-101834,2026-08-05,bing organic,,lost,,,73fed024cb
+L-101835,2026-08-05,Organic Search,,Lost,,,41fdecc58d
+L-101836,2026-08-05,email campaign,monthly-newsletter,LOST,,,f19fafc17e
+L-101837,2026-08-05,email campaign,monthly-newsletter,lost,,,b95e723c24
+L-101838,2026-08-06,Google Ads,Competitor-Search,lost,,,905492112f
+L-101839,2026-08-06,Meta,lead-form-prospecting,mql,,,fd05e0c019
+L-101840,2026-08-06,Facebook Ads,lead_form_prospecting,Lost,,,798ed31834
+L-101841,08/06/2026,facebook,lead_form_prospecting,SQL,,,6527ae2220
+L-101842,2026-08-06,facebook,RETARGETING_WEBSITE_VISITORS,mql,,,fef16a8348
+L-101843,2026-08-06,seo,,LOST,,,68f5c3e7f5
+L-101844,2026-08-06,(direct),,Lost,,,e6247803a1
+L-101845,2026-08-07,adwords,COMPETITOR_SEARCH,LOST,,,37d4476a01
+L-101846,2026-08-07,facebook,lead_form_prospecting,LOST,,,4fc5ecd23e
+L-101847,08/07/2026,fb,Lead-Form-Prospecting,lost,,,82d98a1a6f
+L-101848,2026-08-07,facebook,webinar-signup,SQL,,,ab14ca728c
+L-101849,08/07/2026,Facebook Ads,webinar_signup,LOST,,,d0317e43a4
+L-101850,2026-08-07,google organic,,LOST,,,4b1481b96b
+L-101851,2026-08-07,bing organic,,MQL,,,9ba13ea32a
+L-101852,2026-08-07,Organic Search,,sql,,,db12bacc10
+L-101853,2026-08-07,Website,,mql,,,c66864fe6b
+L-101854,2026-08-07,Email,monthly-newsletter,lost,,,df3226786f
+L-101855,2026-08-07,referral,,won,1275.1,2026-09-13,f3951c4200
+L-101856,2026-08-08,adwords,BRAND_SEARCH,WON,628.53,2026-08-16,4547a0fcda
+L-101857,2026-08-08,facebook,Lead-Form-Prospecting,sql,,,88acb4b5c3
+L-101858,2026-08-08,fb,lead-form-prospecting,MQL,,,114346cce5
+L-101859,2026-08-08,facebook,lead-form-prospecting,LOST,,,31f86561ef
+L-101860,08/08/2026,fb,RETARGETING_WEBSITE_VISITORS,LOST,,,5833decf96
+L-101861,2026-08-08,Facebook Ads,WEBINAR_SIGNUP,sql,,,9a141ec659
+L-101862,2026-08-08,instagram,WEBINAR_SIGNUP,mql,,,0029d374d6
+L-101863,2026-08-08,seo,,Lost,,,51ab6d0f79
+L-101864,2026-08-08,Website,,Lost,,,f992ccadb2
+L-101865,2026-08-08,direct,,Lost,,,60584fa41f
+L-101866,2026-08-08,newsletter,monthly-newsletter,SQL,,,e41307afb6
+L-101867,2026-08-09,Google Ads,Brand-Search,SQL,,,dd240ed1db
+L-101868,2026-08-09,Meta,LEAD_FORM_PROSPECTING,Lost,,,423181b49e
+L-101869,2026-08-09,Facebook Ads,WEBINAR_SIGNUP,MQL,,,560776d49a
+L-101870,2026-08-09,Meta,Webinar-Signup,lost,,,923a99bbcb
+L-101871,2026-08-09,google organic,,WON,1853.29,2026-09-04,edae455311
+L-101872,08/09/2026,direct,,won,2957.4,2026-09-28,0fb33a82a9
+L-101873,2026-08-09,(direct),,LOST,,,dc6714aea1
+L-101874,2026-08-09,Email,monthly-newsletter,LOST,,,8467b3a154
+L-101875,2026-08-10,GOOGLE,Brand-Search,lost,,,248a661d77
+L-101876,2026-08-10,facebook,webinar_signup,SQL,,,4c2146e7b4
+L-101877,2026-08-10,bing organic,,MQL,,,a073ad562d
+L-101878,2026-08-10,google organic,,LOST,,,818bb27f15
+L-101879,08/10/2026,Website,,lost,,,09e9b50a89
+L-101880,2026-08-11,Google Ads,Brand-Search,MQL,,,2fa81f3e5b
+L-101881,2026-08-11,GOOGLE,BRAND_SEARCH,lost,,,ef06b63727
+L-101882,2026-08-11,GOOGLE,competitor_search,won,3137.44,2026-09-22,9c7eb1a6f4
+L-101883,2026-08-11,Meta,LEAD_FORM_PROSPECTING,mql,,,a4660a3bdb
+L-101884,2026-08-11,facebook,retargeting_website_visitors,MQL,,,549e9a1e40
+L-101885,2026-08-11,instagram,webinar_signup,mql,,,da57b6b27c
+L-101886,2026-08-11,google organic,,LOST,,,d35a5f838f
+L-101887,2026-08-11,Website,,sql,,,3fa367b563
+L-101888,2026-08-12,Google Ads,brand-search,SQL,,,e6f5e1ab65
+L-101889,2026-08-12,google / cpc,BRAND_SEARCH,LOST,,,92ec7c44a8
+L-101890,2026-08-12,facebook,webinar-signup,SQL,,,1393b3f363
+L-101891,2026-08-12,facebook,webinar-signup,MQL,,,d5ed233795
+L-101892,2026-08-12,google organic,,MQL,,,443c6bad34
+L-101893,2026-08-12,Podcast ad,,lost,,,09cb1fa325
+L-101894,2026-08-12,direct,,SQL,,,4e64fff7a6
+L-101895,2026-08-12,direct,,lost,,,531694c02c
+L-101896,2026-08-12,email campaign,monthly-newsletter,lost,,,53d3dd8cf8
+L-101897,2026-08-12,Referral,,Lost,,,1b33c9bfa1
+L-101898,2026-08-13,Google Ads,Brand-Search,mql,,,d8ba53d4ca
+L-101899,2026-08-13,GOOGLE,BRAND_SEARCH,MQL,,,86f35c02fd
+L-101900,2026-08-13,instagram,lead-form-prospecting,MQL,,,db8ecc4bd9
+L-101901,2026-08-13,instagram,RETARGETING_WEBSITE_VISITORS,lost,,,0e6a846c2c
+L-101902,2026-08-13,fb,Retargeting-Website-Visitors,Lost,,,53f49eaaa3
+L-101903,2026-08-13,bing organic,,lost,,,cb5d1c153e
+L-101904,2026-08-13,Organic Search,,sql,,,51dde630e0
+L-101905,08/13/2026,newsletter,monthly-newsletter,LOST,,,f54df67205
+L-101906,2026-08-13,newsletter,monthly-newsletter,LOST,,,e99d482c49
+L-101907,2026-08-13,referral,,SQL,,,6db174429c
+L-101908,2026-08-14,adwords,Brand-Search,LOST,,,cd27ebe3a5
+L-101909,2026-08-14,Google Ads,brand-search,MQL,,,5f4e8d2654
+L-101910,2026-08-14,fb,lead-form-prospecting,LOST,,,7db77c1be6
+L-101911,2026-08-14,facebook,LEAD_FORM_PROSPECTING,LOST,,,7f24e1ed79
+L-101912,2026-08-14,instagram,retargeting_website_visitors,mql,,,d85dc57345
+L-101913,2026-08-14,Facebook Ads,Webinar-Signup,mql,,,8bb5230821
+L-101914,2026-08-14,Organic Search,,won,256.59,2026-09-17,a5d756b927
+L-101915,2026-08-14,Organic Search,,SQL,,,a001d0468c
+L-101916,2026-08-14,(direct),,lost,,,bd608d5135
+L-101917,2026-08-14,newsletter,monthly-newsletter,Lost,,,6a3ea7d639
+L-101918,2026-08-14,Referral,,SQL,,,7d432c03e4
+L-101919,2026-08-15,Google Ads,BRAND_SEARCH,MQL,,,6778bec228
+L-101920,2026-08-15,GOOGLE,Brand-Search,lost,,,b484c84c23
+L-101921,2026-08-15,google,REMARKETING_DISPLAY,mql,,,dac688599b
+L-101922,08/15/2026,facebook,lead-form-prospecting,SQL,,,a51ef540d6
+L-101923,08/15/2026,facebook,retargeting-website-visitors,LOST,,,95a7c809be
+L-101924,2026-08-15,fb,Webinar-Signup,mql,,,bb19ceafee
+L-101925,2026-08-15,google organic,,LOST,,,248cf7fbd8
+L-101926,2026-08-15,google organic,,lost,,,e53c884bee
+L-101927,2026-08-15,(direct),,LOST,,,f6b3d51708
+L-101928,2026-08-15,Website,,LOST,,,ca3e98f09d
+L-101929,2026-08-15,Referral,,Won,819.21,2026-09-04,444edd1cfd
+L-101930,2026-08-16,google / cpc,BRAND_SEARCH,Lost,,,2938079a8e
+L-101931,2026-08-16,Facebook Ads,Lead-Form-Prospecting,LOST,,,7d36d83fad
+L-101932,08/16/2026,instagram,RETARGETING_WEBSITE_VISITORS,SQL,,,22193afe2a
+L-101933,2026-08-16,Organic Search,,lost,,,aa5f48087e
+L-101934,2026-08-17,Google Ads,brand-search,MQL,,,0433b5f51d
+L-101935,2026-08-17,Google Ads,brand_search,MQL,,,fa47338a26
+L-101936,2026-08-17,Meta,lead_form_prospecting,LOST,,,930141f1ae
+L-101937,08/17/2026,seo,,WON,627.95,2026-09-03,211ac0dff3
+L-101938,2026-08-17,bing organic,,SQL,,,2ee9cd1072
+L-101939,2026-08-17,bing organic,,Lost,,,1e0ab6c155
+L-101940,2026-08-17,(direct),,SQL,,,b922d00779
+L-101941,2026-08-17,Email,monthly-newsletter,lost,,,c28776b75f
+L-101942,08/17/2026,email campaign,monthly-newsletter,lost,,,ee7008f9e0
+L-101943,2026-08-17,Partner referral,,WON,1036.47,2026-09-28,babf2c857e
+L-101944,2026-08-18,adwords,Brand-Search,LOST,,,a9036ec6cb
+L-101945,08/18/2026,instagram,Lead-Form-Prospecting,LOST,,,a7bc6965e7
+L-101946,2026-08-18,Facebook Ads,retargeting-website-visitors,mql,,,304684ac73
+L-101947,08/18/2026,fb,Webinar-Signup,lost,,,f142653ccf
+L-101948,2026-08-18,bing organic,,LOST,,,299d3f904a
+L-101949,2026-08-18,seo,,SQL,,,3b7ab417d6
+L-101950,2026-08-18,Email,monthly-newsletter,SQL,,,b8716ff4f5
+L-101951,2026-08-19,Google Ads,brand-search,mql,,,a687f2b581
+L-101952,2026-08-19,GOOGLE,BRAND_SEARCH,SQL,,,e6f1f58294
+L-101953,08/19/2026,adwords,brand-search,lost,,,571b66f3d3
+L-101954,2026-08-19,GOOGLE,Competitor-Search,lost,,,5c9dbb2aeb
+L-101955,2026-08-19,instagram,lead_form_prospecting,Lost,,,d6230933ad
+L-101956,08/19/2026,facebook,retargeting-website-visitors,LOST,,,e9ce5c5b20
+L-101957,2026-08-19,fb,Webinar-Signup,Lost,,,0a842aebac
+L-101958,2026-08-19,Meta,Webinar-Signup,LOST,,,038b5c0140
+L-101959,08/19/2026,seo,,Won,617.56,2026-10-01,b457bc6e8a
+L-101960,2026-08-19,bing organic,,Lost,,,760f90bfaa
+L-101961,2026-08-19,direct,,SQL,,,7368992584
+L-101962,2026-08-19,Website,,Lost,,,3f1a06cff0
+L-101963,2026-08-19,newsletter,monthly-newsletter,MQL,,,14550714a7
+L-101964,2026-08-19,Email,monthly-newsletter,lost,,,0cf801a8bf
+L-101965,2026-08-19,referral,,Lost,,,ded02094d6
+L-101966,08/20/2026,google,BRAND_SEARCH,mql,,,2c668ed827
+L-101967,2026-08-20,GOOGLE,Brand-Search,mql,,,b41d3c9859
+L-101968,2026-08-20,adwords,brand_search,LOST,,,063251561e
+L-101969,2026-08-20,GOOGLE,BRAND_SEARCH,lost,,,900476444d
+L-101970,2026-08-20,GOOGLE,brand_search,lost,,,2e6f627524
+L-101971,2026-08-20,Meta,LEAD_FORM_PROSPECTING,lost,,,44fad5ab17
+L-101972,2026-08-20,instagram,RETARGETING_WEBSITE_VISITORS,LOST,,,720cf2a69a
+L-101973,2026-08-20,facebook,webinar-signup,LOST,,,b7d20f65b3
+L-101974,2026-08-20,fb,webinar-signup,MQL,,,c1901b938f
+L-101975,08/20/2026,newsletter,monthly-newsletter,lost,,,809bdd8ac3
+L-101976,2026-08-20,Referral,,Lost,,,d4a5868874
+L-101977,2026-08-21,Google Ads,BRAND_SEARCH,Won,1634.35,2026-09-25,a37e29bddc
+L-101978,2026-08-21,GOOGLE,brand_search,mql,,,a5394323c3
+L-101979,2026-08-21,facebook,Lead-Form-Prospecting,MQL,,,e99186c2a1
+L-101980,2026-08-21,Meta,Lead-Form-Prospecting,sql,,,fe1d2b11d0
+L-101981,2026-08-21,Meta,lead_form_prospecting,lost,,,729c4cc0fd
+L-101982,2026-08-21,facebook,LEAD_FORM_PROSPECTING,mql,,,03ce986e40
+L-101983,2026-08-21,fb,retargeting-website-visitors,lost,,,8ae7718e1b
+L-101984,2026-08-21,Facebook Ads,webinar-signup,mql,,,a0a9129abc
+L-101985,2026-08-21,instagram,WEBINAR_SIGNUP,mql,,,18426e08b6
+L-101986,2026-08-21,seo,,SQL,,,819870fafa
+L-101987,2026-08-21,google organic,,Lost,,,fee28c259c
+L-101988,2026-08-21,Website,,LOST,,,e52587f6a0
+L-101989,2026-08-21,newsletter,monthly-newsletter,SQL,,,05f667a91a
+L-101990,2026-08-21,newsletter,monthly-newsletter,MQL,,,d6bb1ffaf4
+L-101991,2026-08-21,referral,,lost,,,808999b812
+L-101992,2026-08-21,referral,,lost,,,96a03ef56a
+L-101993,2026-08-21,newsletter,monthly-newsletter,lost,,,e99d482c49
+L-101994,2026-08-22,google / cpc,remarketing-display,Lost,,,6b0bfc8c45
+L-101995,2026-08-22,facebook,RETARGETING_WEBSITE_VISITORS,mql,,,81e76032c3
+L-101996,2026-08-22,Meta,Webinar-Signup,WON,927.02,2026-10-01,94ca4514d1
+L-101997,2026-08-22,google organic,,Lost,,,3fa46f87b5
+L-101998,2026-08-22,bing organic,,sql,,,7c2d51ca94
+L-101999,2026-08-22,bing organic,,MQL,,,ac48bbec17
+L-102000,2026-08-22,seo,,LOST,,,cee4cda3b9
+L-102001,08/22/2026,email campaign,monthly-newsletter,LOST,,,c71b64ef32
+L-102002,2026-08-22,referral,,sql,,,cedbe6fc7f
+L-102003,08/23/2026,GOOGLE,REMARKETING_DISPLAY,Lost,,,3ec29295fd
+L-102004,2026-08-23,facebook,Lead-Form-Prospecting,MQL,,,4438d52946
+L-102005,2026-08-23,instagram,retargeting-website-visitors,lost,,,9a71f6f1a8
+L-102006,2026-08-23,fb,WEBINAR_SIGNUP,LOST,,,e59624ba9d
+L-102007,2026-08-23,seo,,LOST,,,dfd21c922a
+L-102008,2026-08-23,direct,,Lost,,,363b8ee0e0
+L-102009,2026-08-23,referral,,SQL,,,57001bd08e
+L-102010,2026-08-24,google / cpc,brand_search,won,3374.34,2026-09-03,55668e43e1
+L-102011,2026-08-24,GOOGLE,brand-search,lost,,,d4c79e46ae
+L-102012,2026-08-24,GOOGLE,REMARKETING_DISPLAY,mql,,,7bbd86a1ab
+L-102013,2026-08-24,seo,,sql,,,ee4fc60d43
+L-102014,2026-08-24,direct,,MQL,,,e4b04dee79
+L-102015,08/25/2026,google / cpc,brand-search,sql,,,0e2e3a9584
+L-102016,2026-08-25,Google Ads,BRAND_SEARCH,lost,,,afd8460625
+L-102017,2026-08-25,google,COMPETITOR_SEARCH,LOST,,,6c141f8b4c
+L-102018,2026-08-25,fb,LEAD_FORM_PROSPECTING,lost,,,060c953522
+L-102019,08/25/2026,instagram,lead-form-prospecting,Lost,,,a7981813c7
+L-102020,2026-08-25,Meta,retargeting_website_visitors,LOST,,,c946230245
+L-102021,2026-08-25,Facebook Ads,webinar_signup,MQL,,,cad1f80fcf
+L-102022,2026-08-25,(direct),,Lost,,,4ef3f73d69
+L-102023,2026-08-25,direct,,Lost,,,51c49c0042
+L-102024,2026-08-25,Email,monthly-newsletter,lost,,,ce81a4dce0
+L-102025,2026-08-26,fb,LEAD_FORM_PROSPECTING,SQL,,,0763e07207
+L-102026,2026-08-26,facebook,lead-form-prospecting,LOST,,,141a89383c
+L-102027,2026-08-26,instagram,lead-form-prospecting,mql,,,472d47d84c
+L-102028,2026-08-26,instagram,LEAD_FORM_PROSPECTING,Lost,,,fbb58a4321
+L-102029,2026-08-26,facebook,Retargeting-Website-Visitors,lost,,,96797e6c89
+L-102030,2026-08-26,Meta,webinar-signup,mql,,,e198744952
+L-102031,2026-08-26,Organic Search,,Lost,,,43cae322c3
+L-102032,2026-08-26,google organic,,LOST,,,2ada4d4948
+L-102033,2026-08-26,google organic,,Lost,,,cfa37ae656
+L-102034,2026-08-26,email campaign,monthly-newsletter,SQL,,,873432327f
+L-102035,2026-08-26,Referral,,MQL,,,3a40508324
+L-102036,2026-08-27,Podcast ad,,MQL,,,231c84f34f
+L-102037,2026-08-27,Meta,lead_form_prospecting,Lost,,,31f1c86a37
+L-102038,2026-08-27,fb,retargeting_website_visitors,SQL,,,bb9eec1868
+L-102039,2026-08-27,instagram,RETARGETING_WEBSITE_VISITORS,MQL,,,fbd0cb16e9
+L-102040,08/27/2026,instagram,Webinar-Signup,lost,,,d5de1bad90
+L-102041,2026-08-27,seo,,LOST,,,b65a878212
+L-102042,2026-08-27,bing organic,,won,"$1,607.14",2026-09-06,a7033ac676
+L-102043,2026-08-27,Email,monthly-newsletter,SQL,,,3ff65a5aa3
+L-102044,2026-08-27,referral,,Lost,,,a2b6fa6472
+L-102045,2026-08-28,google,Brand-Search,MQL,,,808b9a0113
+L-102046,2026-08-28,GOOGLE,Brand-Search,MQL,,,25d46a1235
+L-102047,2026-08-28,facebook,Retargeting-Website-Visitors,SQL,,,c1a6a21998
+L-102048,2026-08-28,fb,webinar_signup,MQL,,,df41659d74
+L-102049,2026-08-28,fb,Webinar-Signup,lost,,,bc89f32a99
+L-102050,2026-08-28,instagram,webinar-signup,lost,,,cd62d0abcd
+L-102051,2026-08-28,google organic,,lost,,,b0c3ab6793
+L-102052,2026-08-28,bing organic,,lost,,,0f994e4303
+L-102053,2026-08-28,Referral,,Won,1939.92,2026-10-09,7ad667159d
+L-102054,2026-08-29,Google Ads,BRAND_SEARCH,SQL,,,16cf6ad43f
+L-102055,2026-08-29,GOOGLE,Brand-Search,Lost,,,badca21033
+L-102056,2026-08-29,fb,Lead-Form-Prospecting,MQL,,,1dd0f36c28
+L-102057,2026-08-29,facebook,retargeting_website_visitors,MQL,,,0b1d575d69
+L-102058,2026-08-29,fb,Webinar-Signup,sql,,,ea0fcc588e
+L-102059,2026-08-29,bing organic,,SQL,,,f1a4229f14
+L-102060,08/29/2026,seo,,sql,,,9615c5fe34
+L-102061,2026-08-29,direct,,mql,,,467b8ae091
+L-102062,08/29/2026,Email,monthly-newsletter,lost,,,8cdb30e078
+L-102063,2026-08-30,Google Ads,BRAND_SEARCH,MQL,,,0008ed3047
+L-102064,2026-08-30,adwords,brand-search,MQL,,,bb32d48c82
+L-102065,2026-08-30,adwords,remarketing_display,LOST,,,1744c7b976
+L-102066,2026-08-30,google organic,,SQL,,,6e8a393869
+L-102067,2026-08-30,google organic,,SQL,,,8e8edb0ef1
+L-102068,2026-08-30,newsletter,monthly-newsletter,Lost,,,a9ae9ff41d
+L-102069,2026-08-30,referral,,LOST,,,7ca40e0199
+L-102070,2026-08-31,Google Ads,brand_search,SQL,,,745ceef79c
+L-102071,2026-08-31,GOOGLE,COMPETITOR_SEARCH,SQL,,,745bc71822
+L-102072,2026-08-31,fb,lead-form-prospecting,LOST,,,b44a7109c6
+L-102073,2026-08-31,instagram,LEAD_FORM_PROSPECTING,LOST,,,ab171827df
+L-102074,08/31/2026,instagram,retargeting_website_visitors,LOST,,,8da51d7a23
+L-102075,2026-08-31,Organic Search,,SQL,,,8dd2c447bd
+L-102076,2026-08-31,seo,,MQL,,,ae58bb8712
+L-102077,2026-08-31,bing organic,,SQL,,,5f4b2c8bff
+L-102078,08/31/2026,(direct),,Lost,,,6f51a76445
+L-102079,2026-08-31,Partner referral,,lost,,,ded8355a00
+L-102080,2026-09-01,GOOGLE,brand_search,MQL,,,a11038f8e4
+L-102081,09/01/2026,GOOGLE,brand-search,sql,,,3866386c22
+L-102082,2026-09-01,google,BRAND_SEARCH,Lost,,,b4ece321fd
+L-102083,09/01/2026,google / cpc,remarketing-display,mql,,,f2a6e62c01
+L-102084,2026-09-01,Google Ads,autumn_offer_search,lost,,,f163b55bfb
+L-102085,2026-09-01,facebook,lead-form-prospecting,MQL,,,5f930951a6
+L-102086,2026-09-01,facebook,lead_form_prospecting,MQL,,,00f9878ca6
+L-102087,2026-09-01,facebook,webinar_signup,lost,,,6ecf460215
+L-102088,09/01/2026,instagram,Webinar-Signup,Lost,,,5097f9580e
+L-102089,2026-09-01,fb,webinar_signup,sql,,,03ae344b14
+L-102090,2026-09-01,seo,,LOST,,,16a75554fe
+L-102091,2026-09-01,seo,,Lost,,,81e093e2cf
+L-102092,2026-09-01,Referral,,WON,991.75,2026-10-02,91cc259a1b
+L-102093,2026-09-01,Partner referral,,Won,741.67,2026-09-17,77859b6ee4
+L-102094,2026-09-02,google / cpc,brand-search,lost,,,41985d94c0
+L-102095,09/02/2026,Google Ads,BRAND_SEARCH,Lost,,,f4476e6a06
+L-102096,2026-09-02,Google Ads,Competitor-Search,LOST,,,cf4f942b3e
+L-102097,2026-09-02,facebook,Lead-Form-Prospecting,SQL,,,6f8bb107de
+L-102098,09/02/2026,instagram,LEAD_FORM_PROSPECTING,Lost,,,be09f68439
+L-102099,2026-09-02,instagram,webinar-signup,mql,,,8a234d65cf
+L-102100,2026-09-02,seo,,MQL,,,725c2fe996
+L-102101,09/02/2026,bing organic,,Lost,,,559eb01a8e
+L-102102,2026-09-02,referral,,Lost,,,ba2eca29b7
+L-102103,09/02/2026,email campaign,monthly-newsletter,lost,,,8cdb30e078
+L-102104,2026-09-03,google,Autumn-Offer-Search,Lost,,,eeeb7fb03e
+L-102105,2026-09-03,Facebook Ads,lead-form-prospecting,LOST,,,cbc8f16809
+L-102106,2026-09-03,fb,webinar_signup,SQL,,,569e1d5748
+L-102107,2026-09-03,instagram,webinar_signup,Lost,,,7008308982
+L-102108,2026-09-03,Meta,webinar_signup,MQL,,,0b4853338d
+L-102109,09/03/2026,Organic Search,,LOST,,,0c8cfd980c
+L-102110,2026-09-03,seo,,LOST,,,5aee45a744
+L-102111,2026-09-03,email campaign,monthly-newsletter,lost,,,aa3b089388
+L-102112,2026-09-03,referral,,MQL,,,d4c04147f5
+L-102113,09/04/2026,google,Brand-Search,SQL,,,4df84716b7
+L-102114,2026-09-04,Google Ads,autumn_offer_search,LOST,,,0f08839311
+L-102115,2026-09-04,Google Ads,Autumn-Offer-Search,Lost,,,f66855a90d
+L-102116,2026-09-04,Facebook Ads,Lead-Form-Prospecting,MQL,,,638bf6d88b
+L-102117,2026-09-04,facebook,LEAD_FORM_PROSPECTING,MQL,,,70b795c127
+L-102118,2026-09-04,Meta,retargeting-website-visitors,lost,,,49d928c011
+L-102119,2026-09-04,instagram,webinar_signup,LOST,,,53558c7208
+L-102120,2026-09-04,Facebook Ads,WEBINAR_SIGNUP,lost,,,37020f8fa5
+L-102121,2026-09-04,Organic Search,,LOST,,,64e61aa316
+L-102122,2026-09-04,(direct),,mql,,,4189887d52
+L-102123,2026-09-04,Email,monthly-newsletter,WON,"$1,210.43",2026-10-02,a92fd02b45
+L-102124,2026-09-04,referral,,Lost,,,92f2703a23
+L-102125,2026-09-05,google,AUTUMN_OFFER_SEARCH,Lost,,,ca8e75b4bd
+L-102126,2026-09-05,facebook,retargeting_website_visitors,lost,,,75243711ee
+L-102127,2026-09-05,google organic,,Lost,,,018cfcb112
+L-102128,2026-09-05,seo,,sql,,,302e519870
+L-102129,2026-09-05,google organic,,MQL,,,b36e737276
+L-102130,2026-09-05,direct,,mql,,,9bcb964524
+L-102131,2026-09-05,newsletter,monthly-newsletter,Lost,,,e85a422292
+L-102132,09/06/2026,GOOGLE,autumn_offer_search,LOST,,,8227921c1c
+L-102133,2026-09-06,GOOGLE,AUTUMN_OFFER_SEARCH,Won,1462.55,2026-10-19,94e89afbfe
+L-102134,09/06/2026,fb,lead-form-prospecting,MQL,,,2b235aa8e9
+L-102135,2026-09-06,facebook,retargeting-website-visitors,sql,,,a922a112b5
+L-102136,2026-09-06,instagram,Retargeting-Website-Visitors,mql,,,27f20d3aea
+L-102137,2026-09-06,seo,,sql,,,b3323f9bb2
+L-102138,2026-09-06,(direct),,lost,,,bca096ea2f
+L-102139,2026-09-06,Email,monthly-newsletter,WON,1901.6,2026-09-13,fa35362888
+L-102140,2026-09-06,Partner referral,,Won,2456.71,2026-10-09,460cfb2d8a
+L-102141,2026-09-07,google / cpc,competitor-search,MQL,,,680c0a7983
+L-102142,2026-09-07,Google Ads,REMARKETING_DISPLAY,SQL,,,70d403653e
+L-102143,2026-09-07,Google Ads,Autumn-Offer-Search,WON,$804.58,2026-10-10,1699249d85
+L-102144,2026-09-07,Meta,LEAD_FORM_PROSPECTING,lost,,,87f4ae6f01
+L-102145,2026-09-07,facebook,Webinar-Signup,MQL,,,d7f805d526
+L-102146,2026-09-07,Facebook Ads,webinar_signup,mql,,,d76aed5760
+L-102147,2026-09-07,bing organic,,lost,,,ee64dd4384
+L-102148,2026-09-07,Organic Search,,Lost,,,15272926b0
+L-102149,09/07/2026,Email,monthly-newsletter,sql,,,4994ca68d9
+L-102150,2026-09-07,Referral,,mql,,,c3c75fa0cf
+L-102151,2026-09-08,adwords,remarketing_display,SQL,,,69c92c2f78
+L-102152,2026-09-08,google,autumn-offer-search,MQL,,,f27e34be79
+L-102153,2026-09-08,google,autumn_offer_search,lost,,,98fc800953
+L-102154,09/08/2026,fb,Lead-Form-Prospecting,MQL,,,9299cd0df3
+L-102155,2026-09-08,Facebook Ads,RETARGETING_WEBSITE_VISITORS,sql,,,f5f95f299a
+L-102156,2026-09-08,fb,retargeting-website-visitors,MQL,,,e32fc8e230
+L-102157,2026-09-08,Meta,Webinar-Signup,LOST,,,b0cf152c06
+L-102158,2026-09-08,seo,,Lost,,,44b8012d83
+L-102159,2026-09-09,google,brand-search,SQL,,,b844ac1bbe
+L-102160,2026-09-09,GOOGLE,brand-search,LOST,,,f1c5a79a96
+L-101423,06/22/2026,(direct),,lost,,,3182caa526
+L-102161,2026-09-09,adwords,brand_search,won,1515.08,2026-10-27,eae6c7e728
+L-102162,2026-09-09,google,REMARKETING_DISPLAY,Lost,,,920207006d
+L-102163,2026-09-09,GOOGLE,AUTUMN_OFFER_SEARCH,LOST,,,935f07fe07
+L-102164,2026-09-09,facebook,lead-form-prospecting,mql,,,96b7a7d1ba
+L-102165,2026-09-09,fb,Lead-Form-Prospecting,LOST,,,1efcbfa2ca
+L-102166,2026-09-09,Meta,retargeting_website_visitors,Lost,,,329561a574
+L-102167,2026-09-09,fb,webinar_signup,sql,,,a838529f46
+L-102168,2026-09-09,facebook,webinar-signup,SQL,,,75c533af2d
+L-102169,09/09/2026,fb,WEBINAR_SIGNUP,MQL,,,1a39db7ebb
+L-102170,2026-09-09,Organic Search,,SQL,,,7e1f3a3502
+L-102171,2026-09-09,seo,,Lost,,,87f0ad73fb
+L-102172,09/09/2026,Email,monthly-newsletter,LOST,,,ba5e4cdce6
+L-102173,2026-09-10,Google Ads,Competitor-Search,mql,,,ade3ea46a8
+L-102174,2026-09-10,newsletter,monthly-newsletter,mql,,,a0ce5e137f
+L-102175,2026-09-10,Email,monthly-newsletter,MQL,,,16b1b25b70
+L-102176,2026-09-11,google / cpc,Competitor-Search,MQL,,,c87c115895
+L-102177,2026-09-11,GOOGLE,Autumn-Offer-Search,SQL,,,da5d144588
+L-102178,2026-09-11,fb,lead-form-prospecting,WON,"$2,466.71",2026-09-20,8d0c884f7b
+L-102179,2026-09-11,facebook,retargeting_website_visitors,LOST,,,dad46b78f3
+L-102180,2026-09-11,Facebook Ads,webinar-signup,Lost,,,f6e498446d
+L-102181,2026-09-11,instagram,webinar-signup,lost,,,ad8eeb2a03
+L-102182,2026-09-12,google / cpc,BRAND_SEARCH,MQL,,,f8facc2e35
+L-102183,09/12/2026,adwords,remarketing_display,SQL,,,2d2f234d87
+L-102184,2026-09-12,google / cpc,Autumn-Offer-Search,SQL,,,a75f209033
+L-102185,2026-09-12,Meta,lead_form_prospecting,mql,,,450e3020b6
+L-102186,2026-09-12,email campaign,monthly-newsletter,sql,,,0b79e49119
+L-102187,2026-09-13,GOOGLE,BRAND_SEARCH,mql,,,b8fa33dec0
+L-102188,2026-09-13,seo,,MQL,,,35ef9bb09b
+L-102189,2026-09-14,google,BRAND_SEARCH,LOST,,,b9ac0fa13a
+L-102190,09/14/2026,google,brand-search,WON,1614.31,2026-09-21,94c91f8d86
+L-102191,2026-09-14,adwords,COMPETITOR_SEARCH,Lost,,,59c64be810
+L-102192,2026-09-14,google / cpc,autumn_offer_search,LOST,,,9772a4bac6
+L-102193,2026-09-14,fb,lead-form-prospecting,LOST,,,6805e6d708
+L-102194,2026-09-14,Facebook Ads,retargeting-website-visitors,LOST,,,2f9dd03cde
+L-102195,2026-09-14,Meta,WEBINAR_SIGNUP,Won,500.0,2026-09-11,5eb1d94480
+L-102196,2026-09-14,instagram,webinar_signup,LOST,,,7797f3d71d
+L-102197,2026-09-14,google organic,,LOST,,,76293dffae
+L-102198,2026-09-14,google organic,,lost,,,ac69dcce11
+L-102199,2026-09-14,(direct),,LOST,,,14fcc966c6
+L-102200,2026-09-14,Website,,sql,,,50da738817
+L-102201,2026-09-15,Google Ads,brand-search,won,435.92,2026-10-26,3f6f438da3
+L-102202,2026-09-15,GOOGLE,Brand-Search,lost,,,f84c6ced6d
+L-102203,2026-09-15,Google Ads,autumn_offer_search,SQL,,,0c397ab7cc
+L-102204,2026-09-15,Meta,WEBINAR_SIGNUP,SQL,,,c8b5b2872b
+L-102205,2026-09-15,bing organic,,WON,1130.0,2026-10-05,20c71a5cec
+L-102206,2026-09-15,seo,,LOST,,,3e098bfdfb
+L-102207,2026-09-15,Website,,LOST,,,6e9112448d
+L-102208,2026-09-15,Referral,,Won,754.71,2026-10-04,913933c2ed
+L-102209,2026-09-16,google / cpc,brand_search,LOST,,,1dc75e769c
+L-102210,2026-09-16,GOOGLE,brand_search,SQL,,,bb343bf9ce
+L-102211,2026-09-16,adwords,AUTUMN_OFFER_SEARCH,sql,,,2ee3e7589e
+L-102212,2026-09-16,Facebook Ads,Lead-Form-Prospecting,lost,,,2e4af1ff74
+L-102213,2026-09-16,Organic Search,,MQL,,,16a760a7df
+L-102214,2026-09-16,google organic,,sql,,,a9a589c017
+L-102215,2026-09-16,bing organic,,mql,,,7cf8e74535
+L-102216,2026-09-16,bing organic,,Lost,,,e3702adf3b
+L-102217,2026-09-16,Website,,LOST,,,fe3035fa61
+L-102218,2026-09-16,email campaign,monthly-newsletter,SQL,,,0e518ba376
+L-102219,2026-09-16,Referral,,SQL,,,3a27b8f178
+L-102220,2026-09-17,google,brand-search,Won,584.84,2026-10-03,9c8f202a19
+L-102221,09/17/2026,google / cpc,REMARKETING_DISPLAY,won,1367.74,2026-10-15,e034544a6a
+L-102222,2026-09-17,google / cpc,autumn-offer-search,Lost,,,ee5d7dc0fd
+L-102223,2026-09-17,Podcast ad,,Lost,,,02d0d74aa0
+L-102224,2026-09-17,(direct),,Lost,,,7417430eff
+L-102225,2026-09-17,Website,,LOST,,,29b7bb24ab
+L-102226,2026-09-17,newsletter,monthly-newsletter,won,675.29,2026-10-30,4a21e5259f
+L-102227,2026-09-17,email campaign,monthly-newsletter,lost,,,e10d57aef5
+L-102228,2026-09-18,adwords,brand_search,SQL,,,e2a91a0e8b
+L-102229,2026-09-18,adwords,brand_search,mql,,,768be5199e
+L-102230,2026-09-18,Google Ads,AUTUMN_OFFER_SEARCH,Won,2068.0,2026-09-25,57b026d60a
+L-102231,2026-09-18,Meta,Webinar-Signup,sql,,,7412ed553c
+L-102232,2026-09-18,Facebook Ads,webinar-signup,lost,,,0cdae5108b
+L-102233,2026-09-18,bing organic,,SQL,,,1a5a3ede12
+L-102234,2026-09-18,google organic,,Lost,,,f896773d4c
+L-102235,2026-09-18,seo,,MQL,,,9e9e92b9d9
+L-102236,2026-09-18,Website,,SQL,,,5199222b37
+L-102237,2026-09-18,Email,monthly-newsletter,MQL,,,7e1c011cb5
+L-102238,2026-09-19,adwords,brand_search,won,"$2,069.04",2026-10-10,383ff1254b
+L-102239,2026-09-19,google,brand-search,Lost,,,748ebc02b1
+L-102240,2026-09-19,Facebook Ads,Lead-Form-Prospecting,Lost,,,af81eaa853
+L-102241,2026-09-19,instagram,Webinar-Signup,lost,,,282ba5a631
+L-102242,2026-09-19,Facebook Ads,Webinar-Signup,lost,,,5be97c0337
+L-102243,2026-09-19,bing organic,,MQL,,,229ac62e25
+L-102244,2026-09-19,Website,,MQL,,,edb9a1f8c5
+L-102245,2026-09-19,direct,,SQL,,,26285cecb9
+L-102246,2026-09-20,GOOGLE,BRAND_SEARCH,mql,,,519766cd43
+L-102247,2026-09-20,Google Ads,brand_search,lost,,,c150d8929c
+L-102248,2026-09-20,google,BRAND_SEARCH,Lost,,,b3aa32fd19
+L-102249,2026-09-20,adwords,Autumn-Offer-Search,Lost,,,d9da06e439
+L-102250,2026-09-20,Facebook Ads,Lead-Form-Prospecting,WON,1056.44,2026-10-12,13c8386cbc
+L-102251,2026-09-20,Meta,retargeting-website-visitors,Lost,,,1a0228de49
+L-102252,2026-09-20,Facebook Ads,webinar-signup,lost,,,d6d650e1f3
+L-102253,2026-09-20,google organic,,LOST,,,86a3666154
+L-102254,2026-09-20,seo,,Lost,,,3e7afe3780
+L-102255,2026-09-20,google organic,,MQL,,,50d4f7f15f
+L-102256,2026-09-20,email campaign,monthly-newsletter,MQL,,,f2482202f9
+L-102257,09/20/2026,Email,monthly-newsletter,MQL,,,66dec67e8f
+L-102258,2026-09-21,google / cpc,remarketing-display,SQL,,,82f00a8b85
+L-102259,2026-09-21,instagram,retargeting-website-visitors,Lost,,,31562f62e8
+L-102260,2026-09-21,Meta,webinar-signup,MQL,,,e6878ab369
+L-102261,2026-09-21,facebook,Webinar-Signup,lost,,,8c3c253eb3
+L-102262,2026-09-21,newsletter,monthly-newsletter,LOST,,,6eb28fc8c6
+L-102263,2026-09-21,Referral,,lost,,,d229fcd3e2
+L-102264,2026-09-22,GOOGLE,Brand-Search,won,3791.32,2026-11-06,e3fe318a9e
+L-102265,2026-09-22,adwords,competitor-search,LOST,,,e98ad634a7
+L-102266,09/22/2026,Google Ads,remarketing-display,MQL,,,f90035c555
+L-102267,09/22/2026,fb,lead-form-prospecting,SQL,,,bcc3a623ce
+L-102268,2026-09-22,seo,,LOST,,,946b4388f5
+L-102269,2026-09-22,Organic Search,,Won,"$2,315.09",2026-10-10,88da6d33da
+L-102270,2026-09-22,seo,,SQL,,,3fa4ac2176
+L-102271,2026-09-22,google organic,,mql,,,b18a802429
+L-102272,2026-09-22,Email,monthly-newsletter,Lost,,,b7fd9ced09
+L-102273,2026-09-22,Partner referral,,MQL,,,60640ac369
+L-102274,2026-09-23,google / cpc,Brand-Search,Lost,,,5adeb04c83
+L-102275,2026-09-23,google,autumn-offer-search,Lost,,,4dff3c6eb0
+L-102276,2026-09-23,instagram,LEAD_FORM_PROSPECTING,WON,739.89,2026-10-26,af5a18f557
+L-102277,2026-09-23,bing organic,,LOST,,,43072804aa
+L-102278,09/23/2026,seo,,mql,,,504a3e7903
+L-102279,2026-09-23,Organic Search,,LOST,,,ca02874139
+L-102280,2026-09-23,Email,monthly-newsletter,MQL,,,530289a49c
+L-102281,2026-09-23,Referral,,won,1215.58,2026-10-12,fce33bb3e0
+L-102282,2026-09-24,google / cpc,brand-search,won,948.62,2026-11-12,9a8d8957fb
+L-102283,2026-09-24,google,Brand-Search,SQL,,,0fe6d7e558
+L-102284,2026-09-24,Meta,lead-form-prospecting,LOST,,,98c74f555d
+L-102285,2026-09-24,Meta,Lead-Form-Prospecting,SQL,,,a55b1bab8d
+L-102286,2026-09-24,Meta,lead_form_prospecting,Lost,,,04340bd8b6
+L-102287,2026-09-24,Facebook Ads,retargeting_website_visitors,Lost,,,aa8a96b857
+L-102288,2026-09-24,Meta,WEBINAR_SIGNUP,LOST,,,6a29788933
+L-102289,2026-09-24,Website,,mql,,,0c1f74c09c
+L-102290,2026-09-24,Website,,sql,,,453b1dfabe
+L-102291,2026-09-24,Partner referral,,sql,,,f09865f96f
+L-102292,2026-09-25,Google Ads,Brand-Search,MQL,,,66eddb2d45
+L-102293,2026-09-25,adwords,brand_search,Lost,,,ead1893aba
+L-102294,2026-09-25,Facebook Ads,LEAD_FORM_PROSPECTING,LOST,,,7d01903474
+L-102295,09/25/2026,fb,RETARGETING_WEBSITE_VISITORS,lost,,,0e988f00a8
+L-102296,2026-09-25,Facebook Ads,WEBINAR_SIGNUP,LOST,,,a3c75f7f94
+L-102297,09/25/2026,facebook,Webinar-Signup,LOST,,,a224a7dce4
+L-102298,2026-09-25,seo,,Lost,,,8ba47d5fb6
+L-102299,2026-09-26,google / cpc,BRAND_SEARCH,lost,,,50dbf5aafe
+L-102300,2026-09-26,Meta,lead_form_prospecting,mql,,,0934033f08
+L-102301,2026-09-26,fb,RETARGETING_WEBSITE_VISITORS,sql,,,33b039ba0d
+L-102302,2026-09-26,Facebook Ads,WEBINAR_SIGNUP,lost,,,2ccb5e0dab
+L-102303,2026-09-26,bing organic,,LOST,,,2f6f4eb891
+L-102304,09/26/2026,Website,,LOST,,,1f2e795ba5
+L-102305,2026-09-26,Email,monthly-newsletter,Lost,,,d453a3939e
+L-102306,2026-09-26,google organic,,MQL,,,460cfb2d8a
+L-102307,2026-09-27,Google Ads,AUTUMN_OFFER_SEARCH,SQL,,,95933ac61c
+L-102308,2026-09-27,GOOGLE,AUTUMN_OFFER_SEARCH,LOST,,,07ca50e117
+L-102309,2026-09-27,instagram,lead-form-prospecting,lost,,,57b5788525
+L-102310,2026-09-27,fb,retargeting_website_visitors,SQL,,,f0bc728732
+L-102311,2026-09-27,instagram,retargeting_website_visitors,SQL,,,c683bccfa8
+L-102312,2026-09-27,Meta,webinar-signup,LOST,,,92b5c12af0
+L-102313,2026-09-27,Meta,Webinar-Signup,Lost,,,c159393a5d
+L-102314,2026-09-27,bing organic,,Lost,,,1224b9be69
+L-102315,2026-09-27,(direct),,lost,,,89bb2b35a2
+L-102316,2026-09-27,Partner referral,,lost,,,23d1eba173
+L-102317,2026-09-27,Email,monthly-newsletter,SQL,,,0e988f00a8
+L-102318,2026-09-28,google,Brand-Search,LOST,,,7614faa0f5
+L-102319,2026-09-28,GOOGLE,brand-search,LOST,,,ed03aefa62
+L-102320,2026-09-28,google,autumn-offer-search,LOST,,,eaf1fc8f26
+L-102321,2026-09-28,fb,lead-form-prospecting,mql,,,711af9469a
+L-102322,2026-09-28,instagram,Webinar-Signup,LOST,,,c4030b23db
+L-102323,2026-09-28,Partner referral,,won,2955.16,2026-10-29,88db8ee298
+L-102324,2026-09-29,GOOGLE,BRAND_SEARCH,LOST,,,1f597ce0cf
+L-102325,2026-09-29,Google Ads,brand-search,LOST,,,b93e4c23fb
+L-102326,09/29/2026,Google Ads,COMPETITOR_SEARCH,won,2747.62,2026-11-11,0f53e6c977
+L-102327,2026-09-29,Facebook Ads,LEAD_FORM_PROSPECTING,LOST,,,f8d77017c8
+L-102328,2026-09-29,instagram,LEAD_FORM_PROSPECTING,lost,,,176e21b4a2
+L-102329,2026-09-29,fb,lead_form_prospecting,lost,,,a25de13be7
+L-102330,2026-09-29,Meta,lead-form-prospecting,LOST,,,4af4a3ee30
+L-102331,2026-09-29,instagram,lead-form-prospecting,Lost,,,aa734af94f
+L-102332,2026-09-29,Meta,Webinar-Signup,Lost,,,2e7c74eb6a
+L-102333,2026-09-29,seo,,LOST,,,0168ec88eb
+L-102334,2026-09-29,google organic,,WON,1308.21,2026-11-05,ea57d66988
+L-102335,2026-09-29,Website,,LOST,,,60150b8146
+L-102336,2026-09-30,google,BRAND_SEARCH,won,1176.98,2026-11-07,a252c5be0f
+L-102337,2026-09-30,GOOGLE,brand_search,SQL,,,34e442c26c
+L-102338,2026-09-30,google,AUTUMN_OFFER_SEARCH,MQL,,,699349c66a
+L-102339,2026-09-30,Meta,retargeting-website-visitors,mql,,,f5c1204784
+L-102340,2026-09-30,google organic,,SQL,,,62c1ef6252
+L-102341,2026-09-30,seo,,Won,307.88,2026-10-11,d5d6d21f63
+L-102342,2026-09-30,bing organic,,SQL,,,45d21d637a
+L-102343,2026-09-30,bing organic,,lost,,,b8c691a1ad
+L-102344,2026-09-30,Website,,SQL,,,f24e18dcc7
+L-102345,2026-09-30,newsletter,monthly-newsletter,lost,,,e685d0cf83
+L-102346,09/30/2026,Partner referral,,mql,,,8110a437d5
+L-102347,10/01/2026,google / cpc,BRAND_SEARCH,Won,1750.39,2026-11-18,bb38f222b9
+L-102348,2026-10-01,adwords,autumn_offer_search,lost,,,9c15c211ca
+L-102349,10/01/2026,fb,LEAD_FORM_PROSPECTING,lost,,,7eb0ad194d
+L-102350,2026-10-01,facebook,webinar_signup,MQL,,,0777329dc5
+L-102351,10/01/2026,google organic,,lost,,,346828e25c
+L-102352,2026-10-01,Website,,lost,,,7efdea42aa
+L-102353,2026-10-01,newsletter,monthly-newsletter,LOST,,,4a2f7e6184
+L-102354,2026-10-01,email campaign,monthly-newsletter,lost,,,430394c4d8
+L-102355,2026-10-02,fb,lead_form_prospecting,LOST,,,76cc6c7745
+L-102356,2026-10-02,Meta,LEAD_FORM_PROSPECTING,mql,,,9d375816cf
+L-102357,2026-10-02,fb,lead-form-prospecting,Lost,,,1676237f14
+L-102358,2026-10-02,Organic Search,,LOST,,,fecec84000
+L-102359,10/02/2026,google organic,,lost,,,11f6e3c5f3
+L-102360,2026-10-02,direct,,SQL,,,4e41bff5b9
+L-102361,2026-10-02,Email,monthly-newsletter,won,915.71,2026-10-30,25fa7681da
+L-102362,2026-10-02,Referral,,lost,,,39d336a508
+L-102363,2026-10-03,GOOGLE,competitor_search,sql,,,baaa10ce87
+L-102364,2026-10-03,GOOGLE,autumn_offer_search,lost,,,4cd17ececb
+L-102365,2026-10-03,fb,lead-form-prospecting,lost,,,0961dc1d58
+L-102366,2026-10-03,Meta,lead_form_prospecting,LOST,,,1b21a44c4a
+L-102367,10/03/2026,instagram,WEBINAR_SIGNUP,MQL,,,206bda623f
+L-102368,2026-10-03,Organic Search,,WON,$899.23,2026-10-11,82060cfba5
+L-102369,2026-10-03,(direct),,mql,,,8ea848096e
+L-102370,2026-10-03,newsletter,monthly-newsletter,sql,,,921c0a8411
+L-102371,2026-10-03,email campaign,monthly-newsletter,Won,812.64,2026-10-11,7d0853d212
+L-102372,2026-10-03,newsletter,monthly-newsletter,LOST,,,9e4aa4b837
+L-102373,2026-10-04,Google Ads,REMARKETING_DISPLAY,SQL,,,5169041328
+L-102374,2026-10-04,Meta,lead-form-prospecting,MQL,,,8c04a7083d
+L-102375,2026-10-04,fb,Retargeting-Website-Visitors,sql,,,c7c4a360a6
+L-102376,2026-10-04,Facebook Ads,webinar-signup,SQL,,,6217a3f0be
+L-102377,2026-10-04,seo,,LOST,,,ac94fc2275
+L-102378,10/04/2026,Organic Search,,MQL,,,f1882cbb08
+L-102379,2026-10-04,bing organic,,Lost,,,93c5f93dca
+L-102380,10/04/2026,google organic,,lost,,,75ba0ca93f
+L-102381,2026-10-04,(direct),,LOST,,,0263616032
+L-102382,10/05/2026,google,BRAND_SEARCH,MQL,,,6c8c306073
+L-102383,2026-10-05,google,BRAND_SEARCH,SQL,,,ff7ae32c9a
+L-102384,2026-10-05,adwords,BRAND_SEARCH,sql,,,63420d2799
+L-102385,2026-10-05,Google Ads,brand-search,won,$844.11,2026-10-12,0a3eb4a3ee
+L-102386,2026-10-05,Google Ads,Brand-Search,Lost,,,050cf832b3
+L-102387,2026-10-05,Facebook Ads,LEAD_FORM_PROSPECTING,mql,,,e394fe41ec
+L-102388,2026-10-05,Meta,lead-form-prospecting,lost,,,45b43cdbe2
+L-102389,10/05/2026,google organic,,MQL,,,e380343d4d
+L-102390,2026-10-05,google organic,,SQL,,,7f11ed5768
+L-102391,2026-10-05,seo,,won,$915.30,2026-11-16,b04317abe4
+L-102392,2026-10-05,Website,,sql,,,ca3a36fc4e
+L-102393,2026-10-05,newsletter,monthly-newsletter,mql,,,693151bb94
+L-102394,2026-10-05,email campaign,monthly-newsletter,LOST,,,284fc34028
+L-102395,2026-10-06,adwords,BRAND_SEARCH,LOST,,,9e28d30ca3
+L-102396,2026-10-06,seo,,SQL,,,5d01c08038
+L-102397,2026-10-07,google,Autumn-Offer-Search,LOST,,,da68a522b9
+L-102398,2026-10-07,google / cpc,autumn-offer-search,MQL,,,718bb814cc
+L-102399,2026-10-07,instagram,LEAD_FORM_PROSPECTING,lost,,,eef99773b2
+L-102400,2026-10-07,fb,Retargeting-Website-Visitors,lost,,,45dd354aa4
+L-102401,2026-10-07,Meta,WEBINAR_SIGNUP,Lost,,,a3ca66b8b7
+L-102402,2026-10-07,instagram,webinar-signup,MQL,,,d76ecd8788
+L-102403,10/07/2026,google organic,,lost,,,042c0c9e4b
+L-102404,2026-10-07,seo,,LOST,,,66f84b241f
+L-102405,2026-10-07,Email,monthly-newsletter,Won,744.69,2026-10-24,1fc433c4f0
+L-102406,2026-10-07,email campaign,monthly-newsletter,SQL,,,ab19e012e5
+L-102407,2026-10-08,google / cpc,brand_search,LOST,,,6dab2f4642
+L-102408,2026-10-08,GOOGLE,REMARKETING_DISPLAY,Lost,,,0bfe32d7e1
+L-102409,2026-10-08,facebook,Lead-Form-Prospecting,Lost,,,bab6a9e66b
+L-102410,2026-10-08,facebook,lead_form_prospecting,mql,,,dfa450f04f
+L-102411,2026-10-08,Facebook Ads,RETARGETING_WEBSITE_VISITORS,lost,,,97d3fc8621
+L-102412,2026-10-08,Meta,webinar-signup,LOST,,,c01b6046ee
+L-102413,2026-10-08,Organic Search,,WON,"$1,329.48",2026-11-20,c70bab99ee
+L-102414,2026-10-08,google organic,,Lost,,,1abfcc8e33
+L-102415,2026-10-08,Partner referral,,won,607.29,2026-11-18,9db71d2e0f
+L-102416,2026-10-09,adwords,BRAND_SEARCH,lost,,,d848eee6b2
+L-102417,2026-10-09,GOOGLE,brand-search,WON,880.74,2026-10-19,a2fa6a2e9f
+L-102418,2026-10-09,google,COMPETITOR_SEARCH,MQL,,,87567351cb
+L-102419,2026-10-09,instagram,retargeting-website-visitors,LOST,,,e61b2597f3
+L-102420,2026-10-09,instagram,Webinar-Signup,LOST,,,2b03c5607e
+L-102421,2026-10-09,fb,WEBINAR_SIGNUP,lost,,,41a6bdaf11
+L-102422,2026-10-09,Meta,WEBINAR_SIGNUP,LOST,,,deab4c150a
+L-102423,2026-10-09,direct,,mql,,,9564051dd8
+L-102424,2026-10-09,direct,,Lost,,,ca09bdbd25
+L-102425,2026-10-09,newsletter,monthly-newsletter,SQL,,,61c36f62b6
+L-102426,2026-10-10,adwords,brand_search,Lost,,,105b44102f
+L-102427,2026-10-10,Google Ads,Remarketing-Display,lost,,,3702782c34
+L-102428,10/10/2026,GOOGLE,AUTUMN_OFFER_SEARCH,SQL,,,899eb88096
+L-102429,2026-10-10,facebook,lead-form-prospecting,Lost,,,cfcf32cd14
+L-102430,2026-10-10,instagram,Retargeting-Website-Visitors,mql,,,5db83df101
+L-102431,2026-10-10,bing organic,,mql,,,e11e557621
+L-102432,2026-10-10,email campaign,monthly-newsletter,Lost,,,7d27ccc1dd
+L-102433,2026-10-11,Google Ads,Remarketing-Display,Lost,,,76993b1792
+L-102434,2026-10-11,adwords,autumn-offer-search,won,780.04,2026-10-31,47c58e411e
+L-102435,2026-10-11,Meta,lead-form-prospecting,WON,1923.32,2026-10-22,625c9557ea
+L-102436,2026-10-11,(direct),,Lost,,,25fb3431dd
+L-102437,2026-10-11,Email,monthly-newsletter,MQL,,,39d336a508
+L-102438,2026-10-12,Google Ads,BRAND_SEARCH,LOST,,,ae6093418a
+L-102439,2026-10-12,GOOGLE,brand_search,Lost,,,2434f5b8eb
+L-102440,10/12/2026,google / cpc,autumn_offer_search,SQL,,,423c3dbcd8
+L-102441,2026-10-12,Facebook Ads,lead_form_prospecting,lost,,,c641e327ee
+L-102442,2026-10-12,fb,Lead-Form-Prospecting,sql,,,500242fb7e
+L-102443,2026-10-12,facebook,WEBINAR_SIGNUP,Lost,,,7a2e5146bd
+L-102444,2026-10-12,bing organic,,lost,,,b40f445302
+L-102445,10/12/2026,Website,,lost,,,7b25b08a57
+L-102446,2026-10-12,(direct),,Lost,,,1b1a710bdf
+L-102447,2026-10-12,direct,,LOST,,,13c2f6b14d
+L-102448,2026-10-13,adwords,Brand-Search,MQL,,,9d28596e80
+L-102449,10/13/2026,adwords,brand_search,Lost,,,8be20ef794
+L-102450,2026-10-13,google,brand_search,SQL,,,1d5f380b5b
+L-102451,2026-10-13,GOOGLE,competitor-search,lost,,,95351399ed
+L-102452,2026-10-13,GOOGLE,autumn-offer-search,lost,,,12de4c4944
+L-102453,2026-10-13,Facebook Ads,LEAD_FORM_PROSPECTING,Lost,,,08f0fd1ea9
+L-102454,2026-10-13,Meta,lead-form-prospecting,MQL,,,954a8c6e28
+L-102455,2026-10-13,Facebook Ads,lead-form-prospecting,Lost,,,3532c2c61a
+L-102456,2026-10-13,instagram,webinar-signup,SQL,,,c165cf9236
+L-102457,10/13/2026,fb,webinar-signup,Lost,,,53edfc1ab2
+L-102458,2026-10-13,google organic,,lost,,,8cfc947bc1
+L-102459,2026-10-13,google organic,,lost,,,1b533679f2
+L-102460,2026-10-14,google / cpc,BRAND_SEARCH,LOST,,,38633ad91a
+L-102461,2026-10-14,adwords,remarketing-display,SQL,,,9f43c84b21
+L-102462,2026-10-14,facebook,LEAD_FORM_PROSPECTING,Lost,,,d8d7a7d4f6
+L-102463,2026-10-14,facebook,LEAD_FORM_PROSPECTING,LOST,,,982bf84a05
+L-102464,2026-10-14,facebook,Retargeting-Website-Visitors,sql,,,e9928a44dd
+L-102465,2026-10-14,fb,Webinar-Signup,MQL,,,3e2af32711
+L-102466,2026-10-14,Organic Search,,SQL,,,0ff93268ef
+L-102467,2026-10-14,seo,,Won,1216.13,2026-11-18,9e1d0fc8c2
+L-102468,2026-10-14,(direct),,Lost,,,48566fe0df
+L-102469,2026-10-14,Referral,,lost,,,08e5c013c2
+L-102470,2026-10-15,google,brand-search,Won,1585.56,2026-10-27,c8b1f4dd88
+L-102471,2026-10-15,google / cpc,brand-search,lost,,,9f35496673
+L-102472,2026-10-15,Google Ads,competitor_search,Lost,,,5806d2af43
+L-102473,2026-10-15,adwords,remarketing_display,LOST,,,0e946cf4be
+L-102474,2026-10-15,adwords,Autumn-Offer-Search,lost,,,3266c7f340
+L-102475,2026-10-15,adwords,autumn_offer_search,won,$500.00,2026-10-12,7b1343d7f9
+L-102476,2026-10-15,Facebook Ads,lead-form-prospecting,MQL,,,17a41326f8
+L-102477,2026-10-15,Facebook Ads,LEAD_FORM_PROSPECTING,MQL,,,3490fcc940
+L-102478,2026-10-15,fb,lead-form-prospecting,SQL,,,72e6d4f65e
+L-102479,2026-10-15,fb,lead-form-prospecting,LOST,,,9f57869db0
+L-102480,2026-10-15,facebook,webinar_signup,LOST,,,e51a56b638
+L-102481,2026-10-15,Organic Search,,Lost,,,2897d4d81b
+L-102482,2026-10-15,seo,,Lost,,,bda8eb963a
+L-102483,10/15/2026,Website,,SQL,,,df50be6294
+L-102484,10/15/2026,(direct),,LOST,,,45232e84ea
+L-102485,2026-10-15,Email,monthly-newsletter,MQL,,,101b1beaa3
+L-102486,2026-10-15,Referral,,SQL,,,b05a94ca8a
+L-102487,2026-10-16,GOOGLE,brand_search,Lost,,,23c59ac867
+L-102488,2026-10-16,adwords,BRAND_SEARCH,Lost,,,9419b1af69
+L-102489,2026-10-16,google,autumn_offer_search,SQL,,,7e7bac9b44
+L-102490,2026-10-16,Google Ads,autumn_offer_search,sql,,,6e0a9c4b09
+L-102491,2026-10-16,Facebook Ads,lead-form-prospecting,LOST,,,5a6e145fa4
+L-102492,2026-10-16,Facebook Ads,LEAD_FORM_PROSPECTING,WON,689.41,2026-11-01,5b1863f159
+L-102493,10/16/2026,instagram,RETARGETING_WEBSITE_VISITORS,SQL,,,c980e2811b
+L-102494,2026-10-16,Meta,webinar-signup,lost,,,7acb3232ab
+L-102495,2026-10-16,direct,,SQL,,,37ec89cea7
+L-102496,2026-10-16,email campaign,monthly-newsletter,SQL,,,bc51a2427a
+L-102497,2026-10-17,Google Ads,BRAND_SEARCH,LOST,,,59de9c8ed1
+L-102498,2026-10-17,GOOGLE,brand_search,sql,,,c102351b4f
+L-102499,2026-10-17,Google Ads,remarketing_display,Lost,,,164605dd14
+L-102500,2026-10-17,facebook,lead-form-prospecting,lost,,,d67a2ab300
+L-102501,2026-10-17,fb,WEBINAR_SIGNUP,lost,,,01da2855e3
+L-102502,2026-10-17,fb,webinar-signup,LOST,,,0bb1e03ca6
+L-102503,2026-10-17,facebook,WEBINAR_SIGNUP,SQL,,,f76b7cbb92
+L-102504,2026-10-17,Organic Search,,mql,,,ec1c63c39b
+L-102505,2026-10-17,newsletter,monthly-newsletter,WON,1220.94,2026-11-20,de6f98e008
+L-102506,2026-10-18,adwords,brand-search,Lost,,,9203c50ab3
+L-102507,2026-10-18,google,Brand-Search,MQL,,,3a535830aa
+L-102508,2026-10-18,adwords,Competitor-Search,mql,,,32e2d4c43c
+L-102509,2026-10-18,GOOGLE,remarketing-display,lost,,,234cb7310c
+L-102510,2026-10-18,google / cpc,autumn-offer-search,sql,,,63e50ef872
+L-102511,2026-10-18,instagram,LEAD_FORM_PROSPECTING,Lost,,,4a9aba4c01
+L-102512,2026-10-18,facebook,Lead-Form-Prospecting,won,1145.53,2026-10-28,9f2e187603
+L-102513,10/18/2026,instagram,retargeting-website-visitors,LOST,,,7ed8a29687
+L-102514,2026-10-18,instagram,webinar_signup,LOST,,,4e71fef0ab
+L-102515,2026-10-18,seo,,lost,,,cb55d25c83
+L-102516,2026-10-18,(direct),,MQL,,,419295e162
+L-102517,2026-10-18,Referral,,WON,453.04,2026-10-31,2a02c27ee1
+L-102518,2026-10-19,GOOGLE,Brand-Search,lost,,,23c2d52a58
+L-102519,2026-10-19,adwords,BRAND_SEARCH,LOST,,,8f6b0376f0
+L-102520,2026-10-19,facebook,LEAD_FORM_PROSPECTING,SQL,,,650d1d5dbc
+L-102521,2026-10-19,Facebook Ads,LEAD_FORM_PROSPECTING,lost,,,60ba4d436d
+L-102522,2026-10-19,Facebook Ads,LEAD_FORM_PROSPECTING,LOST,,,8a15152d78
+L-101609,2026-07-14,GOOGLE,BRAND_SEARCH,sql,,,5739323a07
+L-102523,2026-10-19,instagram,LEAD_FORM_PROSPECTING,Lost,,,73c0a00701
+L-102524,2026-10-19,fb,RETARGETING_WEBSITE_VISITORS,mql,,,e6cf237be0
+L-102525,2026-10-19,Meta,webinar_signup,SQL,,,929be2c179
+L-102526,2026-10-19,facebook,WEBINAR_SIGNUP,LOST,,,f0089742f0
+L-102527,2026-10-19,fb,WEBINAR_SIGNUP,LOST,,,260f4fbd2b
+L-102528,2026-10-19,seo,,Lost,,,d7a65a158b
+L-102529,2026-10-19,(direct),,Lost,,,f94a411b06
+L-102530,2026-10-19,newsletter,monthly-newsletter,lost,,,6de1de9299
+L-102531,2026-10-19,Partner referral,,mql,,,5608842230
+L-102532,2026-10-20,google,BRAND_SEARCH,sql,,,3e825aac2e
+L-102533,2026-10-20,fb,retargeting-website-visitors,LOST,,,23922d2afe
+L-102534,2026-10-20,seo,,MQL,,,6611d9b407
+L-102535,2026-10-20,bing organic,,SQL,,,29c3545cd8
+L-102536,2026-10-20,Email,monthly-newsletter,LOST,,,f131107d36
+L-102537,2026-10-20,Referral,,Lost,,,d6c448ebc5
+L-102538,2026-10-21,adwords,AUTUMN_OFFER_SEARCH,SQL,,,04b13c78db
+L-102539,10/21/2026,instagram,webinar-signup,Lost,,,8078b2a65d
+L-102540,2026-10-21,Meta,WEBINAR_SIGNUP,SQL,,,eddc2b1537
+L-102541,2026-10-21,google organic,,MQL,,,e257ff5548
+L-102542,2026-10-21,referral,,won,322.29,2026-11-30,40d9d5815d
+L-102543,2026-10-22,Google Ads,brand_search,sql,,,1782d10a80
+L-102544,2026-10-22,adwords,BRAND_SEARCH,LOST,,,00541d0136
+L-102545,2026-10-22,google / cpc,BRAND_SEARCH,lost,,,f0332066bf
+L-102546,2026-10-22,adwords,COMPETITOR_SEARCH,MQL,,,e1723e860e
+L-102547,2026-10-22,adwords,autumn-offer-search,WON,896.25,2026-11-21,7504ecf2fc
+L-102548,2026-10-22,facebook,Retargeting-Website-Visitors,lost,,,870878d2bd
+L-102549,2026-10-22,Organic Search,,sql,,,a161a90374
+L-102550,2026-10-22,bing organic,,mql,,,2fa6a55cfd
+L-102551,2026-10-23,Meta,LEAD_FORM_PROSPECTING,SQL,,,5eca2e8da6
+L-102552,2026-10-23,facebook,WEBINAR_SIGNUP,lost,,,26693ec251
+L-102553,2026-10-23,google organic,,lost,,,76ce8a4293
+L-102554,2026-10-23,bing organic,,sql,,,c69ab4a698
+L-102555,2026-10-23,seo,,LOST,,,f89ffb5fa9
+L-102556,2026-10-23,Organic Search,,Lost,,,68876895c2
+L-102557,2026-10-23,(direct),,LOST,,,945f71ff4c
+L-102558,2026-10-23,email campaign,monthly-newsletter,sql,,,e9f7c12030
+L-102559,2026-10-23,email campaign,monthly-newsletter,SQL,,,e3daf63750
+L-102560,2026-10-24,google / cpc,remarketing_display,Lost,,,ca9a6b7a29
+L-102561,2026-10-24,adwords,AUTUMN_OFFER_SEARCH,MQL,,,b576c82262
+L-102562,2026-10-24,GOOGLE,Autumn-Offer-Search,won,$602.68,2026-11-12,737ed4a540
+L-102563,2026-10-24,facebook,LEAD_FORM_PROSPECTING,lost,,,d09ba67574
+L-102564,2026-10-24,bing organic,,Lost,,,08da581e29
+L-102565,2026-10-24,bing organic,,lost,,,48dee730eb
+L-102566,2026-10-24,newsletter,monthly-newsletter,LOST,,,8434418d4c
+L-102567,10/24/2026,Partner referral,,WON,$976.51,2026-11-01,e626fd8253
+L-102568,2026-10-25,adwords,Remarketing-Display,SQL,,,ccf141be04
+L-102569,2026-10-25,GOOGLE,Autumn-Offer-Search,MQL,,,faf9082fbd
+L-102570,2026-10-25,fb,LEAD_FORM_PROSPECTING,lost,,,686892e0c7
+L-102571,10/25/2026,facebook,lead-form-prospecting,Lost,,,ef19baa1fd
+L-102572,2026-10-25,fb,Webinar-Signup,sql,,,7b31b53390
+L-102573,2026-10-25,bing organic,,lost,,,7e7d7d38cf
+L-102574,10/25/2026,bing organic,,lost,,,a4324a803a
+L-102575,2026-10-25,direct,,lost,,,59f87e970e
+L-102576,2026-10-25,(direct),,Won,"$1,753.99",2026-11-23,390fe66ed6
+L-102577,2026-10-25,newsletter,monthly-newsletter,Lost,,,a9c30501d2
+L-102578,2026-10-25,Partner referral,,SQL,,,55b1ec2961
+L-102579,2026-10-26,Google Ads,brand_search,LOST,,,7b8400bf6e
+L-102580,2026-10-26,google / cpc,Remarketing-Display,LOST,,,fc50b1d09f
+L-102581,2026-10-26,Facebook Ads,Lead-Form-Prospecting,SQL,,,f8314d4b4e
+L-102582,2026-10-26,Meta,Lead-Form-Prospecting,Lost,,,09417baa39
+L-102583,2026-10-26,Meta,LEAD_FORM_PROSPECTING,mql,,,d09ae27ece
+L-102584,10/26/2026,Meta,Retargeting-Website-Visitors,LOST,,,d5e52baa7c
+L-102585,2026-10-26,Organic Search,,SQL,,,4fb781cf4c
+L-102586,2026-10-26,google organic,,sql,,,e451a59b65
+L-102587,2026-10-26,(direct),,Lost,,,04fc1616b1
+L-102588,2026-10-26,direct,,won,1008.43,2026-12-08,c2fe94ff67
+L-102589,2026-10-26,Email,monthly-newsletter,SQL,,,8bb63b5c5f
+L-102590,2026-10-26,email campaign,monthly-newsletter,SQL,,,2d264ced70
+L-102591,2026-10-26,email campaign,monthly-newsletter,Lost,,,cd14d8eae0
+L-102592,2026-10-27,Google Ads,Brand-Search,Lost,,,833d117149
+L-102593,2026-10-27,adwords,brand-search,won,$795.10,2026-12-14,ea5f2acb16
+L-102594,2026-10-27,Google Ads,Brand-Search,LOST,,,8bd21dd567
+L-102595,2026-10-27,google / cpc,autumn-offer-search,Lost,,,d7c4c467de
+L-102596,2026-10-27,fb,Webinar-Signup,MQL,,,67a7fc93ca
+L-102597,2026-10-27,google organic,,lost,,,e799c23641
+L-102598,2026-10-27,(direct),,SQL,,,f37a37593d
+L-102599,2026-10-27,Email,monthly-newsletter,LOST,,,7a4bd814a2
+L-102600,10/27/2026,email campaign,monthly-newsletter,LOST,,,b2b9f5f903
+L-102601,10/28/2026,GOOGLE,brand_search,lost,,,7114762da4
+L-102602,2026-10-28,Google Ads,remarketing_display,Lost,,,5d00b5ee14
+L-102603,2026-10-28,Google Ads,AUTUMN_OFFER_SEARCH,Lost,,,370185216f
+L-102604,10/28/2026,fb,RETARGETING_WEBSITE_VISITORS,Won,1114.8,2026-12-16,968b8657d5
+L-102605,2026-10-28,Meta,webinar-signup,LOST,,,5d24a64a6b
+L-102606,2026-10-28,Meta,webinar-signup,lost,,,0522a01cb0
+L-102607,2026-10-28,email campaign,monthly-newsletter,Lost,,,d3a6366100
+L-102608,2026-10-28,referral,,SQL,,,f82fc9cc19
+L-102609,2026-10-29,google / cpc,brand_search,SQL,,,76f78dd77a
+L-102610,2026-10-29,google,BRAND_SEARCH,MQL,,,ea594c100c
+L-102611,2026-10-29,GOOGLE,competitor-search,sql,,,f68e8cdc0b
+L-102612,2026-10-29,Facebook Ads,LEAD_FORM_PROSPECTING,lost,,,3c0317201f
+L-102613,2026-10-29,fb,lead_form_prospecting,lost,,,cff831a42e
+L-102614,2026-10-29,instagram,LEAD_FORM_PROSPECTING,SQL,,,1a688c2b33
+L-102615,2026-10-29,facebook,Lead-Form-Prospecting,MQL,,,6bcf948688
+L-102616,10/29/2026,instagram,retargeting_website_visitors,SQL,,,32218e942e
+L-102617,2026-10-29,instagram,webinar_signup,LOST,,,3a70f3bbcd
+L-102618,2026-10-29,google organic,,LOST,,,9270a64fb3
+L-102619,2026-10-29,(direct),,SQL,,,4d4172f01c
+L-102620,2026-10-29,Email,monthly-newsletter,sql,,,4e538ec545
+L-102621,10/29/2026,Partner referral,,LOST,,,91713d0a0f
+L-102622,10/30/2026,Google Ads,brand_search,Lost,,,ae18d9d476
+L-102623,2026-10-30,GOOGLE,brand_search,lost,,,51cfc85399
+L-102624,2026-10-30,google / cpc,BRAND_SEARCH,SQL,,,f0b1c3f9d5
+L-102625,2026-10-30,adwords,BRAND_SEARCH,LOST,,,eafccdb72c
+L-102626,2026-10-30,facebook,lead_form_prospecting,MQL,,,9019aabe5a
+L-102627,2026-10-30,facebook,lead_form_prospecting,LOST,,,292f840b62
+L-102628,2026-10-30,instagram,Webinar-Signup,mql,,,29c359a437
+L-102629,2026-10-30,bing organic,,Lost,,,eb7930986b
+L-102630,10/30/2026,Organic Search,,MQL,,,9f3c9c1cd2
+L-102631,2026-10-30,(direct),,lost,,,88b88edf3a
+L-102632,2026-10-30,newsletter,monthly-newsletter,lost,,,220bf6c417
+L-102633,2026-10-30,newsletter,monthly-newsletter,won,812.86,2026-11-19,af3d0120f7
+L-102634,2026-10-30,(direct),,LOST,,,7ed8a29687
+L-102635,2026-10-31,GOOGLE,brand_search,sql,,,309de9b518
+L-102636,2026-10-31,GOOGLE,Brand-Search,Lost,,,c23a5b23ea
+L-102637,2026-10-31,google / cpc,remarketing_display,Lost,,,63e58e1370
+L-102638,2026-10-31,Facebook Ads,lead-form-prospecting,LOST,,,26c771f56c
+L-102639,2026-10-31,facebook,Webinar-Signup,LOST,,,cc60e23d57
+L-102640,2026-10-31,seo,,SQL,,,ba15b66499
+L-102641,2026-10-31,(direct),,LOST,,,b5ca8492aa
+L-102642,2026-10-31,email campaign,monthly-newsletter,sql,,,7ee5d6ab9b
+L-102643,2026-10-31,Referral,,SQL,,,04452f03c9
+L-102644,2026-11-01,google,autumn_offer_search,LOST,,,93bfa1bbd9
+L-102645,2026-11-01,google organic,,LOST,,,56eecb09e5
+L-102646,2026-11-01,direct,,LOST,,,12b3264e5e
+L-102647,2026-11-01,newsletter,monthly-newsletter,Lost,,,b2bdc6a804
+L-102648,2026-11-01,referral,,SQL,,,ebfcda940d
+L-102649,11/02/2026,google,brand-search,MQL,,,4dea58faaf
+L-102650,2026-11-02,GOOGLE,AUTUMN_OFFER_SEARCH,Lost,,,665ebd6c93
+L-102651,2026-11-02,instagram,webinar-signup,lost,,,526b2f92d6
+L-102652,2026-11-02,Meta,webinar-signup,MQL,,,e65b385a6a
+L-102653,2026-11-02,bing organic,,Lost,,,52660a7799
+L-102654,2026-11-02,newsletter,monthly-newsletter,Lost,,,f7fdbf27b0
+L-102655,2026-11-03,google,brand-search,SQL,,,567247fae2
+L-102656,2026-11-03,google / cpc,Brand-Search,mql,,,c9856188e7
+L-102657,2026-11-03,google / cpc,COMPETITOR_SEARCH,MQL,,,4ddc902b7a
+L-102658,2026-11-03,GOOGLE,remarketing_display,mql,,,ff88cf22ad
+L-102659,2026-11-03,Meta,Lead-Form-Prospecting,Lost,,,bb55315e27
+L-102660,2026-11-03,Meta,Retargeting-Website-Visitors,mql,,,6ec5291309
+L-102661,2026-11-03,Facebook Ads,webinar-signup,SQL,,,d7228abcd7
+L-102662,2026-11-03,Meta,webinar_signup,lost,,,5645d2067e
+L-102663,2026-11-03,referral,,MQL,,,4c7dfd151b
+L-102664,2026-11-04,google / cpc,brand_search,LOST,,,39f40e24dd
+L-102665,2026-11-04,google,Competitor-Search,SQL,,,2b00476b2e
+L-102666,11/04/2026,adwords,autumn-offer-search,sql,,,0a275006d7
+L-102667,2026-11-04,GOOGLE,autumn_offer_search,Lost,,,183a341cc8
+L-102668,2026-11-04,Meta,lead-form-prospecting,Lost,,,e68373c5c7
+L-102669,2026-11-04,facebook,LEAD_FORM_PROSPECTING,LOST,,,bc6ce470af
+L-102670,2026-11-04,Facebook Ads,RETARGETING_WEBSITE_VISITORS,LOST,,,a4c965afa7
+L-102671,2026-11-04,instagram,webinar-signup,SQL,,,5ca4902e72
+L-102672,2026-11-04,instagram,WEBINAR_SIGNUP,LOST,,,8cb8fa7348
+L-102673,2026-11-04,google organic,,LOST,,,4a7b06583b
+L-102674,2026-11-04,direct,,mql,,,fbd96c270c
+L-102675,2026-11-04,newsletter,monthly-newsletter,MQL,,,67624a7cab
+L-102676,2026-11-04,referral,,MQL,,,f7a83e78b1
+L-102677,2026-11-05,adwords,brand_search,lost,,,cce4bde475
+L-102678,2026-11-05,adwords,Brand-Search,LOST,,,17c3acd9ca
+L-102679,2026-11-05,adwords,brand_search,Lost,,,8a77ff4810
+L-102680,11/05/2026,adwords,REMARKETING_DISPLAY,lost,,,94f2228efb
+L-102681,2026-11-05,GOOGLE,autumn_offer_search,MQL,,,fac34e1629
+L-102682,2026-11-05,Facebook Ads,lead_form_prospecting,Lost,,,caa08aee11
+L-102683,2026-11-05,Meta,retargeting-website-visitors,LOST,,,9f8a7102d8
+L-102684,2026-11-05,fb,Webinar-Signup,Lost,,,fc828aa03e
+L-102685,2026-11-05,Organic Search,,Lost,,,43816a47ad
+L-102686,2026-11-05,newsletter,monthly-newsletter,LOST,,,f527d26d0c
+L-102687,2026-11-05,Referral,,SQL,,,26144b45a4
+L-102688,11/06/2026,adwords,brand_search,SQL,,,9aaafb8006
+L-102689,11/06/2026,GOOGLE,Brand-Search,lost,,,a10721a813
+L-102690,2026-11-06,google,competitor_search,LOST,,,c8a7d98c3e
+L-102691,2026-11-06,google,Autumn-Offer-Search,Lost,,,3be4ba28fc
+L-102692,2026-11-06,Facebook Ads,retargeting-website-visitors,lost,,,3c7137e5ec
+L-102693,2026-11-06,Organic Search,,mql,,,38bd38fafa
+L-102694,2026-11-06,google organic,,Won,352.55,2026-11-27,46843e7994
+L-102695,2026-11-06,bing organic,,Lost,,,d2b5fe16c1
+L-102696,2026-11-06,(direct),,Won,1260.42,2026-12-11,fb5e1df2e2
+L-102697,2026-11-06,email campaign,monthly-newsletter,Lost,,,13f8cbb96e
+L-102698,2026-11-07,adwords,brand_search,SQL,,,fa3a10fd0f
+L-102699,11/07/2026,instagram,lead-form-prospecting,lost,,,377ad1ef02
+L-102700,2026-11-07,facebook,lead_form_prospecting,lost,,,7fc2255b2c
+L-102701,11/07/2026,facebook,WEBINAR_SIGNUP,Lost,,,5416b6e4d3
+L-102702,2026-11-07,instagram,webinar-signup,LOST,,,5e8f286cdb
+L-102703,2026-11-07,facebook,WEBINAR_SIGNUP,MQL,,,b4ebf8e648
+L-102704,2026-11-07,bing organic,,LOST,,,da603bfb90
+L-102705,2026-11-07,Organic Search,,LOST,,,bcfe1f4ee7
+L-102706,2026-11-07,direct,,SQL,,,bda077da25
+L-102707,2026-11-07,Website,,won,782.57,2026-11-15,8941191db3
+L-102708,2026-11-07,email campaign,monthly-newsletter,won,1472.33,2026-12-23,066399839f
+L-102709,11/07/2026,Email,monthly-newsletter,MQL,,,77f25d2c85
+L-102710,2026-11-07,Referral,,Won,576.46,2026-11-26,62cb720f38
+L-102711,2026-11-08,adwords,Brand-Search,LOST,,,92a1d72be8
+L-102712,2026-11-08,google,Autumn-Offer-Search,MQL,,,0ee3ad0b6e
+L-102713,11/08/2026,Facebook Ads,lead_form_prospecting,Lost,,,6789383fb3
+L-102714,2026-11-08,facebook,lead-form-prospecting,LOST,,,aa49e2b4f4
+L-102715,11/08/2026,seo,,SQL,,,ff23b989fa
+L-102716,11/08/2026,bing organic,,LOST,,,bf503e19e9
+L-102717,2026-11-08,Website,,LOST,,,cf2c84740d
+L-102718,2026-11-08,email campaign,monthly-newsletter,lost,,,d9cb1e7a8c
+L-102719,2026-11-08,Partner referral,,WON,1415.78,2026-12-24,fab2ee47db
+L-102720,2026-11-09,Google Ads,brand-search,lost,,,70b9a693ef
+L-102721,2026-11-09,GOOGLE,BRAND_SEARCH,won,284.27,2026-11-23,6cf8d1aae8
+L-102722,2026-11-09,google,brand_search,LOST,,,388dc10914
+L-102723,11/09/2026,Google Ads,brand_search,Lost,,,6be41f5845
+L-102724,2026-11-09,google,competitor_search,Lost,,,67d072d994
+L-102725,2026-11-09,google / cpc,remarketing_display,SQL,,,e16f2d0a1b
+L-102726,2026-11-09,Facebook Ads,retargeting_website_visitors,LOST,,,8cd079759d
+L-102727,2026-11-09,facebook,webinar_signup,lost,,,41aeefc38e
+L-102728,2026-11-09,instagram,WEBINAR_SIGNUP,LOST,,,8ce0005105
+L-102729,2026-11-09,google organic,,SQL,,,00929a097e
+L-102730,2026-11-09,google organic,,MQL,,,784cfa0607
+L-102731,2026-11-09,seo,,lost,,,3dc14988c8
+L-102732,2026-11-09,Website,,Lost,,,5cecd6b988
+L-102733,2026-11-09,Email,monthly-newsletter,lost,,,15b21d1924
+L-102734,2026-11-09,email campaign,monthly-newsletter,LOST,,,af5fb0ca70
+L-102735,2026-11-10,adwords,BRAND_SEARCH,lost,,,8486a6d4ba
+L-102736,2026-11-10,GOOGLE,autumn-offer-search,SQL,,,6e3a95416f
+L-102737,2026-11-10,fb,LEAD_FORM_PROSPECTING,LOST,,,67abe01571
+L-102738,2026-11-10,Facebook Ads,RETARGETING_WEBSITE_VISITORS,won,815.49,2026-11-20,d6a6d5ab1c
+L-102739,2026-11-10,Meta,WEBINAR_SIGNUP,Lost,,,0d088270ec
+L-102740,2026-11-10,bing organic,,Won,$765.33,2026-12-10,fa55d25466
+L-102741,2026-11-10,newsletter,monthly-newsletter,LOST,,,ea5391a1f4
+L-102742,11/11/2026,GOOGLE,BRAND_SEARCH,LOST,,,1a0963161c
+L-102743,2026-11-11,instagram,RETARGETING_WEBSITE_VISITORS,LOST,,,dcd5186ad4
+L-102744,2026-11-11,Meta,WEBINAR_SIGNUP,SQL,,,719c026b25
+L-102745,2026-11-11,seo,,Lost,,,0dbed40c9c
+L-102746,2026-11-11,(direct),,Lost,,,3f5b4abe4b
+L-102747,2026-11-11,Referral,,Lost,,,79ab867e53
+L-102748,2026-11-12,adwords,COMPETITOR_SEARCH,LOST,,,5e677f2b3b
+L-102749,2026-11-12,google / cpc,competitor_search,LOST,,,55d0672972
+L-102750,2026-11-12,Meta,Lead-Form-Prospecting,LOST,,,3baabb7d32
+L-102751,2026-11-12,fb,LEAD_FORM_PROSPECTING,SQL,,,35568b5a8d
+L-102752,2026-11-12,instagram,retargeting_website_visitors,SQL,,,b5e9291608
+L-102753,2026-11-12,fb,webinar_signup,lost,,,dd7529a2f6
+L-102754,2026-11-12,facebook,webinar_signup,LOST,,,b2a515a145
+L-102755,2026-11-12,bing organic,,sql,,,80541a1fab
+L-102756,2026-11-12,(direct),,MQL,,,0693e77ff9
+L-102757,2026-11-12,Partner referral,,MQL,,,89bb110f4b
+L-102758,2026-11-13,adwords,brand_search,Lost,,,c2e3b0f45d
+L-102759,2026-11-13,google,BRAND_SEARCH,lost,,,c98bdf7e7e
+L-102760,2026-11-13,GOOGLE,autumn-offer-search,Lost,,,bb62f80d94
+L-102761,2026-11-13,google / cpc,AUTUMN_OFFER_SEARCH,Lost,,,92466cdadd
+L-102762,2026-11-13,Google Ads,AUTUMN_OFFER_SEARCH,lost,,,1e353fe8c3
+L-102763,2026-11-13,Meta,lead_form_prospecting,won,1466.72,2026-12-14,522f16ec7f
+L-102764,2026-11-13,fb,lead-form-prospecting,MQL,,,47a4773a78
+L-102765,2026-11-13,instagram,retargeting-website-visitors,sql,,,bf23817db9
+L-102766,2026-11-13,instagram,WEBINAR_SIGNUP,lost,,,aafe546eed
+L-102767,2026-11-13,facebook,WEBINAR_SIGNUP,sql,,,2e1c1e4c10
+L-102768,2026-11-13,direct,,Lost,,,398cfaeea8
+L-102769,2026-11-13,Website,,sql,,,5437ec649a
+L-102770,2026-11-13,email campaign,monthly-newsletter,LOST,,,f41ad95dfa
+L-102771,2026-11-13,Partner referral,,SQL,,,1b63bec0cf
+L-102772,2026-11-14,GOOGLE,BRAND_SEARCH,won,1675.88,2026-11-28,913f34bdb6
+L-102773,2026-11-14,Google Ads,brand-search,Lost,,,459a048d5b
+L-102774,2026-11-14,instagram,lead-form-prospecting,Lost,,,8726889e4a
+L-102775,2026-11-14,fb,retargeting_website_visitors,lost,,,4a3f173407
+L-102776,2026-11-14,bing organic,,LOST,,,18abda4e04
+L-102777,2026-11-15,google / cpc,brand_search,MQL,,,16e23e12f0
+L-102778,2026-11-15,google,competitor-search,lost,,,e74daf3bea
+L-102779,2026-11-15,GOOGLE,autumn_offer_search,lost,,,82d960ca79
+L-102780,2026-11-15,Facebook Ads,lead-form-prospecting,LOST,,,eb099a344a
+L-102781,2026-11-15,Meta,Lead-Form-Prospecting,MQL,,,7fa31c6761
+L-102782,2026-11-15,Facebook Ads,webinar-signup,SQL,,,2fa97198e4
+L-102783,2026-11-15,Meta,webinar-signup,lost,,,1163771964
+L-102784,2026-11-15,Organic Search,,SQL,,,4fbd5602ab
+L-102785,2026-11-15,google organic,,lost,,,13e4b7405a
+L-102786,2026-11-15,direct,,MQL,,,7c48726803
+L-102787,2026-11-15,Website,,won,600.62,2026-12-08,cfb87d6e7a
+L-102788,2026-11-15,newsletter,monthly-newsletter,LOST,,,8a95709b28
+L-102789,2026-11-15,newsletter,monthly-newsletter,SQL,,,b498e2cca7
+L-102790,2026-11-15,Referral,,MQL,,,469d13b149
+L-102791,2026-11-16,Google Ads,brand-search,Won,1729.56,2026-12-18,fb91f97c16
+L-102792,2026-11-16,adwords,remarketing-display,SQL,,,b9a35de603
+L-102793,2026-11-16,Google Ads,AUTUMN_OFFER_SEARCH,Won,908.74,2026-12-10,0aa9d0716a
+L-102794,2026-11-16,Facebook Ads,retargeting-website-visitors,LOST,,,69d00f207b
+L-102795,2026-11-16,instagram,retargeting-website-visitors,MQL,,,8a68bfe4fe
+L-102796,2026-11-16,fb,webinar_signup,Lost,,,1cb85975b0
+L-102797,11/16/2026,google organic,,mql,,,0348ae3a47
+L-102798,2026-11-16,Organic Search,,SQL,,,47893a9348
+L-102799,11/17/2026,google / cpc,COMPETITOR_SEARCH,SQL,,,d3079a8055
+L-102800,2026-11-17,google / cpc,autumn-offer-search,SQL,,,990a7ab509
+L-102801,2026-11-17,Google Ads,autumn_offer_search,SQL,,,76c25905bf
+L-102802,TBD,facebook,lead_form_prospecting,Lost,,,e849a69acc
+L-102803,2026-11-17,facebook,retargeting_website_visitors,mql,,,43a7e19fac
+L-102804,2026-11-17,Meta,Webinar-Signup,lost,,,a415c2b871
+L-102805,2026-11-17,Email,monthly-newsletter,won,2288.1,2026-12-18,8e76f3e6e1
+L-102806,2026-11-17,email campaign,monthly-newsletter,MQL,,,c595ce8a80
+L-102807,2026-11-17,Email,monthly-newsletter,SQL,,,aa1d8b6c98
+L-102808,2026-11-17,Partner referral,,Lost,,,9ea920935f
+L-102809,2026-11-18,GOOGLE,brand_search,LOST,,,67b87276f0
+L-102810,2026-11-18,google,brand-search,MQL,,,9398a494d1
+L-102811,2026-11-18,fb,Lead-Form-Prospecting,lost,,,118f654132
+L-102812,2026-11-18,fb,LEAD_FORM_PROSPECTING,LOST,,,964c80d6c6
+L-102813,2026-11-18,facebook,webinar-signup,lost,,,880257ac68
+L-102814,2026-11-18,google organic,,Lost,,,362c9266a4
+L-102815,2026-11-18,google organic,,won,1531.85,2026-12-19,834d2de4cb
+L-102816,2026-11-18,bing organic,,SQL,,,c401387010
+L-102817,2026-11-18,seo,,mql,,,46082b3c90
+L-102818,2026-11-18,direct,,LOST,,,1c4ecce990
+L-102819,2026-11-18,Partner referral,,MQL,,,531ba6b2ce
+L-102820,2026-11-19,GOOGLE,brand_search,mql,,,2c625924b2
+L-102821,11/19/2026,adwords,Brand-Search,lost,,,7fd58756bb
+L-102822,2026-11-19,GOOGLE,Brand-Search,lost,,,cf90274b6a
+L-102823,2026-11-19,adwords,BRAND_SEARCH,Lost,,,0360fa95f1
+L-102824,2026-11-19,google,remarketing_display,Won,1226.11,2026-11-26,470bcc9032
+L-102825,2026-11-19,GOOGLE,Autumn-Offer-Search,SQL,,,7c1965befc
+L-102826,2026-11-19,Meta,lead-form-prospecting,lost,,,3daf3b32b9
+L-102827,2026-11-19,fb,Retargeting-Website-Visitors,LOST,,,d1204ec480
+L-102828,2026-11-19,fb,Webinar-Signup,mql,,,262f58a848
+L-102829,2026-11-19,facebook,webinar_signup,Lost,,,6b0b8a93b1
+L-102830,2026-11-19,seo,,Lost,,,363e573ce2
+L-102831,11/19/2026,Website,,LOST,,,7c9aac8b79
+L-102832,2026-11-19,Email,monthly-newsletter,sql,,,a50ee1ec9d
+L-102833,2026-11-19,Partner referral,,SQL,,,57a5e55d3a
+L-102834,2026-11-19,Referral,,lost,,,196e274881
+L-102835,2026-11-20,google / cpc,Brand-Search,lost,,,7eb3341bf8
+L-102836,2026-11-20,GOOGLE,Autumn-Offer-Search,SQL,,,49bbe1fa3b
+L-102837,2026-11-20,GOOGLE,autumn-offer-search,Lost,,,3ed67e7010
+L-102838,2026-11-20,Meta,lead-form-prospecting,LOST,,,6d7fbb667d
+L-102839,2026-11-20,fb,lead_form_prospecting,SQL,,,6bf81d4272
+L-102840,2026-11-20,facebook,LEAD_FORM_PROSPECTING,SQL,,,6db624c283
+L-102841,2026-11-20,instagram,Retargeting-Website-Visitors,Lost,,,289353e111
+L-102842,2026-11-20,fb,webinar-signup,Lost,,,641d270e2b
+L-102843,2026-11-20,Meta,webinar-signup,lost,,,a07a7c61f7
+L-102844,2026-11-20,Organic Search,,SQL,,,6da1f2cce6
+L-102845,2026-11-20,Organic Search,,sql,,,553459f752
+L-102846,2026-11-20,(direct),,Lost,,,7caf17b2a6
+L-102847,2026-11-20,newsletter,monthly-newsletter,SQL,,,1227c28d0c
+L-102848,2026-11-20,Partner referral,,Lost,,,84a2c11893
+L-102849,2026-11-21,GOOGLE,summer-sale-test,WON,807.08,2026-12-01,491547c5db
+L-102850,2026-11-21,google / cpc,competitor-search,MQL,,,3ee88859dd
+L-102851,2026-11-21,facebook,Lead-Form-Prospecting,sql,,,46c768d2e4
+L-102852,2026-11-21,Facebook Ads,Lead-Form-Prospecting,Lost,,,deaad41a73
+L-102853,2026-11-21,instagram,retargeting_website_visitors,Lost,,,38e0778fce
+L-102854,2026-11-21,fb,Webinar-Signup,SQL,,,f37d2fb0ae
+L-102855,2026-11-21,instagram,webinar_signup,MQL,,,5dd59cbab8
+L-102856,11/21/2026,Facebook Ads,webinar_signup,sql,,,64ac32371b
+L-102857,2026-11-21,instagram,WEBINAR_SIGNUP,lost,,,ee50634f9e
+L-102858,2026-11-21,google organic,,sql,,,8270f82c5d
+L-102859,2026-11-21,(direct),,LOST,,,472a28e8cd
+L-102860,2026-11-21,direct,,SQL,,,cdd06bddc5
+L-102861,2026-11-21,Partner referral,,LOST,,,a06823c869
+L-102862,2026-11-22,google,brand_search,MQL,,,6253b5af5a
+L-102863,2026-11-22,adwords,Competitor-Search,lost,,,6ae0357af5
+L-102864,2026-11-22,Meta,LEAD_FORM_PROSPECTING,lost,,,f8584aa3d5
+L-102865,2026-11-22,facebook,webinar-signup,SQL,,,24f28f2eaf
+L-102866,2026-11-22,facebook,WEBINAR_SIGNUP,SQL,,,3ec6301690
+L-102867,11/22/2026,Website,,LOST,,,65ec2adb5f
+L-102868,2026-11-22,email campaign,monthly-newsletter,MQL,,,0371fd053b
+L-102869,2026-11-23,google,Brand-Search,LOST,,,0133516dac
+L-102870,2026-11-23,GOOGLE,brand_search,LOST,,,111ce20449
+L-102871,2026-11-23,fb,Lead-Form-Prospecting,SQL,,,229971e205
+L-102872,2026-11-23,instagram,LEAD_FORM_PROSPECTING,lost,,,8f06269f70
+L-102873,2026-11-23,Meta,lead_form_prospecting,MQL,,,5efc415175
+L-102874,2026-11-23,fb,webinar_signup,SQL,,,5879a6470c
+L-102875,2026-11-23,google organic,,SQL,,,86f39fe641
+L-102876,2026-11-23,bing organic,,mql,,,82bbd6ef33
+L-102877,11/23/2026,google organic,,LOST,,,a393bb52ab
+L-102878,2026-11-23,newsletter,monthly-newsletter,won,981.99,2026-12-14,480fae2755
+L-102879,2026-11-23,email campaign,monthly-newsletter,mql,,,450fba4244
+L-102880,2026-11-23,Partner referral,,LOST,,,e4628cdff8
+L-102881,2026-11-24,google,competitor-search,Lost,,,03a3a01a1b
+L-102882,2026-11-24,google / cpc,remarketing_display,SQL,,,099bb2e446
+L-102883,2026-11-24,GOOGLE,Remarketing-Display,Lost,,,e3279edbac
+L-102884,2026-11-24,adwords,autumn-offer-search,MQL,,,6f1a531cf9
+L-102885,2026-11-24,fb,retargeting_website_visitors,Lost,,,07dd65fdf2
+L-102886,2026-11-24,Meta,webinar-signup,mql,,,5e8ba17407
+L-102887,2026-11-24,bing organic,,Lost,,,82c2d67063
+L-102888,2026-11-24,seo,,Lost,,,4829c08f29
+L-102889,2026-11-24,Organic Search,,WON,635.3,2026-12-14,6328c2cbfc
+L-102890,11/24/2026,Website,,LOST,,,e777d70311
+L-102891,2026-11-25,GOOGLE,brand_search,Lost,,,35de773d4f
+L-102892,2026-11-25,adwords,Brand-Search,LOST,,,d00119d5d3
+L-102893,2026-11-25,GOOGLE,brand-search,mql,,,c6dffe2dbc
+L-102894,2026-11-25,adwords,Autumn-Offer-Search,Lost,,,ec907627b4
+L-102895,2026-11-25,adwords,autumn-offer-search,Won,"$1,183.59",2026-12-21,2078ce872d
+L-102896,2026-11-25,facebook,Lead-Form-Prospecting,lost,,,79cb1984d0
+L-102897,2026-11-25,google organic,,lost,,,590d44ab64
+L-102898,11/25/2026,seo,,sql,,,a8bd25e347
+L-102899,2026-11-26,adwords,brand_search,SQL,,,ad1ecc9af6
+L-102900,11/26/2026,GOOGLE,brand-search,sql,,,95946239de
+L-102901,2026-11-26,GOOGLE,autumn_offer_search,mql,,,d6208f2390
+L-102902,2026-11-26,facebook,lead-form-prospecting,SQL,,,ab7a6dfc6d
+L-100631,2026-03-24,Website,,lost,,,a027c7655a
+L-102903,2026-11-26,instagram,lead_form_prospecting,Lost,,,6b3e4569c1
+L-102904,2026-11-26,facebook,retargeting_website_visitors,mql,,,6511b9e56c
+L-102905,2026-11-26,Facebook Ads,Webinar-Signup,lost,,,ab357cc20c
+L-102906,2026-11-26,Organic Search,,won,1081.71,2026-12-21,495192afa7
+L-102907,2026-11-26,google organic,,Lost,,,8081f21460
+L-102908,2026-11-26,Website,,lost,,,16e4f96c65
+L-101432,2026-06-23,instagram,Retargeting-Website-Visitors,LOST,,,6ba565cd41
+L-102909,2026-11-26,bing organic,,sql,,,6253b5af5a
+L-102910,2026-11-27,google,Competitor-Search,SQL,,,b17eaed43c
+L-102911,2026-11-27,Google Ads,Remarketing-Display,lost,,,e3dbba4c4f
+L-102912,2026-11-27,Facebook Ads,lead-form-prospecting,SQL,,,c48f39f8f3
+L-102913,2026-11-27,seo,,won,1348.29,2026-12-07,98d21d0696
+L-102914,2026-11-27,google organic,,MQL,,,3c96b16459
+L-102915,2026-11-27,direct,,MQL,,,ba1d2c5ae2
+L-102916,2026-11-27,(direct),,lost,,,cf00e8c059
+L-102917,2026-11-27,newsletter,monthly-newsletter,Won,1431.89,2026-12-25,f7881d2168
+L-102918,2026-11-27,email campaign,monthly-newsletter,lost,,,2c0b7b9c01
+L-102919,11/28/2026,instagram,Retargeting-Website-Visitors,lost,,,4a80fb89ee
+L-102920,11/28/2026,facebook,webinar_signup,SQL,,,ddbbc326e5
+L-102921,2026-11-28,instagram,webinar-signup,lost,,,a55b216412
+L-102922,2026-11-28,seo,,MQL,,,7a7ec805c2
+L-102923,11/29/2026,Google Ads,brand_search,Lost,,,5baab15294
+L-102924,2026-11-29,Meta,lead-form-prospecting,WON,2282.96,2026-12-16,e9301e35cb
+L-102925,11/29/2026,Facebook Ads,lead_form_prospecting,lost,,,5e8e9a6a6a
+L-102926,2026-11-29,instagram,retargeting-website-visitors,mql,,,c7f27d4e92
+L-102927,11/29/2026,Meta,webinar-signup,MQL,,,65de0e1824
+L-102928,TBD,google organic,,lost,,,0e0a14a9f1
+L-102929,2026-11-29,google organic,,LOST,,,a6df7f6207
+L-102930,2026-11-29,Organic Search,,sql,,,c65c6e7e01
+L-102931,2026-11-29,Website,,sql,,,432f02bf5d
+L-102932,2026-11-29,(direct),,MQL,,,98450fa0b1
+L-102933,2026-11-29,Email,monthly-newsletter,sql,,,72f2a930fe
+L-102934,11/30/2026,google,COMPETITOR_SEARCH,MQL,,,d564346e31
+L-102935,2026-11-30,GOOGLE,AUTUMN_OFFER_SEARCH,LOST,,,030ab68866
+L-102936,2026-11-30,Facebook Ads,Lead-Form-Prospecting,lost,,,6cb5e8f105
+L-102937,2026-11-30,instagram,webinar-signup,MQL,,,e8c6e7b054
+L-102938,2026-11-30,bing organic,,SQL,,,f040ce922c
+L-102939,2026-11-30,bing organic,,lost,,,385f67ce49
+L-102940,2026-11-30,direct,,SQL,,,6147db2124
+L-102941,2026-12-01,google,Brand-Search,MQL,,,bfaa8fd309
+L-102942,2026-12-01,GOOGLE,COMPETITOR_SEARCH,LOST,,,6adacc0bfc
+L-102943,12/01/2026,adwords,Autumn-Offer-Search,lost,,,c56894520a
+L-102944,2026-12-01,google,autumn_offer_search,SQL,,,9ccddedd24
+L-102945,2026-12-01,instagram,lead_form_prospecting,lost,,,08891b3e6a
+L-102946,2026-12-01,Meta,lead-form-prospecting,LOST,,,065b24da29
+L-102947,2026-12-01,facebook,lead_form_prospecting,MQL,,,b9c35e62d8
+L-102948,2026-12-01,facebook,retargeting_website_visitors,LOST,,,750d174a20
+L-102949,2026-12-01,Organic Search,,lost,,,3a7263e1e0
+L-102950,12/01/2026,google organic,,Lost,,,bdea285bde
+L-102951,2026-12-01,Organic Search,,LOST,,,e87d721ae1
+L-102952,2026-12-01,Organic Search,,SQL,,,d82452260d
+L-102953,12/01/2026,(direct),,sql,,,c9a28b2e14
+L-102954,2026-12-02,google / cpc,brand_search,Lost,,,5a1c24f102
+L-102955,2026-12-02,GOOGLE,remarketing-display,LOST,,,db9ed530f7
+L-102956,2026-12-02,google,autumn-offer-search,MQL,,,defe66f861
+L-102957,12/02/2026,instagram,LEAD_FORM_PROSPECTING,Lost,,,2ee7f6dec2
+L-102958,2026-12-02,Organic Search,,Lost,,,cc0a7d8551
+L-102959,2026-12-02,newsletter,monthly-newsletter,LOST,,,1418011cfb
+L-102960,2026-12-03,GOOGLE,Brand-Search,SQL,,,08b2d35cb1
+L-102961,2026-12-03,google organic,,MQL,,,3a70d294b7
+L-102962,2026-12-03,Website,,MQL,,,f32c59adbb
+L-102963,2026-12-03,Email,monthly-newsletter,SQL,,,d33aa9b02b
+L-102964,2026-12-03,newsletter,monthly-newsletter,lost,,,065b24da29
+L-102965,2026-12-04,google,Remarketing-Display,LOST,,,2f77705cdc
+L-102966,2026-12-04,GOOGLE,autumn_offer_search,lost,,,33b50e33d7
+L-102967,2026-12-04,Website,,lost,,,3673b0aaf0
+L-102968,2026-12-04,referral,,SQL,,,159d484003
+L-102969,2026-12-05,GOOGLE,brand-search,Lost,,,9719134417
+L-102970,2026-12-05,GOOGLE,REMARKETING_DISPLAY,lost,,,bad72a3062
+L-102971,2026-12-05,seo,,SQL,,,89119d5cb0
+L-102972,2026-12-05,(direct),,lost,,,6cc9ef4cdf
+L-102973,2026-12-06,GOOGLE,BRAND_SEARCH,WON,447.02,2026-12-26,df0c686931
+L-102974,2026-12-06,google,REMARKETING_DISPLAY,MQL,,,acc0942bdf
+L-102975,2026-12-06,Google Ads,AUTUMN_OFFER_SEARCH,Lost,,,fd7a982635
+L-102976,2026-12-06,adwords,autumn_offer_search,SQL,,,bc3edb4050
+L-102977,2026-12-06,instagram,LEAD_FORM_PROSPECTING,LOST,,,0a0bd1fe08
+L-102978,2026-12-06,instagram,lead-form-prospecting,LOST,,,5a05ec28ed
+L-102979,2026-12-06,google organic,,LOST,,,8701a4b9bd
+L-102980,2026-12-06,Organic Search,,Lost,,,145f0e75e7
+L-102981,2026-12-06,bing organic,,Lost,,,1cc3c68354
+L-102982,2026-12-06,email campaign,monthly-newsletter,sql,,,4da48043a5
+L-102983,2026-12-07,GOOGLE,brand-search,Lost,,,991d69047d
+L-102984,2026-12-07,adwords,competitor_search,lost,,,80acfc9e2f
+L-102985,2026-12-07,google / cpc,Autumn-Offer-Search,Lost,,,bf7a52e4f6
+L-102986,2026-12-07,google organic,,LOST,,,2f5fe5581d
+L-102987,2026-12-07,seo,,LOST,,,824ba74d82
+L-102988,2026-12-07,(direct),,Lost,,,88fd879360
+L-102989,2026-12-07,Email,monthly-newsletter,mql,,,6aec4f16ec
+L-102990,2026-12-08,Google Ads,brand-search,MQL,,,6390bc850e
+L-102991,2026-12-08,google / cpc,AUTUMN_OFFER_SEARCH,Lost,,,0c43a414a2
+L-102992,2026-12-08,facebook,Lead-Form-Prospecting,Lost,,,3184c291a6
+L-102993,2026-12-08,Facebook Ads,RETARGETING_WEBSITE_VISITORS,SQL,,,8672bd355a
+L-102994,2026-12-08,bing organic,,lost,,,9448ec8cc6
+L-102995,2026-12-08,email campaign,monthly-newsletter,Lost,,,22de458daf
+L-102996,2026-12-08,referral,,lost,,,8b4776fcba
+L-102997,2026-12-09,Facebook Ads,LEAD_FORM_PROSPECTING,MQL,,,d2a49bc679
+L-102998,2026-12-09,fb,RETARGETING_WEBSITE_VISITORS,MQL,,,6b31c8c87f
+L-102999,2026-12-09,google organic,,LOST,,,4454550f94
+L-103000,12/09/2026,google organic,,mql,,,099411bd98
+L-103001,12/09/2026,seo,,Lost,,,d9c11aa7ba
+L-103002,2026-12-09,Organic Search,,lost,,,4f0b9fec78
+L-103003,12/09/2026,seo,,MQL,,,9ab0727fa8
+L-103004,2026-12-09,Email,monthly-newsletter,lost,,,b9c35e62d8
+L-103005,2026-12-10,adwords,COMPETITOR_SEARCH,Lost,,,52e9289e9d
+L-103006,2026-12-10,Meta,LEAD_FORM_PROSPECTING,Lost,,,b935398963
+L-103007,2026-12-10,fb,retargeting-website-visitors,Lost,,,c5e50ebfaf
+L-103008,2026-12-10,google organic,,mql,,,96a68e851a
+L-103009,2026-12-10,google organic,,SQL,,,b26dbbf0f8
+L-103010,2026-12-10,Email,monthly-newsletter,SQL,,,a122b76d0e
+L-103011,2026-12-11,google / cpc,Brand-Search,mql,,,b32d03fb11
+L-103012,2026-12-11,adwords,BRAND_SEARCH,sql,,,751b8c674a
+L-103013,2026-12-11,GOOGLE,brand_search,SQL,,,a27bc3b7b1
+L-103014,12/11/2026,GOOGLE,Autumn-Offer-Search,lost,,,cae12ac803
+L-103015,2026-12-11,google,Autumn-Offer-Search,SQL,,,b8d6e88c2c
+L-103016,12/11/2026,instagram,lead_form_prospecting,SQL,,,1803b0c4c0
+L-103017,2026-12-11,Meta,lead-form-prospecting,SQL,,,8be43d482d
+L-103018,2026-12-11,(direct),,LOST,,,6970709b65
+L-103019,2026-12-11,newsletter,monthly-newsletter,MQL,,,1e1742b052
+L-103020,2026-12-11,newsletter,monthly-newsletter,mql,,,bcab1635f0
+L-103021,2026-12-12,Organic Search,,lost,,,4ecb430603
+L-103022,2026-12-12,Website,,LOST,,,26dbd141b4
+L-103023,2026-12-12,Website,,LOST,,,004b4742fc
+L-103024,2026-12-12,Partner referral,,Lost,,,be832bd042
+L-103025,2026-12-13,GOOGLE,BRAND_SEARCH,LOST,,,3a9ac10809
+L-103026,2026-12-13,GOOGLE,BRAND_SEARCH,sql,,,3cf3c818b7
+L-103027,2026-12-13,Meta,lead_form_prospecting,mql,,,ce6d4aa116
+L-103028,2026-12-13,instagram,lead-form-prospecting,MQL,,,9ae780ac62
+L-103029,2026-12-13,Meta,lead_form_prospecting,sql,,,f5dfa5db11
+L-103030,2026-12-13,fb,lead-form-prospecting,LOST,,,486c04e0d4
+L-103031,2026-12-13,seo,,MQL,,,74f3150cf7
+L-103032,2026-12-13,direct,,SQL,,,bd48e8c79a
+L-103033,12/14/2026,Facebook Ads,Lead-Form-Prospecting,lost,,,48345439ff
+L-103034,2026-12-14,facebook,lead_form_prospecting,MQL,,,35b1bd449c
+L-103035,2026-12-14,facebook,lead-form-prospecting,mql,,,f7f83b6c67
+L-103036,2026-12-14,Organic Search,,sql,,,0b4f94f545
+L-103037,12/14/2026,google organic,,sql,,,d322be2e23
+L-103038,2026-12-14,google organic,,LOST,,,bfb6413eda
+L-103039,2026-12-14,Website,,MQL,,,8fcb9fa5ec
+L-103040,2026-12-14,(direct),,Lost,,,126f442446
+L-103041,2026-12-14,referral,,Won,"$2,548.03",2026-12-26,2a967bdaf2
+L-103042,2026-12-15,google,Autumn-Offer-Search,Lost,,,8c707452ae
+L-103043,2026-12-15,GOOGLE,Autumn-Offer-Search,LOST,,,6093feba88
+L-103044,2026-12-15,Facebook Ads,LEAD_FORM_PROSPECTING,LOST,,,e7de441c40
+L-103045,2026-12-15,facebook,lead_form_prospecting,lost,,,7db546e571
+L-103046,2026-12-15,instagram,lead_form_prospecting,Lost,,,5975acb371
+L-103047,2026-12-15,seo,,sql,,,bf60a525ef
+L-103048,2026-12-15,Organic Search,,mql,,,b7bd1eb06f
+L-103049,2026-12-15,Website,,SQL,,,ac126a9d3c
+L-103050,2026-12-15,newsletter,monthly-newsletter,sql,,,705eebafad
+L-103051,2026-12-16,google,REMARKETING_DISPLAY,Lost,,,437ef32adc
+L-103052,2026-12-16,adwords,Autumn-Offer-Search,sql,,,7230b4c334
+L-103053,2026-12-16,Meta,lead_form_prospecting,lost,,,06480957a4
+L-103054,2026-12-16,Facebook Ads,lead_form_prospecting,MQL,,,df43e01c80
+L-103055,2026-12-16,fb,Retargeting-Website-Visitors,MQL,,,35c43b5ba7
+L-103056,2026-12-16,facebook,retargeting_website_visitors,sql,,,c6a6d87a72
+L-103057,2026-12-16,bing organic,,SQL,,,920be82a0b
+L-103058,2026-12-16,seo,,MQL,,,47d9e211e3
+L-103059,2026-12-16,Organic Search,,lost,,,08bd0cafd8
+L-103060,2026-12-16,newsletter,monthly-newsletter,lost,,,be3dfebb6e
+L-103061,2026-12-17,google / cpc,brand_search,sql,,,573ef9f977
+L-103062,2026-12-17,Google Ads,Autumn-Offer-Search,SQL,,,d5662b901c
+L-103063,2026-12-17,instagram,LEAD_FORM_PROSPECTING,sql,,,136d279518
+L-103064,2026-12-17,direct,,SQL,,,e28c2ce5e6
+L-103065,2026-12-17,(direct),,lost,,,b525b2e968
+L-103066,2026-12-18,fb,lead-form-prospecting,LOST,,,d34d6d1283
+L-103067,2026-12-18,Meta,Retargeting-Website-Visitors,lost,,,81c878a7ad
+L-103068,2026-12-18,seo,,lost,,,aebf6a806a
+L-103069,2026-12-18,Organic Search,,Lost,,,c1b31e50fc
+L-103070,2026-12-18,seo,,LOST,,,68dc01bcc5
+L-103071,2026-12-18,direct,,LOST,,,7fdd51ad4b
+L-103072,2026-12-18,(direct),,LOST,,,4d7aa41188
+L-103073,2026-12-18,email campaign,monthly-newsletter,sql,,,eb341c3b08
+L-103074,2026-12-18,(direct),,MQL,,,6adacc0bfc
+L-103075,2026-12-19,google,brand_search,sql,,,6bf8725a04
+L-103076,12/19/2026,google / cpc,competitor_search,mql,,,1eb19aadda
+L-103077,2026-12-19,google / cpc,remarketing_display,lost,,,ea13732d84
+L-103078,2026-12-19,facebook,lead-form-prospecting,MQL,,,b7e43b37eb
+L-103079,2026-12-19,Organic Search,,LOST,,,be769b80ab
+L-103080,12/19/2026,direct,,lost,,,0dd8d4725c
+L-103081,2026-12-19,direct,,LOST,,,96d72588e3
+L-103082,2026-12-19,email campaign,monthly-newsletter,Lost,,,8310355c49
+L-103083,12/20/2026,google / cpc,brand_search,sql,,,66b9464f11
+L-103084,2026-12-20,GOOGLE,autumn_offer_search,LOST,,,ccbfd2ef7c
+L-103085,2026-12-20,seo,,lost,,,179da8f780
+L-103086,2026-12-20,direct,,LOST,,,d7e3604e7e
+L-103087,2026-12-21,google / cpc,AUTUMN_OFFER_SEARCH,lost,,,217e05d727
+L-103088,2026-12-21,instagram,lead_form_prospecting,Lost,,,9d56f00bd9
+L-103089,2026-12-21,instagram,Lead-Form-Prospecting,Lost,,,bc7e4be894
+L-103090,2026-12-21,seo,,lost,,,eeb4dcfd71
+L-103091,2026-12-21,seo,,lost,,,e925bd4ead
+L-103092,2026-12-21,Organic Search,,mql,,,f2a1ba835e
+L-103093,2026-12-21,direct,,lost,,,0b614e73e0
+L-103094,2026-12-21,newsletter,monthly-newsletter,mql,,,efca924da8
+L-103095,2026-12-21,Referral,,sql,,,2ed4edcca1
+L-103096,2026-12-22,google,BRAND_SEARCH,new,,,f4737ee7e5
+L-103097,2026-12-22,adwords,Brand-Search,new,,,66cdfd1fe9
+L-103098,2026-12-22,facebook,LEAD_FORM_PROSPECTING,NEW,,,19fe06ba7d
+L-103099,2026-12-22,Meta,retargeting_website_visitors,new,,,9d93d1a873
+L-103100,2026-12-22,bing organic,,New,,,bab8957c93
+L-103101,12/22/2026,direct,,NEW,,,cc963cae6e
+L-103102,12/22/2026,direct,,new,,,c3fd8629e2
+L-103103,2026-12-22,(direct),,new,,,ba529954a6
+L-103104,2026-12-22,Website,,New,,,8f3ef2c525
+L-103105,2026-12-22,email campaign,monthly-newsletter,New,,,4e4a337f1b
+L-103106,2026-12-22,email campaign,monthly-newsletter,NEW,,,9612cb8302
+L-103107,2026-12-23,google / cpc,brand_search,NEW,,,8f20ce29eb
+L-103108,2026-12-23,adwords,autumn-offer-search,NEW,,,df2f8199c4
+L-103109,2026-12-23,Google Ads,autumn-offer-search,NEW,,,28e2cabd0c
+L-103110,2026-12-23,instagram,Lead-Form-Prospecting,NEW,,,e56fd17141
+L-103111,2026-12-23,direct,,New,,,9347ddafc9
+L-103112,2026-12-23,newsletter,monthly-newsletter,NEW,,,2555b06753
+L-103113,2026-12-23,Email,monthly-newsletter,NEW,,,3b14503e5b
+L-103114,2026-12-24,Google Ads,brand-search,New,,,28a0e5ea70
+L-103115,2026-12-24,adwords,brand-search,New,,,80ec7be9e9
+L-103116,2026-12-24,facebook,lead_form_prospecting,NEW,,,bc59d8ac2f
+L-103117,2026-12-24,Facebook Ads,lead-form-prospecting,new,,,d1811ae804
+L-103118,2026-12-24,fb,lead_form_prospecting,New,,,0f2f0602c6
+L-103119,2026-12-24,Meta,LEAD_FORM_PROSPECTING,NEW,,,1cd5c729d1
+L-103120,12/24/2026,Meta,retargeting-website-visitors,NEW,,,47ec05e1e7
+L-103121,2026-12-24,Organic Search,,NEW,,,2a99a6dd39
+L-103122,2026-12-24,seo,,New,,,617ac6e470
+L-103123,2026-12-24,(direct),,new,,,85a0e0c1c8
+L-103124,2026-12-24,newsletter,monthly-newsletter,new,,,0cb1b45409
+L-103125,2026-12-25,Google Ads,brand-search,New,,,34cb2b9704
+L-103126,2026-12-25,Meta,lead-form-prospecting,new,,,1b101e92c6
+L-103127,2026-12-25,Facebook Ads,lead_form_prospecting,New,,,b0996bc6f2
+L-103128,2026-12-25,instagram,lead-form-prospecting,NEW,,,b527354c3b
+L-103129,2026-12-25,fb,retargeting-website-visitors,NEW,,,e1e12587f7
+L-103130,2026-12-25,Meta,Retargeting-Website-Visitors,New,,,5bf30226bd
+L-103131,2026-12-25,instagram,RETARGETING_WEBSITE_VISITORS,NEW,,,52f848169c
+L-103132,2026-12-25,Organic Search,,new,,,5774389b38
+L-103133,2026-12-25,Organic Search,,NEW,,,51dfefbce2
+L-103134,2026-12-25,Organic Search,,NEW,,,238c8cbdd5
+L-103135,2026-12-25,Website,,NEW,,,6a2eb14ec4
+L-103136,2026-12-25,Email,monthly-newsletter,New,,,655eeb78bf
+L-103137,2026-12-25,Email,monthly-newsletter,NEW,,,a47a4a0e76
+L-103138,2026-12-25,newsletter,monthly-newsletter,new,,,4483125577
+L-103139,12/26/2026,Google Ads,BRAND_SEARCH,new,,,aa150a2591
+L-103140,2026-12-26,adwords,brand_search,New,,,e4c801be4c
+L-103141,2026-12-26,instagram,lead-form-prospecting,NEW,,,6ec40dc418
+L-103142,2026-12-26,Organic Search,,New,,,581cd04b14
+L-103143,2026-12-26,(direct),,NEW,,,1f77747cd0
+L-103144,2026-12-26,email campaign,monthly-newsletter,new,,,1f1c1b2fdd
+L-103145,2026-12-26,email campaign,monthly-newsletter,New,,,55f322986c
+L-103146,2026-12-27,google,AUTUMN_OFFER_SEARCH,NEW,,,d50484e757
+L-103147,2026-12-27,Meta,Lead-Form-Prospecting,new,,,6768a6143d
+L-103148,2026-12-27,Website,,new,,,f9ff416009
+L-103149,2026-12-27,(direct),,NEW,,,a271d08a74
+L-103150,2026-12-27,Partner referral,,New,,,b87d3843c0
+L-103151,2026-12-27,Referral,,new,,,cecf320d68

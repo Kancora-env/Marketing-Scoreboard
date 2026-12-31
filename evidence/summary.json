@@ -1,0 +1,11 @@
+{
+  "tests": "29 passed in 4.95s",
+  "ground_truth_match": true,
+  "spend_bridge_ties": true,
+  "lead_bridge_ties": true,
+  "idempotent": true,
+  "garbage_blocked": true,
+  "renamed_column_blocked": true,
+  "median_ms": 683,
+  "rows": 8825
+}
